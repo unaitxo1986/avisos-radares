@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Widget "Límite de la vía" (WidgetVia.kt): todo el dibujo va en un mapa de bits que pinta el servicio. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:id="@+id/widget_via_imagen"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="Límite de la vía y velocidad"
+        android:scaleType="fitCenter"
+        android:src="@drawable/widget_via_vista_previa" />
+</FrameLayout>

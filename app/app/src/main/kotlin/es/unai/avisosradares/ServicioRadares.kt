@@ -213,6 +213,7 @@ class ServicioRadares : Service() {
         pendientes.clear()
         historial.clear()
         enMarcha = false
+        WidgetVia.pintar(this, contenidoWidget(false, null, null, null), forzar = true)
         estadoTexto = ""
         velocidadKmh = null
         avisoActual = null
@@ -547,6 +548,7 @@ class ServicioRadares : Service() {
         avisoActual = aviso
         simulando = recorrido != null
         avisosCoche?.actualizar(aviso, velocidadKmh)
+        WidgetVia.pintar(this, contenidoWidget(true, velocidadKmh, aviso, limiteVia))
         estadoTexto = "$textoVel km/h" +
             (aviso?.let {
                 if (it.enTramo) " · TRAMO, ${textosAviso(it).first} km/h, ${textosAviso(it).second}, límite ${it.radar.limite ?: "desconocido"}"

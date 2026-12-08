@@ -47,3 +47,37 @@ fun lineaParaSimularTramo(radar: Radar): List<DoubleArray> {
     val aprox = radar.linea ?: return tramo
     return aprox.dropLast(1) + tramo
 }
+
+/** Estado del widget del límite de la vía (08/12/2026): da el color del fondo, como la ventana flotante. */
+enum class EstadoWidget { PARADO, NORMAL, AVISO, EXCESO }
+
+/**
+ * Lo que enseña el widget (pantalla de inicio y, cuando Android Auto los admita, el panel de widgets del coche):
+ * la velocidad y, siempre que se sepa, una señal con el límite. Con un aviso de radar, como la ventana flotante:
+ * la señal del radar y la distancia (o la media del tramo). Sin aviso, el límite de la vía de TomTom con "VÍA";
+ * si aún no se sabe, la señal con "?". La velocidad va en rojo ([pasado]) si supera el límite enseñado.
+ */
+data class ContenidoWidget(
+    val velocidad: String,
+    val limite: Int?,
+    val semaforo: Boolean,
+    val arriba: String,
+    val abajo: String,
+    val estado: EstadoWidget,
+    val pasado: Boolean,
+)
+
+fun contenidoWidget(enMarcha: Boolean, velocidadKmh: Double?, aviso: AvisoActivo?, limiteVia: Int?): ContenidoWidget {
+    if (!enMarcha) return ContenidoWidget("--", null, false, "", "PARADO", EstadoWidget.PARADO, false)
+    val vel = velocidadKmh?.toInt()
+    val textoVel = vel?.toString() ?: "--"
+    if (aviso != null) {
+        val (arriba, abajo) = textosAviso(aviso)
+        val lim = if (aviso.radar.semaforo) null else aviso.radar.limite
+        val pasado = vel != null && lim != null && (if (aviso.enTramo) (aviso.mediaKmh ?: 0.0) > lim else vel > lim)
+        return ContenidoWidget(textoVel, lim, aviso.radar.semaforo, arriba, abajo,
+            if (aviso.exceso) EstadoWidget.EXCESO else EstadoWidget.AVISO, pasado)
+    }
+    return ContenidoWidget(textoVel, limiteVia, false, "", "VÍA", EstadoWidget.NORMAL,
+        vel != null && limiteVia != null && vel > limiteVia)
+}

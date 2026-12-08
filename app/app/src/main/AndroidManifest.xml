@@ -71,6 +71,20 @@
             </intent-filter>
         </service>
 
+        <!-- Widget "Límite de la vía" (08/12/2026): velocidad y límite de la vía; para la pantalla de inicio y,
+             cuando Android Auto los admita, para los widgets del coche junto a Google Maps. -->
+        <receiver
+            android:name=".WidgetVia"
+            android:exported="false"
+            android:label="Límite de la vía">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_via_info" />
+        </receiver>
+
         <service
             android:name=".ServicioRadares"
             android:exported="false"
