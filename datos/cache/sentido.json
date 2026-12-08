@@ -10336,6 +10336,676 @@
 "motivo": "tipo tramo",
 "resultado": "no_aplica"
 },
+"dgti-A-22-101472-d": {
+"candidatas": 2,
+"margen_m": 6435,
+"origen": "oficial",
+"punto": [
+42.141789,
+-0.362486
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 86,
+"sentido_km": "decreciente",
+"via": 62362752
+},
+"dgti-A-22-106474-c": {
+"candidatas": 2,
+"margen_m": 775,
+"origen": "oficial",
+"punto": [
+42.161113,
+-0.414961
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 280,
+"sentido_km": "creciente",
+"via": 860300976
+},
+"dgti-A-3-41450-d": {
+"candidatas": 2,
+"motivo": "sin destino ni sentido creciente/decreciente utilizable",
+"regla": null,
+"resultado": "ambos"
+},
+"dgti-A-31-169950-c": {
+"candidatas": 2,
+"motivo": "sin destino ni sentido creciente/decreciente utilizable",
+"regla": null,
+"resultado": "ambos"
+},
+"dgti-A-31-203995-d-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-A-31-218900-c-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-A-4-531000-d-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-A-48-4000-d-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-A-49-700-c": {
+"candidatas": 2,
+"motivo": "sin destino ni sentido creciente/decreciente utilizable",
+"regla": null,
+"resultado": "ambos"
+},
+"dgti-A-5-85350-c-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-A-7-1107340-d-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-A-7-1107540-c-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-A-7-519200-d-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-A-7-568028-d": {
+"candidatas": 2,
+"motivo": "sin destino ni sentido creciente/decreciente utilizable",
+"regla": null,
+"resultado": "ambos"
+},
+"dgti-A-8-140425-d-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-A-8-146980-c-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-AC-221-2550-c": {
+"candidatas": 2,
+"margen_m": 777,
+"origen": "oficial",
+"punto": [
+43.308555,
+-8.329979
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 176,
+"sentido_km": "creciente",
+"via": 819200422
+},
+"dgti-AC-552-26275-d-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-AC-552-27300-c-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-AC-841-9800-d": {
+"candidatas": 2,
+"margen_m": 1030,
+"origen": "oficial",
+"punto": [
+42.775951,
+-8.551394
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 349,
+"sentido_km": "decreciente",
+"via": 1451794862
+},
+"dgti-AP-9-158980-c-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-AS-112-850-d-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-AS-116-3200-d": {
+"candidatas": 2,
+"margen_m": 173,
+"origen": "oficial",
+"punto": [
+43.3213,
+-5.802075
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 237,
+"sentido_km": "decreciente",
+"via": 64863957
+},
+"dgti-AS-117-4550-d-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-AS-117-6600-c-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-AS-377-1150-c": {
+"candidatas": 2,
+"margen_m": 317,
+"origen": "oficial",
+"punto": [
+43.503736,
+-5.657655
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 187,
+"sentido_km": "creciente",
+"via": 962178098
+},
+"dgti-AV-562-11435-c-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-AV-562-9190-d-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-CA-141-21300-c": {
+"candidatas": 2,
+"margen_m": 489,
+"origen": "oficial",
+"punto": [
+43.472102,
+-3.646564
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 181,
+"sentido_km": "creciente",
+"via": 440470079
+},
+"dgti-CA-142-23360-d": {
+"candidatas": 2,
+"margen_m": 199,
+"origen": "oficial",
+"punto": [
+43.238202,
+-3.823179
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 294,
+"sentido_km": "decreciente",
+"via": 28147439
+},
+"dgti-CL-101-7020-d": {
+"candidatas": 2,
+"margen_m": 2452,
+"origen": "oficial",
+"punto": [
+41.802082,
+-1.971076
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 31,
+"sentido_km": "decreciente",
+"via": 1318883056
+},
+"dgti-CL-517-16350-c-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-CL-517-4380-d-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-CL-623-7110-d": {
+"candidatas": 2,
+"margen_m": 746,
+"origen": "oficial",
+"punto": [
+42.66295,
+-5.625365
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 160,
+"sentido_km": "decreciente",
+"via": 1220388516
+},
+"dgti-CM-101-17460-d": {
+"candidatas": 2,
+"margen_m": 1734,
+"origen": "oficial",
+"punto": [
+40.795646,
+-3.17439
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 216,
+"sentido_km": "decreciente",
+"via": 1495049578
+},
+"dgti-CM-410-107087-d": {
+"candidatas": 2,
+"margen_m": 1030,
+"origen": "oficial",
+"punto": [
+39.608847,
+-3.186119
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 273,
+"sentido_km": "decreciente",
+"via": 301075952
+},
+"dgti-CM-412-202500-d-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-CM-412-208150-c-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-CV-30-1625-d-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-CV-35-3720-d-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-CV-400-735-c": {
+"candidatas": 2,
+"motivo": "sin destino ni sentido creciente/decreciente utilizable",
+"regla": null,
+"resultado": "ambos"
+},
+"dgti-CV-500-14630-c-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-CV-500-9088-d-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-CV-60-16825-d-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-CV-60-22800-c-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-EI-300-2450-c": {
+"candidatas": 2,
+"margen_m": 1665,
+"origen": "oficial",
+"punto": [
+38.931256,
+1.443356
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 18,
+"sentido_km": "creciente",
+"via": 900012085
+},
+"dgti-EI-700-7010-d": {
+"candidatas": 2,
+"margen_m": 377,
+"origen": "oficial",
+"punto": [
+38.898556,
+1.330443
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 128,
+"sentido_km": "decreciente",
+"via": 730890455
+},
+"dgti-EX-109-52290-d-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-EX-110-35226-d-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-EX-206-92275-c": {
+"candidatas": 2,
+"margen_m": 576,
+"origen": "oficial",
+"punto": [
+38.960587,
+-5.910883
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 97,
+"sentido_km": "creciente",
+"via": 425251804
+},
+"dgti-EX-327-23600-c-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-GC-20-2700-d": {
+"candidatas": 2,
+"motivo": "sin destino ni sentido creciente/decreciente utilizable",
+"regla": null,
+"resultado": "ambos"
+},
+"dgti-GC-23-4030-c-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-GJ-10-250-c": {
+"candidatas": 2,
+"margen_m": 2650,
+"origen": "oficial",
+"punto": [
+43.524711,
+-5.701362
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 310,
+"sentido_km": "creciente",
+"via": 307287554
+},
+"dgti-H-30-8502-d": {
+"candidatas": 0,
+"motivo": "ninguna calzada de OpenStreetMap a menos de 50 m",
+"regla": null,
+"resultado": "ambos"
+},
+"dgti-LE-311-11250-c": {
+"candidatas": 2,
+"margen_m": 1752,
+"origen": "oficial",
+"punto": [
+42.716753,
+-5.528968
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 14,
+"sentido_km": "creciente",
+"via": 1366074209
+},
+"dgti-LU-862-74150-d": {
+"candidatas": 0,
+"motivo": "ninguna calzada de OpenStreetMap a menos de 50 m",
+"regla": null,
+"resultado": "ambos"
+},
+"dgti-LZ-30-16625-d": {
+"candidatas": 2,
+"margen_m": 1739,
+"origen": "oficial",
+"punto": [
+28.980213,
+-13.696078
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 87,
+"sentido_km": "decreciente",
+"via": 1377901571
+},
+"dgti-LZ-30-21615-d": {
+"candidatas": 2,
+"margen_m": 2089,
+"origen": "oficial",
+"punto": [
+28.955295,
+-13.735329
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 46,
+"sentido_km": "decreciente",
+"via": 469029405
+},
+"dgti-LZ-56-3760-d": {
+"candidatas": 0,
+"motivo": "ninguna calzada de OpenStreetMap a menos de 50 m",
+"regla": null,
+"resultado": "ambos"
+},
+"dgti-LZ-56-5195-c": {
+"candidatas": 2,
+"motivo": "sin destino ni sentido creciente/decreciente utilizable",
+"regla": null,
+"resultado": "ambos"
+},
+"dgti-LZ-56-880-c": {
+"candidatas": 0,
+"motivo": "ninguna calzada de OpenStreetMap a menos de 50 m",
+"regla": null,
+"resultado": "ambos"
+},
+"dgti-LZ-67-20160-c-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-M-14-1680-c": {
+"candidatas": 2,
+"motivo": "sin destino ni sentido creciente/decreciente utilizable",
+"regla": null,
+"resultado": "ambos"
+},
+"dgti-M-45-6175-d": {
+"candidatas": 2,
+"motivo": "sin destino ni sentido creciente/decreciente utilizable",
+"regla": null,
+"resultado": "ambos"
+},
+"dgti-MA-13A-10950-d-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-MA-13A-12250-c-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-MA-15-5110-d-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-MA-20-1900-d": {
+"candidatas": 2,
+"motivo": "sin destino ni sentido creciente/decreciente utilizable",
+"regla": null,
+"resultado": "ambos"
+},
+"dgti-MA-30-1250-d": {
+"candidatas": 0,
+"motivo": "ninguna calzada de OpenStreetMap a menos de 50 m",
+"regla": null,
+"resultado": "ambos"
+},
+"dgti-MU-30-3060-c": {
+"candidatas": 2,
+"margen_m": 3001,
+"origen": "oficial",
+"punto": [
+37.944466,
+-1.159526
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 77,
+"sentido_km": "creciente",
+"via": 96198470
+},
+"dgti-MU-32-13100-d": {
+"candidatas": 2,
+"margen_m": 2746,
+"origen": "oficial",
+"punto": [
+38.111925,
+-1.239422
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 160,
+"sentido_km": "decreciente",
+"via": 43870552
+},
+"dgti-OU-536-28040-c-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-RM-620-4228-c": {
+"candidatas": 2,
+"margen_m": 657,
+"origen": "oficial",
+"punto": [
+37.563378,
+-1.679573
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 212,
+"sentido_km": "creciente",
+"via": 182704377
+},
+"dgti-SE-30-11114-d": {
+"candidatas": 2,
+"motivo": "sin destino ni sentido creciente/decreciente utilizable",
+"regla": null,
+"resultado": "ambos"
+},
+"dgti-SG-205-24300-d": {
+"candidatas": 2,
+"margen_m": 2362,
+"origen": "oficial",
+"punto": [
+41.2501,
+-3.863535
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 143,
+"sentido_km": "decreciente",
+"via": 261593442
+},
+"dgti-TF-1-76940-d": {
+"candidatas": 2,
+"motivo": "sin destino ni sentido creciente/decreciente utilizable",
+"regla": null,
+"resultado": "ambos"
+},
+"dgti-TF-2-1110-c": {
+"candidatas": 2,
+"motivo": "sin destino ni sentido creciente/decreciente utilizable",
+"regla": null,
+"resultado": "ambos"
+},
+"dgti-TF-5-20662-c": {
+"candidatas": 1,
+"origen": "unica",
+"punto": [
+28.472629,
+-16.426783
+],
+"regla": "d",
+"resultado": "resuelto",
+"rumbo": 279,
+"sentido_km": null,
+"via": 1062679625
+},
+"dgti-TF-5-49400-c": {
+"candidatas": 2,
+"margen_m": 1283,
+"origen": "oficial",
+"punto": [
+28.388435,
+-16.668856
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 260,
+"sentido_km": "creciente",
+"via": 569417260
+},
+"dgti-TF-65-11240-c": {
+"candidatas": 0,
+"motivo": "ninguna calzada de OpenStreetMap a menos de 50 m",
+"regla": null,
+"resultado": "ambos"
+},
+"dgti-TF-652-2900-d": {
+"candidatas": 0,
+"motivo": "ninguna calzada de OpenStreetMap a menos de 50 m",
+"regla": null,
+"resultado": "ambos"
+},
+"dgti-TF-655-2165-d-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-TF-655-3132-c-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-TF-66-9000-d": {
+"candidatas": 2,
+"margen_m": 201,
+"origen": "oficial",
+"punto": [
+28.023024,
+-16.679628
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 319,
+"sentido_km": "decreciente",
+"via": 104488622
+},
+"dgti-V-23-1600-d-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-V-30-8850-c-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-V-31-6350-c-tramo": {
+"motivo": "tipo tramo",
+"resultado": "no_aplica"
+},
+"dgti-VA-30-16160-d": {
+"candidatas": 2,
+"motivo": "sin destino ni sentido creciente/decreciente utilizable",
+"regla": null,
+"resultado": "ambos"
+},
+"dgti-VG-20-10280-d": {
+"candidatas": 1,
+"origen": "unica",
+"punto": [
+42.184658,
+-8.696839
+],
+"regla": "d",
+"resultado": "resuelto",
+"rumbo": 275,
+"sentido_km": null,
+"via": 1167405697
+},
 "eus-a-1-390700-egino-irun": {
 "candidatas": 2,
 "destino_a_m": 64715,

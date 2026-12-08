@@ -1,0 +1,11203 @@
+{
+"nota": "Informe de cinemómetros de la DGT (PDF de su web), leído por datos/pipeline/ubicar_informe.py: filas = todos los radares fijos y de tramo del informe; faltan = los que no están en el XML del NAP, con su posición deducida del punto kilométrico (CartoCiudad y OSRM).",
+"leido": "2026-12-08",
+"url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/conoce-el-estado-del-trafico/informacion-e-incidencias-de-trafico/INFORME_CINEMOMETROS_WEB_OK_20260803_extra.pdf",
+"fecha_informe": "03/08/2026",
+"xml_publicado": "2025-12-18T09:56:52.406+01:00",
+"filas": [
+{
+"provincia": "Albacete",
+"carretera": "A-31",
+"tipo": "fijo",
+"pk_m": 50601,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Albacete",
+"carretera": "A-31",
+"tipo": "fijo",
+"pk_m": 127006,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Albacete",
+"carretera": "A-31",
+"tipo": "fijo",
+"pk_m": 137894,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Albacete",
+"carretera": "CM-412",
+"tipo": "tramo",
+"pk_m": 202500,
+"largo_m": 5638,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Albacete",
+"carretera": "CM-412",
+"tipo": "tramo",
+"pk_m": 208150,
+"largo_m": 5336,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Albacete",
+"carretera": "N-310",
+"tipo": "fijo",
+"pk_m": 126390,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Albacete",
+"carretera": "N-322",
+"tipo": "fijo",
+"pk_m": 315988,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Albacete",
+"carretera": "N-322",
+"tipo": "fijo",
+"pk_m": 327274,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Albacete",
+"carretera": "N-322",
+"tipo": "fijo",
+"pk_m": 367100,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Albacete",
+"carretera": "N-430",
+"tipo": "fijo",
+"pk_m": 484505,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Albacete",
+"carretera": "N-430",
+"tipo": "tramo",
+"pk_m": 486580,
+"largo_m": 16387,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Albacete",
+"carretera": "N-430",
+"tipo": "tramo",
+"pk_m": 502945,
+"largo_m": 16387,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "A-31",
+"tipo": "fijo",
+"pk_m": 169950,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "A-31",
+"tipo": "tramo",
+"pk_m": 203995,
+"largo_m": 7709,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "A-31",
+"tipo": "tramo",
+"pk_m": 218900,
+"largo_m": 2380,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "A-7",
+"tipo": "fijo",
+"pk_m": 487695,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "A-7",
+"tipo": "fijo",
+"pk_m": 521996,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "A-7",
+"tipo": "tramo",
+"pk_m": 519200,
+"largo_m": 4161,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "A-70",
+"tipo": "fijo",
+"pk_m": 6308,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "A-70",
+"tipo": "fijo",
+"pk_m": 6494,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "A-70",
+"tipo": "fijo",
+"pk_m": 8375,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "A-70",
+"tipo": "fijo",
+"pk_m": 8629,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "A-70",
+"tipo": "fijo",
+"pk_m": 22500,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "A-70",
+"tipo": "fijo",
+"pk_m": 27390,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "A-77a",
+"tipo": "fijo",
+"pk_m": 420,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "CV-734",
+"tipo": "fijo",
+"pk_m": 6050,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "CV-83",
+"tipo": "fijo",
+"pk_m": 7050,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "CV-86",
+"tipo": "fijo",
+"pk_m": 13800,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "CV-905",
+"tipo": "fijo",
+"pk_m": 7050,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "CV-91",
+"tipo": "fijo",
+"pk_m": 18888,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "CV-91",
+"tipo": "fijo",
+"pk_m": 15300,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "N-332",
+"tipo": "fijo",
+"pk_m": 54000,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "N-332",
+"tipo": "fijo",
+"pk_m": 46875,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "N-332",
+"tipo": "fijo",
+"pk_m": 46925,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "N-332",
+"tipo": "fijo",
+"pk_m": 91047,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "N-332",
+"tipo": "fijo",
+"pk_m": 140998,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "N-332",
+"tipo": "fijo",
+"pk_m": 141002,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "N-332",
+"tipo": "fijo",
+"pk_m": 149775,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "N-332",
+"tipo": "fijo",
+"pk_m": 151675,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "N-332",
+"tipo": "fijo",
+"pk_m": 171565,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "N-332",
+"tipo": "fijo",
+"pk_m": 130900,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "N-332",
+"tipo": "fijo",
+"pk_m": 173200,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "N-332",
+"tipo": "fijo",
+"pk_m": 203200,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "N-332",
+"tipo": "fijo",
+"pk_m": 204450,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "N-332",
+"tipo": "fijo",
+"pk_m": 56250,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "N-332",
+"tipo": "fijo",
+"pk_m": 70950,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "N-332",
+"tipo": "fijo",
+"pk_m": 86050,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "N-332",
+"tipo": "fijo",
+"pk_m": 89050,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "N-340",
+"tipo": "fijo",
+"pk_m": 687596,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Alicante",
+"carretera": "N-340",
+"tipo": "fijo",
+"pk_m": 694795,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Almería",
+"carretera": "A-1050",
+"tipo": "fijo",
+"pk_m": 1200,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Almería",
+"carretera": "A-334",
+"tipo": "fijo",
+"pk_m": 49870,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Almería",
+"carretera": "A-352",
+"tipo": "fijo",
+"pk_m": 7050,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Almería",
+"carretera": "A-358",
+"tipo": "fijo",
+"pk_m": 5150,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Almería",
+"carretera": "A-370",
+"tipo": "tramo",
+"pk_m": 8400,
+"largo_m": 1071,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Almería",
+"carretera": "A-370",
+"tipo": "tramo",
+"pk_m": 9400,
+"largo_m": 1071,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Almería",
+"carretera": "A-7",
+"tipo": "fijo",
+"pk_m": 760272,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Almería",
+"carretera": "A-7",
+"tipo": "fijo",
+"pk_m": 778070,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Almería",
+"carretera": "A-7",
+"tipo": "fijo",
+"pk_m": 824550,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Almería",
+"carretera": "A-92",
+"tipo": "fijo",
+"pk_m": 391860,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Almería",
+"carretera": "AL-3115",
+"tipo": "fijo",
+"pk_m": 3410,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Almería",
+"carretera": "AL-3117",
+"tipo": "fijo",
+"pk_m": 1400,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Almería",
+"carretera": "N-340a",
+"tipo": "fijo",
+"pk_m": 471850,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Almería",
+"carretera": "N-341",
+"tipo": "fijo",
+"pk_m": 8460,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "A-64",
+"tipo": "fijo",
+"pk_m": 6450,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "A-64",
+"tipo": "fijo",
+"pk_m": 8700,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "A-66",
+"tipo": "fijo",
+"pk_m": 13400,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "A-66",
+"tipo": "fijo",
+"pk_m": 14310,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "A-66",
+"tipo": "fijo",
+"pk_m": 29040,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "A-66",
+"tipo": "fijo",
+"pk_m": 35280,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "A-8",
+"tipo": "fijo",
+"pk_m": 385245,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "A-8",
+"tipo": "fijo",
+"pk_m": 354960,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "A-8",
+"tipo": "fijo",
+"pk_m": 355880,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "A-8",
+"tipo": "fijo",
+"pk_m": 362600,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "A-8",
+"tipo": "fijo",
+"pk_m": 366920,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "A-8",
+"tipo": "fijo",
+"pk_m": 371200,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "A-8",
+"tipo": "fijo",
+"pk_m": 372650,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "A-8",
+"tipo": "fijo",
+"pk_m": 386140,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "A-8",
+"tipo": "fijo",
+"pk_m": 396050,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "A-8",
+"tipo": "fijo",
+"pk_m": 396500,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "A-8",
+"tipo": "tramo",
+"pk_m": 505050,
+"largo_m": 1082,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "AP-66",
+"tipo": "fijo",
+"pk_m": 66755,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "AS-112",
+"tipo": "tramo",
+"pk_m": 850,
+"largo_m": 1421,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "AS-116",
+"tipo": "fijo",
+"pk_m": 3200,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "AS-117",
+"tipo": "tramo",
+"pk_m": 4550,
+"largo_m": 2148,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "AS-117",
+"tipo": "tramo",
+"pk_m": 6600,
+"largo_m": 2144,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "AS-16",
+"tipo": "fijo",
+"pk_m": 9500,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "AS-17",
+"tipo": "fijo",
+"pk_m": 22615,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "AS-19",
+"tipo": "tramo",
+"pk_m": 3550,
+"largo_m": 1030,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "AS-377",
+"tipo": "fijo",
+"pk_m": 1150,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "GJ-10",
+"tipo": "fijo",
+"pk_m": 250,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "GJ-81",
+"tipo": "fijo",
+"pk_m": 2025,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "N-632",
+"tipo": "fijo",
+"pk_m": 100400,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "N-632",
+"tipo": "fijo",
+"pk_m": 98750,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Asturias",
+"carretera": "N-634",
+"tipo": "fijo",
+"pk_m": 377850,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ávila",
+"carretera": "AP-6",
+"tipo": "fijo",
+"pk_m": 106970,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ávila",
+"carretera": "AP-6",
+"tipo": "fijo",
+"pk_m": 108630,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ávila",
+"carretera": "AV-562",
+"tipo": "tramo",
+"pk_m": 11435,
+"largo_m": 2213,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ávila",
+"carretera": "AV-562",
+"tipo": "tramo",
+"pk_m": 9190,
+"largo_m": 2217,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ávila",
+"carretera": "CL-501",
+"tipo": "fijo",
+"pk_m": 18800,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ávila",
+"carretera": "CL-505",
+"tipo": "fijo",
+"pk_m": 29460,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ávila",
+"carretera": "N-110",
+"tipo": "fijo",
+"pk_m": 260000,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ávila",
+"carretera": "N-403",
+"tipo": "tramo",
+"pk_m": 113160,
+"largo_m": 4469,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ávila",
+"carretera": "N-403",
+"tipo": "tramo",
+"pk_m": 118050,
+"largo_m": 4472,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ávila",
+"carretera": "N-403",
+"tipo": "tramo",
+"pk_m": 83320,
+"largo_m": 2819,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ávila",
+"carretera": "N-403",
+"tipo": "tramo",
+"pk_m": 86250,
+"largo_m": 2811,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ávila",
+"carretera": "N-403",
+"tipo": "fijo",
+"pk_m": 89400,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Badajoz",
+"carretera": "A-5",
+"tipo": "fijo",
+"pk_m": 366765,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Badajoz",
+"carretera": "A-5",
+"tipo": "fijo",
+"pk_m": 332720,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Badajoz",
+"carretera": "A-5",
+"tipo": "fijo",
+"pk_m": 379020,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Badajoz",
+"carretera": "A-66",
+"tipo": "fijo",
+"pk_m": 657523,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Badajoz",
+"carretera": "A-66",
+"tipo": "fijo",
+"pk_m": 685926,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Badajoz",
+"carretera": "EX-110",
+"tipo": "tramo",
+"pk_m": 35226,
+"largo_m": 1519,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Badajoz",
+"carretera": "EX-206",
+"tipo": "fijo",
+"pk_m": 92275,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Badajoz",
+"carretera": "EX-327",
+"tipo": "tramo",
+"pk_m": 23600,
+"largo_m": 1668,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Badajoz",
+"carretera": "N-430",
+"tipo": "fijo",
+"pk_m": 113174,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Badajoz",
+"carretera": "N-432",
+"tipo": "fijo",
+"pk_m": 111654,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Badajoz",
+"carretera": "N-432",
+"tipo": "fijo",
+"pk_m": 142454,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Badajoz",
+"carretera": "N-432",
+"tipo": "fijo",
+"pk_m": 33310,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Badajoz",
+"carretera": "N-432",
+"tipo": "tramo",
+"pk_m": 80980,
+"largo_m": 14708,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Badajoz",
+"carretera": "N-432",
+"tipo": "tramo",
+"pk_m": 95490,
+"largo_m": 14708,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Badajoz",
+"carretera": "N-435",
+"tipo": "fijo",
+"pk_m": 68048,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Badajoz",
+"carretera": "N-630",
+"tipo": "fijo",
+"pk_m": 636158,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "EI-200",
+"tipo": "fijo",
+"pk_m": 8140,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "EI-30",
+"tipo": "fijo",
+"pk_m": 76,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "EI-300",
+"tipo": "fijo",
+"pk_m": 2450,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "EI-600",
+"tipo": "fijo",
+"pk_m": 7957,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "EI-600",
+"tipo": "fijo",
+"pk_m": 9635,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "EI-700",
+"tipo": "fijo",
+"pk_m": 15568,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "EI-700",
+"tipo": "fijo",
+"pk_m": 7010,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "Ma-1",
+"tipo": "fijo",
+"pk_m": 23000,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "Ma-1",
+"tipo": "fijo",
+"pk_m": 15500,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "Ma-1",
+"tipo": "fijo",
+"pk_m": 15920,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "Ma-12",
+"tipo": "fijo",
+"pk_m": 24109,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "Ma-13",
+"tipo": "fijo",
+"pk_m": 8987,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "Ma-13",
+"tipo": "fijo",
+"pk_m": 16139,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "Ma-13",
+"tipo": "fijo",
+"pk_m": 46371,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "Ma-13A",
+"tipo": "tramo",
+"pk_m": 10950,
+"largo_m": 1306,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "Ma-13A",
+"tipo": "tramo",
+"pk_m": 12250,
+"largo_m": 1304,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "Ma-14",
+"tipo": "fijo",
+"pk_m": 19293,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "Ma-15",
+"tipo": "fijo",
+"pk_m": 52511,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "Ma-15",
+"tipo": "tramo",
+"pk_m": 5110,
+"largo_m": 1366,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "Ma-19",
+"tipo": "fijo",
+"pk_m": 8926,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "Ma-19",
+"tipo": "fijo",
+"pk_m": 30125,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "MA-20",
+"tipo": "fijo",
+"pk_m": 1900,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "Ma-2200",
+"tipo": "fijo",
+"pk_m": 50290,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "Ma-30",
+"tipo": "fijo",
+"pk_m": 1250,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "Ma-4020",
+"tipo": "fijo",
+"pk_m": 5206,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "Ma-5120",
+"tipo": "fijo",
+"pk_m": 6620,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "Ma-6014",
+"tipo": "tramo",
+"pk_m": 1275,
+"largo_m": 1012,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "ME-1",
+"tipo": "fijo",
+"pk_m": 20442,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "ME-1",
+"tipo": "fijo",
+"pk_m": 21215,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "ME-1",
+"tipo": "fijo",
+"pk_m": 13750,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Baleares",
+"carretera": "ME-1",
+"tipo": "fijo",
+"pk_m": 13800,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Burgos",
+"carretera": "A-1",
+"tipo": "fijo",
+"pk_m": 234417,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Burgos",
+"carretera": "A-1",
+"tipo": "fijo",
+"pk_m": 237557,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Burgos",
+"carretera": "A-1",
+"tipo": "fijo",
+"pk_m": 194270,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Burgos",
+"carretera": "CL-629",
+"tipo": "fijo",
+"pk_m": 75000,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Burgos",
+"carretera": "CL-629",
+"tipo": "fijo",
+"pk_m": 68250,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Burgos",
+"carretera": "CL-629",
+"tipo": "fijo",
+"pk_m": 87500,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Burgos",
+"carretera": "CL-629",
+"tipo": "fijo",
+"pk_m": 99500,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Burgos",
+"carretera": "N-120",
+"tipo": "fijo",
+"pk_m": 67675,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Burgos",
+"carretera": "N-120",
+"tipo": "tramo",
+"pk_m": 74620,
+"largo_m": 2298,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Burgos",
+"carretera": "N-120",
+"tipo": "tramo",
+"pk_m": 76850,
+"largo_m": 2290,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Burgos",
+"carretera": "N-122",
+"tipo": "fijo",
+"pk_m": 262200,
+"largo_m": null,
+"sentido": "ambos",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Burgos",
+"carretera": "N-122",
+"tipo": "fijo",
+"pk_m": 264400,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Burgos",
+"carretera": "N-623",
+"tipo": "fijo",
+"pk_m": 87200,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Burgos",
+"carretera": "N-627",
+"tipo": "fijo",
+"pk_m": 67100,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Burgos",
+"carretera": "N-629",
+"tipo": "fijo",
+"pk_m": 28790,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Burgos",
+"carretera": "N-I",
+"tipo": "fijo",
+"pk_m": 301000,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Burgos",
+"carretera": "N-I",
+"tipo": "fijo",
+"pk_m": 271700,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Burgos",
+"carretera": "N-I",
+"tipo": "fijo",
+"pk_m": 302680,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Burgos",
+"carretera": "N-I",
+"tipo": "fijo",
+"pk_m": 303800,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cáceres",
+"carretera": "A-5",
+"tipo": "fijo",
+"pk_m": 179125,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cáceres",
+"carretera": "A-5",
+"tipo": "fijo",
+"pk_m": 183820,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cáceres",
+"carretera": "A-66",
+"tipo": "fijo",
+"pk_m": 508074,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cáceres",
+"carretera": "EX-108",
+"tipo": "fijo",
+"pk_m": 90759,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cáceres",
+"carretera": "EX-109",
+"tipo": "fijo",
+"pk_m": 15010,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cáceres",
+"carretera": "EX-109",
+"tipo": "tramo",
+"pk_m": 52290,
+"largo_m": 2066,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cáceres",
+"carretera": "EX-119",
+"tipo": "fijo",
+"pk_m": 2806,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cáceres",
+"carretera": "EX-203",
+"tipo": "fijo",
+"pk_m": 22254,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cáceres",
+"carretera": "N-110",
+"tipo": "fijo",
+"pk_m": 384326,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cáceres",
+"carretera": "N-521",
+"tipo": "fijo",
+"pk_m": 53956,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cáceres",
+"carretera": "N-521",
+"tipo": "fijo",
+"pk_m": 91186,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cáceres",
+"carretera": "N-523",
+"tipo": "fijo",
+"pk_m": 8570,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "A-381",
+"tipo": "fijo",
+"pk_m": 37300,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "A-381",
+"tipo": "fijo",
+"pk_m": 74700,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "A-384",
+"tipo": "fijo",
+"pk_m": 8075,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "A-4",
+"tipo": "fijo",
+"pk_m": 645400,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "A-408",
+"tipo": "fijo",
+"pk_m": 2450,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "A-48",
+"tipo": "tramo",
+"pk_m": 4000,
+"largo_m": 1764,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "A-491",
+"tipo": "fijo",
+"pk_m": 4350,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "A-7",
+"tipo": "fijo",
+"pk_m": 1106180,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "A-7",
+"tipo": "tramo",
+"pk_m": 1107340,
+"largo_m": 1881,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "A-7",
+"tipo": "tramo",
+"pk_m": 1107540,
+"largo_m": 1154,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "CA-31",
+"tipo": "fijo",
+"pk_m": 675,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "CA-33",
+"tipo": "tramo",
+"pk_m": 12200,
+"largo_m": 3148,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "CA-33",
+"tipo": "fijo",
+"pk_m": 3970,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "CA-33",
+"tipo": "fijo",
+"pk_m": 4400,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "CA-33",
+"tipo": "tramo",
+"pk_m": 9160,
+"largo_m": 3612,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "CA-34",
+"tipo": "fijo",
+"pk_m": 50,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "CA-36",
+"tipo": "fijo",
+"pk_m": 3000,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "N-340",
+"tipo": "fijo",
+"pk_m": 70375,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "N-340",
+"tipo": "tramo",
+"pk_m": 79400,
+"largo_m": 1189,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "N-340",
+"tipo": "tramo",
+"pk_m": 80650,
+"largo_m": 1187,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "N-340",
+"tipo": "fijo",
+"pk_m": 84860,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "N-340",
+"tipo": "fijo",
+"pk_m": 89250,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "N-357",
+"tipo": "fijo",
+"pk_m": 3013,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "N-357",
+"tipo": "fijo",
+"pk_m": 3515,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "N-357",
+"tipo": "fijo",
+"pk_m": 5528,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "N-357",
+"tipo": "fijo",
+"pk_m": 450,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "N-357",
+"tipo": "fijo",
+"pk_m": 3910,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "N-357b",
+"tipo": "fijo",
+"pk_m": 1219,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "N-357b",
+"tipo": "fijo",
+"pk_m": 1640,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cádiz",
+"carretera": "N-IV",
+"tipo": "fijo",
+"pk_m": 618810,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cantabria",
+"carretera": "A-67",
+"tipo": "fijo",
+"pk_m": 185050,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cantabria",
+"carretera": "A-67",
+"tipo": "fijo",
+"pk_m": 191680,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cantabria",
+"carretera": "A-67",
+"tipo": "fijo",
+"pk_m": 195400,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cantabria",
+"carretera": "A-67",
+"tipo": "fijo",
+"pk_m": 195680,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cantabria",
+"carretera": "A-8",
+"tipo": "tramo",
+"pk_m": 140425,
+"largo_m": 5839,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cantabria",
+"carretera": "A-8",
+"tipo": "fijo",
+"pk_m": 143700,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cantabria",
+"carretera": "A-8",
+"tipo": "fijo",
+"pk_m": 144480,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cantabria",
+"carretera": "A-8",
+"tipo": "tramo",
+"pk_m": 146980,
+"largo_m": 6368,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cantabria",
+"carretera": "A-8",
+"tipo": "fijo",
+"pk_m": 147500,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cantabria",
+"carretera": "A-8",
+"tipo": "fijo",
+"pk_m": 172850,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cantabria",
+"carretera": "CA-141",
+"tipo": "fijo",
+"pk_m": 21300,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cantabria",
+"carretera": "CA-142",
+"tipo": "fijo",
+"pk_m": 23360,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cantabria",
+"carretera": "N-611",
+"tipo": "fijo",
+"pk_m": 194330,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cantabria",
+"carretera": "N-629",
+"tipo": "tramo",
+"pk_m": 81150,
+"largo_m": 2560,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cantabria",
+"carretera": "N-629",
+"tipo": "tramo",
+"pk_m": 83370,
+"largo_m": 1933,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cantabria",
+"carretera": "S-10",
+"tipo": "fijo",
+"pk_m": 3400,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cantabria",
+"carretera": "S-10",
+"tipo": "fijo",
+"pk_m": 3750,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Castellón",
+"carretera": "A-23",
+"tipo": "fijo",
+"pk_m": 19800,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Castellón",
+"carretera": "AP-7",
+"tipo": "fijo",
+"pk_m": 390675,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Castellón",
+"carretera": "AP-7",
+"tipo": "fijo",
+"pk_m": 356720,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Castellón",
+"carretera": "AP-7",
+"tipo": "fijo",
+"pk_m": 374700,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Castellón",
+"carretera": "AP-7",
+"tipo": "fijo",
+"pk_m": 438300,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Castellón",
+"carretera": "CV-10",
+"tipo": "fijo",
+"pk_m": 26925,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Castellón",
+"carretera": "CV-10",
+"tipo": "fijo",
+"pk_m": 55930,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Castellón",
+"carretera": "CV-141",
+"tipo": "fijo",
+"pk_m": 2930,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Castellón",
+"carretera": "CV-149",
+"tipo": "fijo",
+"pk_m": 1400,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Castellón",
+"carretera": "CV-18",
+"tipo": "fijo",
+"pk_m": 13350,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Castellón",
+"carretera": "N-225",
+"tipo": "fijo",
+"pk_m": 5088,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Castellón",
+"carretera": "N-340",
+"tipo": "fijo",
+"pk_m": 1003520,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Castellón",
+"carretera": "N-340",
+"tipo": "fijo",
+"pk_m": 1010600,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Castellón",
+"carretera": "N-340",
+"tipo": "fijo",
+"pk_m": 1010600,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Castellón",
+"carretera": "N-340",
+"tipo": "tramo",
+"pk_m": 1033050,
+"largo_m": 2878,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Castellón",
+"carretera": "N-340",
+"tipo": "tramo",
+"pk_m": 1035800,
+"largo_m": 2879,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Castellón",
+"carretera": "N-340",
+"tipo": "tramo",
+"pk_m": 960050,
+"largo_m": 964,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Castellón",
+"carretera": "N-340",
+"tipo": "fijo",
+"pk_m": 960900,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Castellón",
+"carretera": "N-340",
+"tipo": "tramo",
+"pk_m": 961000,
+"largo_m": 973,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Castellón",
+"carretera": "N-340a",
+"tipo": "fijo",
+"pk_m": 1049450,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ciudad Real",
+"carretera": "A-4",
+"tipo": "fijo",
+"pk_m": 135641,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ciudad Real",
+"carretera": "A-4",
+"tipo": "fijo",
+"pk_m": 177500,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ciudad Real",
+"carretera": "A-4",
+"tipo": "fijo",
+"pk_m": 230800,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ciudad Real",
+"carretera": "A-4",
+"tipo": "fijo",
+"pk_m": 230800,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ciudad Real",
+"carretera": "CM-403",
+"tipo": "fijo",
+"pk_m": 89000,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ciudad Real",
+"carretera": "CM-4111",
+"tipo": "fijo",
+"pk_m": 7452,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ciudad Real",
+"carretera": "CM-4124",
+"tipo": "fijo",
+"pk_m": 22000,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ciudad Real",
+"carretera": "CM-4124",
+"tipo": "fijo",
+"pk_m": 8004,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ciudad Real",
+"carretera": "CM-420",
+"tipo": "fijo",
+"pk_m": 29155,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ciudad Real",
+"carretera": "N-401",
+"tipo": "fijo",
+"pk_m": 150203,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ciudad Real",
+"carretera": "N-401",
+"tipo": "fijo",
+"pk_m": 178750,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ciudad Real",
+"carretera": "N-430",
+"tipo": "fijo",
+"pk_m": 273979,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ciudad Real",
+"carretera": "N-430",
+"tipo": "fijo",
+"pk_m": 404783,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Córdoba",
+"carretera": "A-339",
+"tipo": "fijo",
+"pk_m": 2615,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Córdoba",
+"carretera": "A-386",
+"tipo": "fijo",
+"pk_m": 11300,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Córdoba",
+"carretera": "A-4",
+"tipo": "fijo",
+"pk_m": 416058,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Córdoba",
+"carretera": "A-4",
+"tipo": "fijo",
+"pk_m": 417588,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Córdoba",
+"carretera": "A-4",
+"tipo": "fijo",
+"pk_m": 410140,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Córdoba",
+"carretera": "A-431",
+"tipo": "fijo",
+"pk_m": 29660,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Córdoba",
+"carretera": "A-45",
+"tipo": "fijo",
+"pk_m": 52300,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Córdoba",
+"carretera": "N-432",
+"tipo": "fijo",
+"pk_m": 264000,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Córdoba",
+"carretera": "N-432",
+"tipo": "fijo",
+"pk_m": 194352,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Córdoba",
+"carretera": "N-432",
+"tipo": "fijo",
+"pk_m": 219552,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Córdoba",
+"carretera": "N-432",
+"tipo": "fijo",
+"pk_m": 302562,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Córdoba",
+"carretera": "N-432",
+"tipo": "fijo",
+"pk_m": 310918,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Córdoba",
+"carretera": "N-432",
+"tipo": "fijo",
+"pk_m": 245300,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Córdoba",
+"carretera": "N-432",
+"tipo": "fijo",
+"pk_m": 260420,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Córdoba",
+"carretera": "N-502",
+"tipo": "fijo",
+"pk_m": 380500,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "A-6",
+"tipo": "fijo",
+"pk_m": 541336,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "A-6",
+"tipo": "fijo",
+"pk_m": 561163,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "AC-11",
+"tipo": "fijo",
+"pk_m": 3129,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "AC-11",
+"tipo": "fijo",
+"pk_m": 3131,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "AC-12",
+"tipo": "fijo",
+"pk_m": 4561,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "AC-12",
+"tipo": "fijo",
+"pk_m": 8330,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "AC-221",
+"tipo": "fijo",
+"pk_m": 2550,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "AC-552",
+"tipo": "tramo",
+"pk_m": 26275,
+"largo_m": 1014,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "AC-552",
+"tipo": "tramo",
+"pk_m": 27300,
+"largo_m": 1018,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "AC-552",
+"tipo": "fijo",
+"pk_m": 3570,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "AC-840",
+"tipo": "fijo",
+"pk_m": 14800,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "AC-841",
+"tipo": "fijo",
+"pk_m": 9800,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "AG-11",
+"tipo": "fijo",
+"pk_m": 5134,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "AG-11",
+"tipo": "fijo",
+"pk_m": 10852,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "AG-11",
+"tipo": "fijo",
+"pk_m": 26579,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "AG-11",
+"tipo": "fijo",
+"pk_m": 20030,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "AG-55",
+"tipo": "tramo",
+"pk_m": 11713,
+"largo_m": 3030,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "AP-9",
+"tipo": "fijo",
+"pk_m": 83476,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "AP-9F",
+"tipo": "tramo",
+"pk_m": 31137,
+"largo_m": 1222,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "CG-1.5",
+"tipo": "fijo",
+"pk_m": 16100,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "DP-1914",
+"tipo": "fijo",
+"pk_m": 7700,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "FE-14",
+"tipo": "fijo",
+"pk_m": 4249,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "N-547",
+"tipo": "fijo",
+"pk_m": 87417,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "N-550",
+"tipo": "fijo",
+"pk_m": 76925,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "N-550",
+"tipo": "fijo",
+"pk_m": 15730,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "N-550",
+"tipo": "fijo",
+"pk_m": 55800,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "N-550",
+"tipo": "tramo",
+"pk_m": 56116,
+"largo_m": 1445,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "N-634",
+"tipo": "fijo",
+"pk_m": 680038,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Coruña, A",
+"carretera": "N-634",
+"tipo": "fijo",
+"pk_m": 695255,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cuenca",
+"carretera": "A-3",
+"tipo": "fijo",
+"pk_m": 78357,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cuenca",
+"carretera": "A-3",
+"tipo": "fijo",
+"pk_m": 156570,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cuenca",
+"carretera": "A-31",
+"tipo": "fijo",
+"pk_m": 11635,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cuenca",
+"carretera": "A-40",
+"tipo": "fijo",
+"pk_m": 299452,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cuenca",
+"carretera": "CM-200",
+"tipo": "fijo",
+"pk_m": 25283,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cuenca",
+"carretera": "CM-220",
+"tipo": "fijo",
+"pk_m": 92400,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cuenca",
+"carretera": "CM-3201",
+"tipo": "fijo",
+"pk_m": 5283,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cuenca",
+"carretera": "N-301",
+"tipo": "fijo",
+"pk_m": 190633,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cuenca",
+"carretera": "N-301",
+"tipo": "fijo",
+"pk_m": 191165,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cuenca",
+"carretera": "N-310",
+"tipo": "fijo",
+"pk_m": 191425,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cuenca",
+"carretera": "N-420",
+"tipo": "fijo",
+"pk_m": 339218,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Cuenca",
+"carretera": "N-420",
+"tipo": "fijo",
+"pk_m": 465328,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Granada",
+"carretera": "A-308",
+"tipo": "fijo",
+"pk_m": 34600,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Granada",
+"carretera": "A-395",
+"tipo": "fijo",
+"pk_m": 8723,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Granada",
+"carretera": "A-395",
+"tipo": "fijo",
+"pk_m": 12340,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Granada",
+"carretera": "A-92",
+"tipo": "fijo",
+"pk_m": 241723,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Granada",
+"carretera": "A-92",
+"tipo": "fijo",
+"pk_m": 256350,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Granada",
+"carretera": "A-92N",
+"tipo": "fijo",
+"pk_m": 9250,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Granada",
+"carretera": "GR-30",
+"tipo": "fijo",
+"pk_m": 8705,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Granada",
+"carretera": "GR-30",
+"tipo": "fijo",
+"pk_m": 17565,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Granada",
+"carretera": "GR-30",
+"tipo": "tramo",
+"pk_m": 10020,
+"largo_m": 1877,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Granada",
+"carretera": "GR-3303",
+"tipo": "fijo",
+"pk_m": 3765,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Granada",
+"carretera": "GR-3303",
+"tipo": "fijo",
+"pk_m": 2650,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Granada",
+"carretera": "GR-3424",
+"tipo": "fijo",
+"pk_m": 2160,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Granada",
+"carretera": "N-340",
+"tipo": "fijo",
+"pk_m": 339060,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Granada",
+"carretera": "N-340",
+"tipo": "fijo",
+"pk_m": 347800,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Granada",
+"carretera": "N-340",
+"tipo": "fijo",
+"pk_m": 358900,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Granada",
+"carretera": "N-432",
+"tipo": "fijo",
+"pk_m": 422900,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Granada",
+"carretera": "N-432",
+"tipo": "fijo",
+"pk_m": 425950,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Guadalajara",
+"carretera": "A-2",
+"tipo": "fijo",
+"pk_m": 122000,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Guadalajara",
+"carretera": "A-2",
+"tipo": "fijo",
+"pk_m": 53559,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Guadalajara",
+"carretera": "A-2",
+"tipo": "fijo",
+"pk_m": 136342,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Guadalajara",
+"carretera": "A-2",
+"tipo": "fijo",
+"pk_m": 50050,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Guadalajara",
+"carretera": "CM-101",
+"tipo": "fijo",
+"pk_m": 4764,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Guadalajara",
+"carretera": "CM-101",
+"tipo": "fijo",
+"pk_m": 17460,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Guadalajara",
+"carretera": "CM-1101",
+"tipo": "fijo",
+"pk_m": 12480,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Guadalajara",
+"carretera": "N-320",
+"tipo": "fijo",
+"pk_m": 241945,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Guadalajara",
+"carretera": "N-320",
+"tipo": "fijo",
+"pk_m": 306364,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Guadalajara",
+"carretera": "N-320",
+"tipo": "fijo",
+"pk_m": 309935,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Guadalajara",
+"carretera": "N-320",
+"tipo": "fijo",
+"pk_m": 310815,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Guadalajara",
+"carretera": "N-320",
+"tipo": "tramo",
+"pk_m": 259160,
+"largo_m": 4773,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Guadalajara",
+"carretera": "N-320",
+"tipo": "tramo",
+"pk_m": 264110,
+"largo_m": 4778,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huelva",
+"carretera": "A-483",
+"tipo": "fijo",
+"pk_m": 37600,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huelva",
+"carretera": "A-49",
+"tipo": "fijo",
+"pk_m": 50825,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huelva",
+"carretera": "A-49",
+"tipo": "fijo",
+"pk_m": 46300,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huelva",
+"carretera": "A-492",
+"tipo": "fijo",
+"pk_m": 8600,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huelva",
+"carretera": "A-494",
+"tipo": "fijo",
+"pk_m": 13030,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huelva",
+"carretera": "A-497",
+"tipo": "fijo",
+"pk_m": 11890,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huelva",
+"carretera": "A-497",
+"tipo": "fijo",
+"pk_m": 2600,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huelva",
+"carretera": "A-497",
+"tipo": "fijo",
+"pk_m": 3110,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huelva",
+"carretera": "H-30",
+"tipo": "fijo",
+"pk_m": 8502,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huelva",
+"carretera": "H-31",
+"tipo": "fijo",
+"pk_m": 79930,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huelva",
+"carretera": "N-433",
+"tipo": "tramo",
+"pk_m": 118332,
+"largo_m": 4620,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huelva",
+"carretera": "N-433",
+"tipo": "tramo",
+"pk_m": 122961,
+"largo_m": 4615,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huelva",
+"carretera": "N-435",
+"tipo": "fijo",
+"pk_m": 199905,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huelva",
+"carretera": "N-435",
+"tipo": "fijo",
+"pk_m": 151500,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huelva",
+"carretera": "N-435",
+"tipo": "fijo",
+"pk_m": 178290,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huelva",
+"carretera": "N-435",
+"tipo": "fijo",
+"pk_m": 180050,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huesca",
+"carretera": "A-132",
+"tipo": "fijo",
+"pk_m": 2600,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huesca",
+"carretera": "A-136",
+"tipo": "fijo",
+"pk_m": 12750,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huesca",
+"carretera": "A-136",
+"tipo": "fijo",
+"pk_m": 13500,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huesca",
+"carretera": "A-138",
+"tipo": "fijo",
+"pk_m": 10020,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huesca",
+"carretera": "A-22",
+"tipo": "fijo",
+"pk_m": 101472,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huesca",
+"carretera": "A-22",
+"tipo": "fijo",
+"pk_m": 106474,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huesca",
+"carretera": "A-23",
+"tipo": "fijo",
+"pk_m": 355200,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huesca",
+"carretera": "N-123",
+"tipo": "fijo",
+"pk_m": 3260,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huesca",
+"carretera": "N-211",
+"tipo": "fijo",
+"pk_m": 319025,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huesca",
+"carretera": "N-230",
+"tipo": "fijo",
+"pk_m": 48250,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huesca",
+"carretera": "N-240",
+"tipo": "fijo",
+"pk_m": 202002,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huesca",
+"carretera": "N-240",
+"tipo": "fijo",
+"pk_m": 186830,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huesca",
+"carretera": "N-260",
+"tipo": "fijo",
+"pk_m": 433795,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huesca",
+"carretera": "N-260a",
+"tipo": "fijo",
+"pk_m": 516145,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huesca",
+"carretera": "N-330",
+"tipo": "fijo",
+"pk_m": 629605,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huesca",
+"carretera": "N-330",
+"tipo": "fijo",
+"pk_m": 667435,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huesca",
+"carretera": "N-330",
+"tipo": "fijo",
+"pk_m": 668655,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huesca",
+"carretera": "N-330",
+"tipo": "fijo",
+"pk_m": 670101,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huesca",
+"carretera": "N-330",
+"tipo": "fijo",
+"pk_m": 671745,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huesca",
+"carretera": "N-330",
+"tipo": "fijo",
+"pk_m": 628090,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Huesca",
+"carretera": "N-II",
+"tipo": "fijo",
+"pk_m": 422150,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Jaén",
+"carretera": "A-302",
+"tipo": "fijo",
+"pk_m": 12940,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Jaén",
+"carretera": "A-306",
+"tipo": "fijo",
+"pk_m": 33800,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Jaén",
+"carretera": "A-306",
+"tipo": "fijo",
+"pk_m": 55870,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Jaén",
+"carretera": "A-311",
+"tipo": "fijo",
+"pk_m": 25500,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Jaén",
+"carretera": "A-312",
+"tipo": "fijo",
+"pk_m": 35900,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Jaén",
+"carretera": "A-316",
+"tipo": "fijo",
+"pk_m": 4000,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Jaén",
+"carretera": "A-316",
+"tipo": "fijo",
+"pk_m": 92000,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Jaén",
+"carretera": "A-316",
+"tipo": "fijo",
+"pk_m": 59720,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Jaén",
+"carretera": "A-319",
+"tipo": "fijo",
+"pk_m": 7700,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Jaén",
+"carretera": "A-4",
+"tipo": "tramo",
+"pk_m": 245229,
+"largo_m": 3130,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Jaén",
+"carretera": "A-401",
+"tipo": "fijo",
+"pk_m": 20100,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Jaén",
+"carretera": "A-44",
+"tipo": "fijo",
+"pk_m": 76373,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Jaén",
+"carretera": "A-44",
+"tipo": "fijo",
+"pk_m": 39010,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Jaén",
+"carretera": "A-44",
+"tipo": "fijo",
+"pk_m": 42600,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Jaén",
+"carretera": "A-6050",
+"tipo": "fijo",
+"pk_m": 950,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Jaén",
+"carretera": "N-322",
+"tipo": "fijo",
+"pk_m": 233100,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Jaén",
+"carretera": "N-432",
+"tipo": "fijo",
+"pk_m": 384528,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Jaén",
+"carretera": "N-432",
+"tipo": "fijo",
+"pk_m": 391700,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "León",
+"carretera": "A-6",
+"tipo": "fijo",
+"pk_m": 343000,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "León",
+"carretera": "A-6",
+"tipo": "fijo",
+"pk_m": 326173,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "León",
+"carretera": "A-6",
+"tipo": "fijo",
+"pk_m": 347911,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "León",
+"carretera": "A-6",
+"tipo": "fijo",
+"pk_m": 380719,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "León",
+"carretera": "A-6",
+"tipo": "fijo",
+"pk_m": 397638,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "León",
+"carretera": "A-6",
+"tipo": "fijo",
+"pk_m": 426677,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "León",
+"carretera": "A-66",
+"tipo": "fijo",
+"pk_m": 160573,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "León",
+"carretera": "A-66",
+"tipo": "fijo",
+"pk_m": 146630,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "León",
+"carretera": "A-66",
+"tipo": "fijo",
+"pk_m": 146650,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "León",
+"carretera": "AP-66",
+"tipo": "fijo",
+"pk_m": 140879,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "León",
+"carretera": "CL-623",
+"tipo": "fijo",
+"pk_m": 7110,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "León",
+"carretera": "LE-311",
+"tipo": "fijo",
+"pk_m": 11250,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "León",
+"carretera": "N-120",
+"tipo": "fijo",
+"pk_m": 309000,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "León",
+"carretera": "N-120",
+"tipo": "fijo",
+"pk_m": 311530,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "León",
+"carretera": "N-120",
+"tipo": "fijo",
+"pk_m": 312260,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Lugo",
+"carretera": "A-6",
+"tipo": "fijo",
+"pk_m": 435045,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Lugo",
+"carretera": "A-6",
+"tipo": "fijo",
+"pk_m": 470054,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Lugo",
+"carretera": "A-6",
+"tipo": "fijo",
+"pk_m": 519562,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Lugo",
+"carretera": "A-6",
+"tipo": "fijo",
+"pk_m": 529558,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Lugo",
+"carretera": "A-6",
+"tipo": "fijo",
+"pk_m": 452270,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Lugo",
+"carretera": "A-8",
+"tipo": "fijo",
+"pk_m": 555255,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Lugo",
+"carretera": "A-8",
+"tipo": "fijo",
+"pk_m": 579159,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Lugo",
+"carretera": "A-8",
+"tipo": "tramo",
+"pk_m": 506280,
+"largo_m": 1182,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Lugo",
+"carretera": "A-8",
+"tipo": "tramo",
+"pk_m": 545115,
+"largo_m": 5116,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Lugo",
+"carretera": "A-8",
+"tipo": "fijo",
+"pk_m": 580810,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Lugo",
+"carretera": "CG-2.2",
+"tipo": "fijo",
+"pk_m": 35500,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Lugo",
+"carretera": "LU-540",
+"tipo": "fijo",
+"pk_m": 35000,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Lugo",
+"carretera": "LU-541",
+"tipo": "fijo",
+"pk_m": 14732,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Lugo",
+"carretera": "LU-862",
+"tipo": "fijo",
+"pk_m": 74150,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Lugo",
+"carretera": "N-120",
+"tipo": "fijo",
+"pk_m": 542009,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Lugo",
+"carretera": "N-VI",
+"tipo": "fijo",
+"pk_m": 503122,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "A-1",
+"tipo": "fijo",
+"pk_m": 22092,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "A-1",
+"tipo": "fijo",
+"pk_m": 24396,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "A-1",
+"tipo": "fijo",
+"pk_m": 14560,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "A-2",
+"tipo": "fijo",
+"pk_m": 15040,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "A-2",
+"tipo": "fijo",
+"pk_m": 15900,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "A-3",
+"tipo": "fijo",
+"pk_m": 16379,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "A-3",
+"tipo": "fijo",
+"pk_m": 20003,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "A-3",
+"tipo": "fijo",
+"pk_m": 48479,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "A-3",
+"tipo": "fijo",
+"pk_m": 41450,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "A-4",
+"tipo": "fijo",
+"pk_m": 12462,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "A-4",
+"tipo": "fijo",
+"pk_m": 13335,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "A-42",
+"tipo": "fijo",
+"pk_m": 13605,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "A-42",
+"tipo": "fijo",
+"pk_m": 27367,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "A-5",
+"tipo": "fijo",
+"pk_m": 12532,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "A-5",
+"tipo": "fijo",
+"pk_m": 23004,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "A-6",
+"tipo": "fijo",
+"pk_m": 16722,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "A-6",
+"tipo": "fijo",
+"pk_m": 18270,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "A-6",
+"tipo": "fijo",
+"pk_m": 7750,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "AP-6",
+"tipo": "tramo",
+"pk_m": 49263,
+"largo_m": 7584,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-100",
+"tipo": "fijo",
+"pk_m": 22940,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-111",
+"tipo": "fijo",
+"pk_m": 131,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-111",
+"tipo": "fijo",
+"pk_m": 290,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-111",
+"tipo": "fijo",
+"pk_m": 356,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-14",
+"tipo": "fijo",
+"pk_m": 1680,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-300",
+"tipo": "fijo",
+"pk_m": 31325,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-300",
+"tipo": "fijo",
+"pk_m": 23850,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-40",
+"tipo": "fijo",
+"pk_m": 35365,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-40",
+"tipo": "fijo",
+"pk_m": 52785,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-40",
+"tipo": "fijo",
+"pk_m": 20200,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-40",
+"tipo": "fijo",
+"pk_m": 23200,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-404",
+"tipo": "fijo",
+"pk_m": 701,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-404",
+"tipo": "fijo",
+"pk_m": 27500,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-408",
+"tipo": "fijo",
+"pk_m": 2900,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-45",
+"tipo": "fijo",
+"pk_m": 6175,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-45",
+"tipo": "fijo",
+"pk_m": 14873,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-50",
+"tipo": "fijo",
+"pk_m": 54143,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-501",
+"tipo": "tramo",
+"pk_m": 42375,
+"largo_m": 3812,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-501",
+"tipo": "tramo",
+"pk_m": 46224,
+"largo_m": 3818,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-505",
+"tipo": "fijo",
+"pk_m": 12532,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-505",
+"tipo": "fijo",
+"pk_m": 42702,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-506",
+"tipo": "fijo",
+"pk_m": 17715,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-506",
+"tipo": "fijo",
+"pk_m": 17715,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-513",
+"tipo": "fijo",
+"pk_m": 12243,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-521",
+"tipo": "tramo",
+"pk_m": 26915,
+"largo_m": 970,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-521",
+"tipo": "tramo",
+"pk_m": 27885,
+"largo_m": 970,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-601",
+"tipo": "fijo",
+"pk_m": 930,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-607",
+"tipo": "fijo",
+"pk_m": 15448,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "M-607",
+"tipo": "fijo",
+"pk_m": 18532,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "N-320",
+"tipo": "tramo",
+"pk_m": 318005,
+"largo_m": 11823,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "N-320",
+"tipo": "tramo",
+"pk_m": 329970,
+"largo_m": 11822,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "N-400",
+"tipo": "fijo",
+"pk_m": 27920,
+"largo_m": null,
+"sentido": "ambos",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "N-VI",
+"tipo": "fijo",
+"pk_m": 56415,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Madrid",
+"carretera": "N-VI",
+"tipo": "fijo",
+"pk_m": 54490,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Málaga",
+"carretera": "A-355",
+"tipo": "tramo",
+"pk_m": 990,
+"largo_m": 3411,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Málaga",
+"carretera": "A-355",
+"tipo": "fijo",
+"pk_m": 28500,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Málaga",
+"carretera": "A-355",
+"tipo": "tramo",
+"pk_m": 4450,
+"largo_m": 3401,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Málaga",
+"carretera": "A-356",
+"tipo": "fijo",
+"pk_m": 36525,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Málaga",
+"carretera": "A-357",
+"tipo": "fijo",
+"pk_m": 38925,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Málaga",
+"carretera": "A-367",
+"tipo": "fijo",
+"pk_m": 22800,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Málaga",
+"carretera": "A-377",
+"tipo": "tramo",
+"pk_m": 5600,
+"largo_m": 3370,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Málaga",
+"carretera": "A-384",
+"tipo": "fijo",
+"pk_m": 89600,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Málaga",
+"carretera": "A-397",
+"tipo": "fijo",
+"pk_m": 7000,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Málaga",
+"carretera": "A-397",
+"tipo": "fijo",
+"pk_m": 11050,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Málaga",
+"carretera": "A-397",
+"tipo": "tramo",
+"pk_m": 28020,
+"largo_m": 2059,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Málaga",
+"carretera": "A-397",
+"tipo": "tramo",
+"pk_m": 30050,
+"largo_m": 2055,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Málaga",
+"carretera": "A-45",
+"tipo": "fijo",
+"pk_m": 103300,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Málaga",
+"carretera": "A-45",
+"tipo": "fijo",
+"pk_m": 118090,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Málaga",
+"carretera": "A-45",
+"tipo": "tramo",
+"pk_m": 128780,
+"largo_m": 2822,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Málaga",
+"carretera": "A-7",
+"tipo": "fijo",
+"pk_m": 968236,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Málaga",
+"carretera": "A-7",
+"tipo": "tramo",
+"pk_m": 1019700,
+"largo_m": 5217,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Málaga",
+"carretera": "A-7",
+"tipo": "fijo",
+"pk_m": 1049400,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Málaga",
+"carretera": "A-7",
+"tipo": "fijo",
+"pk_m": 978950,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Málaga",
+"carretera": "A-7052",
+"tipo": "fijo",
+"pk_m": 6500,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Málaga",
+"carretera": "A-7052",
+"tipo": "fijo",
+"pk_m": 7500,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Málaga",
+"carretera": "A-7053",
+"tipo": "fijo",
+"pk_m": 11100,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Málaga",
+"carretera": "A-7054",
+"tipo": "fijo",
+"pk_m": 3500,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Málaga",
+"carretera": "A-7054",
+"tipo": "fijo",
+"pk_m": 8750,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Málaga",
+"carretera": "MA-20",
+"tipo": "tramo",
+"pk_m": 10300,
+"largo_m": 994,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Málaga",
+"carretera": "MA-20",
+"tipo": "fijo",
+"pk_m": 10450,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Murcia",
+"carretera": "A-30",
+"tipo": "fijo",
+"pk_m": 112936,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Murcia",
+"carretera": "A-30",
+"tipo": "fijo",
+"pk_m": 179414,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Murcia",
+"carretera": "A-30",
+"tipo": "fijo",
+"pk_m": 190453,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Murcia",
+"carretera": "A-7",
+"tipo": "fijo",
+"pk_m": 562786,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Murcia",
+"carretera": "A-7",
+"tipo": "fijo",
+"pk_m": 568028,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Murcia",
+"carretera": "MU-30",
+"tipo": "fijo",
+"pk_m": 3060,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Murcia",
+"carretera": "MU-32",
+"tipo": "fijo",
+"pk_m": 13100,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Murcia",
+"carretera": "RM-11",
+"tipo": "fijo",
+"pk_m": 12998,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Murcia",
+"carretera": "RM-11",
+"tipo": "fijo",
+"pk_m": 18308,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Murcia",
+"carretera": "RM-12",
+"tipo": "fijo",
+"pk_m": 17537,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Murcia",
+"carretera": "RM-15",
+"tipo": "fijo",
+"pk_m": 13002,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Murcia",
+"carretera": "RM-19",
+"tipo": "fijo",
+"pk_m": 17799,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Murcia",
+"carretera": "RM-602",
+"tipo": "fijo",
+"pk_m": 5093,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Murcia",
+"carretera": "RM-603",
+"tipo": "tramo",
+"pk_m": 1400,
+"largo_m": 1337,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Murcia",
+"carretera": "RM-603",
+"tipo": "tramo",
+"pk_m": 2650,
+"largo_m": 1335,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Murcia",
+"carretera": "RM-620",
+"tipo": "fijo",
+"pk_m": 4228,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Murcia",
+"carretera": "RM-714",
+"tipo": "fijo",
+"pk_m": 8908,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ourense",
+"carretera": "A-52",
+"tipo": "fijo",
+"pk_m": 170000,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ourense",
+"carretera": "A-52",
+"tipo": "fijo",
+"pk_m": 123822,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ourense",
+"carretera": "A-52",
+"tipo": "fijo",
+"pk_m": 162247,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ourense",
+"carretera": "A-52",
+"tipo": "fijo",
+"pk_m": 193939,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ourense",
+"carretera": "A-52",
+"tipo": "fijo",
+"pk_m": 222025,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ourense",
+"carretera": "A-52",
+"tipo": "fijo",
+"pk_m": 251022,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ourense",
+"carretera": "A-52",
+"tipo": "fijo",
+"pk_m": 254105,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ourense",
+"carretera": "AG-53",
+"tipo": "fijo",
+"pk_m": 71100,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ourense",
+"carretera": "N-120",
+"tipo": "fijo",
+"pk_m": 459068,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ourense",
+"carretera": "N-120",
+"tipo": "fijo",
+"pk_m": 550740,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ourense",
+"carretera": "N-525",
+"tipo": "fijo",
+"pk_m": 237880,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ourense",
+"carretera": "N-525",
+"tipo": "fijo",
+"pk_m": 244760,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ourense",
+"carretera": "N-525",
+"tipo": "tramo",
+"pk_m": 245985,
+"largo_m": 3626,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ourense",
+"carretera": "N-541",
+"tipo": "fijo",
+"pk_m": 29400,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ourense",
+"carretera": "OU-525",
+"tipo": "fijo",
+"pk_m": 230694,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ourense",
+"carretera": "OU-536",
+"tipo": "tramo",
+"pk_m": 28040,
+"largo_m": 2176,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Ourense",
+"carretera": "OU-540",
+"tipo": "fijo",
+"pk_m": 6525,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palencia",
+"carretera": "A-231",
+"tipo": "fijo",
+"pk_m": 83600,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palencia",
+"carretera": "A-62",
+"tipo": "fijo",
+"pk_m": 57299,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palencia",
+"carretera": "A-62",
+"tipo": "fijo",
+"pk_m": 77205,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palencia",
+"carretera": "A-62",
+"tipo": "fijo",
+"pk_m": 96930,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palencia",
+"carretera": "A-67",
+"tipo": "fijo",
+"pk_m": 7150,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palencia",
+"carretera": "CL-613",
+"tipo": "tramo",
+"pk_m": 11920,
+"largo_m": 3489,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palencia",
+"carretera": "CL-613",
+"tipo": "tramo",
+"pk_m": 15410,
+"largo_m": 17456,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palencia",
+"carretera": "CL-613",
+"tipo": "tramo",
+"pk_m": 15410,
+"largo_m": 3487,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palencia",
+"carretera": "CL-613",
+"tipo": "tramo",
+"pk_m": 32700,
+"largo_m": 17454,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palencia",
+"carretera": "CL-615",
+"tipo": "tramo",
+"pk_m": 1706,
+"largo_m": 23136,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palencia",
+"carretera": "CL-615",
+"tipo": "tramo",
+"pk_m": 34610,
+"largo_m": 32895,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palencia",
+"carretera": "N-610",
+"tipo": "fijo",
+"pk_m": 12690,
+"largo_m": null,
+"sentido": "ambos",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palencia",
+"carretera": "P-900",
+"tipo": "fijo",
+"pk_m": 1600,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palmas, Las",
+"carretera": "FV-2",
+"tipo": "fijo",
+"pk_m": 1285,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palmas, Las",
+"carretera": "FV-2",
+"tipo": "fijo",
+"pk_m": 574,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palmas, Las",
+"carretera": "GC-1",
+"tipo": "fijo",
+"pk_m": 42203,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palmas, Las",
+"carretera": "GC-1",
+"tipo": "fijo",
+"pk_m": 56654,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palmas, Las",
+"carretera": "GC-1",
+"tipo": "fijo",
+"pk_m": 15100,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palmas, Las",
+"carretera": "GC-1",
+"tipo": "fijo",
+"pk_m": 15300,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palmas, Las",
+"carretera": "GC-1",
+"tipo": "fijo",
+"pk_m": 5350,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palmas, Las",
+"carretera": "GC-20",
+"tipo": "fijo",
+"pk_m": 2700,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palmas, Las",
+"carretera": "GC-23",
+"tipo": "tramo",
+"pk_m": 4030,
+"largo_m": 2591,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palmas, Las",
+"carretera": "GC-3",
+"tipo": "fijo",
+"pk_m": 1500,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palmas, Las",
+"carretera": "GC-3",
+"tipo": "fijo",
+"pk_m": 4660,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palmas, Las",
+"carretera": "LZ-2",
+"tipo": "fijo",
+"pk_m": 1215,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palmas, Las",
+"carretera": "LZ-2",
+"tipo": "fijo",
+"pk_m": 1280,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palmas, Las",
+"carretera": "LZ-30",
+"tipo": "fijo",
+"pk_m": 16625,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palmas, Las",
+"carretera": "LZ-30",
+"tipo": "fijo",
+"pk_m": 21615,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palmas, Las",
+"carretera": "LZ-56",
+"tipo": "fijo",
+"pk_m": 5195,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palmas, Las",
+"carretera": "LZ-56",
+"tipo": "fijo",
+"pk_m": 880,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palmas, Las",
+"carretera": "LZ-56",
+"tipo": "fijo",
+"pk_m": 3760,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palmas, Las",
+"carretera": "LZ-67",
+"tipo": "tramo",
+"pk_m": 16220,
+"largo_m": 5504,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Palmas, Las",
+"carretera": "LZ-67",
+"tipo": "tramo",
+"pk_m": 20160,
+"largo_m": 5490,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Pontevedra",
+"carretera": "A-52",
+"tipo": "fijo",
+"pk_m": 282588,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Pontevedra",
+"carretera": "A-55",
+"tipo": "fijo",
+"pk_m": 5627,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Pontevedra",
+"carretera": "A-55",
+"tipo": "fijo",
+"pk_m": 7712,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Pontevedra",
+"carretera": "A-55",
+"tipo": "fijo",
+"pk_m": 9237,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Pontevedra",
+"carretera": "A-55",
+"tipo": "fijo",
+"pk_m": 15926,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Pontevedra",
+"carretera": "A-55",
+"tipo": "fijo",
+"pk_m": 11780,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Pontevedra",
+"carretera": "A-55",
+"tipo": "fijo",
+"pk_m": 12250,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Pontevedra",
+"carretera": "AG-41",
+"tipo": "fijo",
+"pk_m": 4495,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Pontevedra",
+"carretera": "AG-41",
+"tipo": "fijo",
+"pk_m": 16925,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Pontevedra",
+"carretera": "AP-9",
+"tipo": "fijo",
+"pk_m": 131385,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Pontevedra",
+"carretera": "AP-9",
+"tipo": "tramo",
+"pk_m": 149480,
+"largo_m": 5441,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Pontevedra",
+"carretera": "AP-9",
+"tipo": "tramo",
+"pk_m": 158980,
+"largo_m": 3662,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Pontevedra",
+"carretera": "AP-9V",
+"tipo": "fijo",
+"pk_m": 2819,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Pontevedra",
+"carretera": "AP-9V",
+"tipo": "fijo",
+"pk_m": 1680,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Pontevedra",
+"carretera": "N-120",
+"tipo": "fijo",
+"pk_m": 646500,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Pontevedra",
+"carretera": "N-550",
+"tipo": "fijo",
+"pk_m": 90675,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Pontevedra",
+"carretera": "N-550",
+"tipo": "fijo",
+"pk_m": 146933,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Pontevedra",
+"carretera": "N-550",
+"tipo": "fijo",
+"pk_m": 108930,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Pontevedra",
+"carretera": "N-550",
+"tipo": "tramo",
+"pk_m": 126930,
+"largo_m": 2453,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Pontevedra",
+"carretera": "N-550",
+"tipo": "fijo",
+"pk_m": 84150,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Pontevedra",
+"carretera": "N-640",
+"tipo": "fijo",
+"pk_m": 235410,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Pontevedra",
+"carretera": "PO-552",
+"tipo": "fijo",
+"pk_m": 28950,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Pontevedra",
+"carretera": "VG-20",
+"tipo": "fijo",
+"pk_m": 10280,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Pontevedra",
+"carretera": "VG-4.4",
+"tipo": "fijo",
+"pk_m": 7000,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Rioja, La",
+"carretera": "A-12",
+"tipo": "fijo",
+"pk_m": 123970,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Rioja, La",
+"carretera": "A-13",
+"tipo": "fijo",
+"pk_m": 2480,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Rioja, La",
+"carretera": "AP-68",
+"tipo": "fijo",
+"pk_m": 174192,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Rioja, La",
+"carretera": "AP-68",
+"tipo": "fijo",
+"pk_m": 175900,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Rioja, La",
+"carretera": "AP-68",
+"tipo": "fijo",
+"pk_m": 78890,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Rioja, La",
+"carretera": "AP-68",
+"tipo": "fijo",
+"pk_m": 86100,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Rioja, La",
+"carretera": "LO-20",
+"tipo": "fijo",
+"pk_m": 14950,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Rioja, La",
+"carretera": "LR-250",
+"tipo": "fijo",
+"pk_m": 3484,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Rioja, La",
+"carretera": "N-111",
+"tipo": "fijo",
+"pk_m": 317350,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Rioja, La",
+"carretera": "N-232",
+"tipo": "fijo",
+"pk_m": 441863,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Rioja, La",
+"carretera": "N-232",
+"tipo": "fijo",
+"pk_m": 371800,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Rioja, La",
+"carretera": "N-232",
+"tipo": "fijo",
+"pk_m": 392630,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Salamanca",
+"carretera": "A-62",
+"tipo": "fijo",
+"pk_m": 207100,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Salamanca",
+"carretera": "A-62",
+"tipo": "fijo",
+"pk_m": 233350,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Salamanca",
+"carretera": "A-62",
+"tipo": "fijo",
+"pk_m": 233600,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Salamanca",
+"carretera": "A-66",
+"tipo": "fijo",
+"pk_m": 340425,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Salamanca",
+"carretera": "CL-517",
+"tipo": "tramo",
+"pk_m": 16350,
+"largo_m": 11937,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Salamanca",
+"carretera": "CL-517",
+"tipo": "tramo",
+"pk_m": 4380,
+"largo_m": 11931,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Salamanca",
+"carretera": "N-501",
+"tipo": "fijo",
+"pk_m": 76800,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Salamanca",
+"carretera": "N-630",
+"tipo": "fijo",
+"pk_m": 374043,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Salamanca",
+"carretera": "N-630",
+"tipo": "fijo",
+"pk_m": 364950,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Salamanca",
+"carretera": "SA-20",
+"tipo": "tramo",
+"pk_m": 92436,
+"largo_m": 475,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Salamanca",
+"carretera": "SA-20",
+"tipo": "fijo",
+"pk_m": 93550,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Santa Cruz de Tenerife",
+"carretera": "LP-3",
+"tipo": "fijo",
+"pk_m": 20172,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Santa Cruz de Tenerife",
+"carretera": "TF-1",
+"tipo": "fijo",
+"pk_m": 59271,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Santa Cruz de Tenerife",
+"carretera": "TF-1",
+"tipo": "fijo",
+"pk_m": 13850,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Santa Cruz de Tenerife",
+"carretera": "TF-1",
+"tipo": "fijo",
+"pk_m": 76940,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Santa Cruz de Tenerife",
+"carretera": "TF-13",
+"tipo": "fijo",
+"pk_m": 510,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Santa Cruz de Tenerife",
+"carretera": "TF-13",
+"tipo": "fijo",
+"pk_m": 840,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Santa Cruz de Tenerife",
+"carretera": "TF-2",
+"tipo": "fijo",
+"pk_m": 1110,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Santa Cruz de Tenerife",
+"carretera": "TF-5",
+"tipo": "fijo",
+"pk_m": 15009,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Santa Cruz de Tenerife",
+"carretera": "TF-5",
+"tipo": "fijo",
+"pk_m": 20662,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Santa Cruz de Tenerife",
+"carretera": "TF-5",
+"tipo": "tramo",
+"pk_m": 20660,
+"largo_m": 1720,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Santa Cruz de Tenerife",
+"carretera": "TF-5",
+"tipo": "tramo",
+"pk_m": 22440,
+"largo_m": 1640,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Santa Cruz de Tenerife",
+"carretera": "TF-5",
+"tipo": "fijo",
+"pk_m": 49400,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Santa Cruz de Tenerife",
+"carretera": "TF-65",
+"tipo": "fijo",
+"pk_m": 11240,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Santa Cruz de Tenerife",
+"carretera": "TF-652",
+"tipo": "fijo",
+"pk_m": 2900,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Santa Cruz de Tenerife",
+"carretera": "TF-655",
+"tipo": "tramo",
+"pk_m": 2165,
+"largo_m": 958,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Santa Cruz de Tenerife",
+"carretera": "TF-655",
+"tipo": "tramo",
+"pk_m": 3132,
+"largo_m": 957,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Santa Cruz de Tenerife",
+"carretera": "TF-66",
+"tipo": "fijo",
+"pk_m": 9000,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Segovia",
+"carretera": "A-1",
+"tipo": "fijo",
+"pk_m": 138149,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Segovia",
+"carretera": "A-1",
+"tipo": "fijo",
+"pk_m": 125490,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Segovia",
+"carretera": "AP-6",
+"tipo": "fijo",
+"pk_m": 69973,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Segovia",
+"carretera": "AP-6",
+"tipo": "tramo",
+"pk_m": 56608,
+"largo_m": 3482,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Segovia",
+"carretera": "N-110",
+"tipo": "fijo",
+"pk_m": 208000,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Segovia",
+"carretera": "N-110",
+"tipo": "fijo",
+"pk_m": 113195,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Segovia",
+"carretera": "N-110",
+"tipo": "tramo",
+"pk_m": 158700,
+"largo_m": 2620,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Segovia",
+"carretera": "N-110",
+"tipo": "tramo",
+"pk_m": 161300,
+"largo_m": 2621,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Segovia",
+"carretera": "N-601",
+"tipo": "fijo",
+"pk_m": 113300,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Segovia",
+"carretera": "N-VI",
+"tipo": "fijo",
+"pk_m": 57445,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Segovia",
+"carretera": "N-VI",
+"tipo": "fijo",
+"pk_m": 59283,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Segovia",
+"carretera": "N-VI",
+"tipo": "fijo",
+"pk_m": 71260,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Segovia",
+"carretera": "SG-205",
+"tipo": "fijo",
+"pk_m": 24300,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "A-376",
+"tipo": "fijo",
+"pk_m": 2995,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "A-376",
+"tipo": "fijo",
+"pk_m": 22800,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "A-394",
+"tipo": "fijo",
+"pk_m": 6055,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "A-4",
+"tipo": "fijo",
+"pk_m": 484238,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "A-4",
+"tipo": "fijo",
+"pk_m": 495661,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "A-4",
+"tipo": "tramo",
+"pk_m": 531000,
+"largo_m": 1680,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "A-436",
+"tipo": "fijo",
+"pk_m": 11509,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "A-473",
+"tipo": "fijo",
+"pk_m": 8995,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "A-49",
+"tipo": "fijo",
+"pk_m": 500,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "A-49",
+"tipo": "fijo",
+"pk_m": 700,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "A-66",
+"tipo": "fijo",
+"pk_m": 795570,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "A-8005",
+"tipo": "fijo",
+"pk_m": 5818,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "A-8057",
+"tipo": "fijo",
+"pk_m": 460,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "A-8057",
+"tipo": "fijo",
+"pk_m": 670,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "A-8058",
+"tipo": "fijo",
+"pk_m": 10170,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "A-8058",
+"tipo": "fijo",
+"pk_m": 4930,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "A-8077",
+"tipo": "fijo",
+"pk_m": 3180,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "A-92",
+"tipo": "fijo",
+"pk_m": 10895,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "A-92",
+"tipo": "fijo",
+"pk_m": 83844,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "A-92",
+"tipo": "fijo",
+"pk_m": 797,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "A-92",
+"tipo": "fijo",
+"pk_m": 800,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "A-92",
+"tipo": "fijo",
+"pk_m": 29150,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "N-433",
+"tipo": "fijo",
+"pk_m": 38500,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "N-433",
+"tipo": "fijo",
+"pk_m": 44320,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "SE-020",
+"tipo": "fijo",
+"pk_m": 2738,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "SE-30",
+"tipo": "fijo",
+"pk_m": 9887,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "SE-30",
+"tipo": "fijo",
+"pk_m": 11106,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "SE-30",
+"tipo": "fijo",
+"pk_m": 11114,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "SE-30",
+"tipo": "fijo",
+"pk_m": 446,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "SE-30",
+"tipo": "fijo",
+"pk_m": 622,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "SE-30",
+"tipo": "fijo",
+"pk_m": 10180,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Sevilla",
+"carretera": "SE-30",
+"tipo": "fijo",
+"pk_m": 10530,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Soria",
+"carretera": "A-2",
+"tipo": "fijo",
+"pk_m": 141431,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Soria",
+"carretera": "A-2",
+"tipo": "fijo",
+"pk_m": 151894,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Soria",
+"carretera": "CL-101",
+"tipo": "fijo",
+"pk_m": 32300,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Soria",
+"carretera": "CL-101",
+"tipo": "fijo",
+"pk_m": 7020,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Soria",
+"carretera": "N-111",
+"tipo": "fijo",
+"pk_m": 237650,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Soria",
+"carretera": "N-122",
+"tipo": "fijo",
+"pk_m": 132756,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Soria",
+"carretera": "N-122",
+"tipo": "fijo",
+"pk_m": 142260,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Soria",
+"carretera": "N-122",
+"tipo": "fijo",
+"pk_m": 171650,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Soria",
+"carretera": "N-234",
+"tipo": "tramo",
+"pk_m": 337565,
+"largo_m": 2815,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Soria",
+"carretera": "N-234",
+"tipo": "tramo",
+"pk_m": 340390,
+"largo_m": 2815,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Soria",
+"carretera": "N-234",
+"tipo": "fijo",
+"pk_m": 406800,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Teruel",
+"carretera": "A-23",
+"tipo": "fijo",
+"pk_m": 165440,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Teruel",
+"carretera": "A-23",
+"tipo": "fijo",
+"pk_m": 88600,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Teruel",
+"carretera": "N-211",
+"tipo": "fijo",
+"pk_m": 228153,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Teruel",
+"carretera": "N-232",
+"tipo": "fijo",
+"pk_m": 169815,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Teruel",
+"carretera": "N-232",
+"tipo": "fijo",
+"pk_m": 128950,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Teruel",
+"carretera": "N-232",
+"tipo": "fijo",
+"pk_m": 137820,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Teruel",
+"carretera": "N-234",
+"tipo": "fijo",
+"pk_m": 75808,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Teruel",
+"carretera": "N-234",
+"tipo": "fijo",
+"pk_m": 119660,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Teruel",
+"carretera": "N-420",
+"tipo": "fijo",
+"pk_m": 623985,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Teruel",
+"carretera": "N-420",
+"tipo": "fijo",
+"pk_m": 776975,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "A-4",
+"tipo": "fijo",
+"pk_m": 40406,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "A-4",
+"tipo": "fijo",
+"pk_m": 41409,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "A-4",
+"tipo": "fijo",
+"pk_m": 95748,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "A-4",
+"tipo": "fijo",
+"pk_m": 67610,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "A-42",
+"tipo": "fijo",
+"pk_m": 44600,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "A-42",
+"tipo": "fijo",
+"pk_m": 55700,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "A-42",
+"tipo": "fijo",
+"pk_m": 55700,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "A-42",
+"tipo": "fijo",
+"pk_m": 71400,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "A-5",
+"tipo": "fijo",
+"pk_m": 57864,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "A-5",
+"tipo": "fijo",
+"pk_m": 139459,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "A-5",
+"tipo": "tramo",
+"pk_m": 85350,
+"largo_m": 1652,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "CM-4000",
+"tipo": "fijo",
+"pk_m": 17100,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "CM-4004",
+"tipo": "fijo",
+"pk_m": 14252,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "CM-4008",
+"tipo": "fijo",
+"pk_m": 2800,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "CM-4008",
+"tipo": "fijo",
+"pk_m": 4910,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "CM-4010",
+"tipo": "fijo",
+"pk_m": 1800,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "CM-410",
+"tipo": "fijo",
+"pk_m": 107087,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "CM-42",
+"tipo": "fijo",
+"pk_m": 39800,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "CM-5007",
+"tipo": "fijo",
+"pk_m": 9932,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "M-305",
+"tipo": "fijo",
+"pk_m": 700,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "N-301",
+"tipo": "fijo",
+"pk_m": 83401,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "N-301",
+"tipo": "fijo",
+"pk_m": 132537,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "N-301",
+"tipo": "tramo",
+"pk_m": 70765,
+"largo_m": 6387,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "N-301",
+"tipo": "tramo",
+"pk_m": 77080,
+"largo_m": 6395,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "N-401",
+"tipo": "fijo",
+"pk_m": 111367,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "N-401",
+"tipo": "fijo",
+"pk_m": 148280,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "N-401",
+"tipo": "fijo",
+"pk_m": 82600,
+"largo_m": null,
+"sentido": "ambos",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "N-401a",
+"tipo": "tramo",
+"pk_m": 91620,
+"largo_m": 2374,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "N-401a",
+"tipo": "tramo",
+"pk_m": 93860,
+"largo_m": 2372,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "N-403",
+"tipo": "tramo",
+"pk_m": 48990,
+"largo_m": 2498,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "N-403",
+"tipo": "tramo",
+"pk_m": 51380,
+"largo_m": 2494,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Toledo",
+"carretera": "N-502",
+"tipo": "fijo",
+"pk_m": 110259,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "A-3",
+"tipo": "fijo",
+"pk_m": 247571,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "A-3",
+"tipo": "fijo",
+"pk_m": 314878,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "A-3",
+"tipo": "fijo",
+"pk_m": 292130,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "A-3",
+"tipo": "tramo",
+"pk_m": 349150,
+"largo_m": 2046,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "A-35",
+"tipo": "fijo",
+"pk_m": 43302,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "A-7",
+"tipo": "fijo",
+"pk_m": 326403,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "A-7",
+"tipo": "fijo",
+"pk_m": 337389,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "A-7",
+"tipo": "fijo",
+"pk_m": 344637,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "A-7",
+"tipo": "fijo",
+"pk_m": 349655,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "A-7",
+"tipo": "fijo",
+"pk_m": 305100,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "A-7",
+"tipo": "fijo",
+"pk_m": 337450,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "A-7",
+"tipo": "fijo",
+"pk_m": 352030,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "A-7",
+"tipo": "fijo",
+"pk_m": 407750,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "CV-30",
+"tipo": "tramo",
+"pk_m": 1625,
+"largo_m": 2509,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "CV-310",
+"tipo": "fijo",
+"pk_m": 13100,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "CV-35",
+"tipo": "fijo",
+"pk_m": 12950,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "CV-35",
+"tipo": "tramo",
+"pk_m": 3720,
+"largo_m": 1882,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "CV-35",
+"tipo": "fijo",
+"pk_m": 7600,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "CV-400",
+"tipo": "fijo",
+"pk_m": 735,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "CV-410",
+"tipo": "fijo",
+"pk_m": 3510,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "CV-50",
+"tipo": "fijo",
+"pk_m": 14765,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "CV-500",
+"tipo": "tramo",
+"pk_m": 14630,
+"largo_m": 5440,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "CV-500",
+"tipo": "tramo",
+"pk_m": 9088,
+"largo_m": 5440,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "CV-60",
+"tipo": "fijo",
+"pk_m": 8165,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "CV-60",
+"tipo": "tramo",
+"pk_m": 16825,
+"largo_m": 5989,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "CV-60",
+"tipo": "tramo",
+"pk_m": 22800,
+"largo_m": 5987,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "CV-610",
+"tipo": "fijo",
+"pk_m": 1360,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "CV-81",
+"tipo": "fijo",
+"pk_m": 6350,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "N-332",
+"tipo": "fijo",
+"pk_m": 245000,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "N-332",
+"tipo": "fijo",
+"pk_m": 232202,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "N-332",
+"tipo": "fijo",
+"pk_m": 223500,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "V-21",
+"tipo": "fijo",
+"pk_m": 13550,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "V-23",
+"tipo": "tramo",
+"pk_m": 1600,
+"largo_m": 1706,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "V-30",
+"tipo": "tramo",
+"pk_m": 8850,
+"largo_m": 4086,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "V-31",
+"tipo": "fijo",
+"pk_m": 6125,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "V-31",
+"tipo": "fijo",
+"pk_m": 5250,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valencia",
+"carretera": "V-31",
+"tipo": "tramo",
+"pk_m": 6350,
+"largo_m": 3870,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valladolid",
+"carretera": "A-6",
+"tipo": "fijo",
+"pk_m": 171092,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valladolid",
+"carretera": "A-62",
+"tipo": "fijo",
+"pk_m": 116347,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valladolid",
+"carretera": "A-62",
+"tipo": "fijo",
+"pk_m": 156043,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valladolid",
+"carretera": "A-62",
+"tipo": "fijo",
+"pk_m": 132450,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valladolid",
+"carretera": "CL-602",
+"tipo": "fijo",
+"pk_m": 91980,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valladolid",
+"carretera": "N-122",
+"tipo": "fijo",
+"pk_m": 300135,
+"largo_m": null,
+"sentido": "ambos",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valladolid",
+"carretera": "N-122",
+"tipo": "fijo",
+"pk_m": 342250,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valladolid",
+"carretera": "N-601",
+"tipo": "fijo",
+"pk_m": 183675,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valladolid",
+"carretera": "N-601",
+"tipo": "fijo",
+"pk_m": 170530,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valladolid",
+"carretera": "N-601",
+"tipo": "tramo",
+"pk_m": 226400,
+"largo_m": 1848,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valladolid",
+"carretera": "N-601",
+"tipo": "tramo",
+"pk_m": 228200,
+"largo_m": 1848,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valladolid",
+"carretera": "VA-30",
+"tipo": "fijo",
+"pk_m": 16160,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Valladolid",
+"carretera": "VA-900",
+"tipo": "fijo",
+"pk_m": 2820,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zamora",
+"carretera": "A-52",
+"tipo": "fijo",
+"pk_m": 110550,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zamora",
+"carretera": "A-52",
+"tipo": "fijo",
+"pk_m": 14800,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zamora",
+"carretera": "A-52",
+"tipo": "fijo",
+"pk_m": 58450,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zamora",
+"carretera": "A-52",
+"tipo": "fijo",
+"pk_m": 99400,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zamora",
+"carretera": "A-6",
+"tipo": "fijo",
+"pk_m": 262377,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zamora",
+"carretera": "A-6",
+"tipo": "fijo",
+"pk_m": 270567,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zamora",
+"carretera": "A-6",
+"tipo": "fijo",
+"pk_m": 245950,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zamora",
+"carretera": "N-122",
+"tipo": "tramo",
+"pk_m": 474725,
+"largo_m": 5263,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zamora",
+"carretera": "N-122",
+"tipo": "tramo",
+"pk_m": 479990,
+"largo_m": 5259,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zamora",
+"carretera": "N-630",
+"tipo": "fijo",
+"pk_m": 261900,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "A-121",
+"tipo": "fijo",
+"pk_m": 2200,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "A-123",
+"tipo": "fijo",
+"pk_m": 7900,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "A-127",
+"tipo": "fijo",
+"pk_m": 22900,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "A-2",
+"tipo": "fijo",
+"pk_m": 308325,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "A-2",
+"tipo": "fijo",
+"pk_m": 202330,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "A-2",
+"tipo": "fijo",
+"pk_m": 232200,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "A-2",
+"tipo": "fijo",
+"pk_m": 272950,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "A-2",
+"tipo": "fijo",
+"pk_m": 297750,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "A-2",
+"tipo": "fijo",
+"pk_m": 313680,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "A-220",
+"tipo": "fijo",
+"pk_m": 1596,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "A-220",
+"tipo": "fijo",
+"pk_m": 9366,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "A-68",
+"tipo": "fijo",
+"pk_m": 246017,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "A-68",
+"tipo": "fijo",
+"pk_m": 248581,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "A-68",
+"tipo": "fijo",
+"pk_m": 255655,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "A-68",
+"tipo": "fijo",
+"pk_m": 263057,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "A-68",
+"tipo": "fijo",
+"pk_m": 269986,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "A-68",
+"tipo": "fijo",
+"pk_m": 250950,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "N-125",
+"tipo": "tramo",
+"pk_m": 5700,
+"largo_m": 2071,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "N-125",
+"tipo": "tramo",
+"pk_m": 7800,
+"largo_m": 2071,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "N-232",
+"tipo": "fijo",
+"pk_m": 244945,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "N-232",
+"tipo": "fijo",
+"pk_m": 244220,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "N-330",
+"tipo": "fijo",
+"pk_m": 456395,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "N-330",
+"tipo": "fijo",
+"pk_m": 505190,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "N-330",
+"tipo": "fijo",
+"pk_m": 508100,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "N-II",
+"tipo": "fijo",
+"pk_m": 341056,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "N-II",
+"tipo": "fijo",
+"pk_m": 343200,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "N-II",
+"tipo": "fijo",
+"pk_m": 362700,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+{
+"provincia": "Zaragoza",
+"carretera": "Z-40",
+"tipo": "fijo",
+"pk_m": 15700,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+}
+],
+"faltan": [
+{
+"fila": {
+"provincia": "Alicante",
+"carretera": "A-31",
+"tipo": "fijo",
+"pk_m": 169950,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-31-169950-c",
+"pos": [
+38.737635,
+-0.945031,
+"km 169+950 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Alicante",
+"carretera": "N-332",
+"tipo": "fijo",
+"pk_m": 54000,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-332-54000-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Alicante",
+"carretera": "N-332",
+"tipo": "fijo",
+"pk_m": 91047,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-332-91047-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Alicante",
+"carretera": "N-332",
+"tipo": "fijo",
+"pk_m": 130900,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-332-130900-d",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Almería",
+"carretera": "A-1050",
+"tipo": "fijo",
+"pk_m": 1200,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-1050-1200-d",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Almería",
+"carretera": "AL-3117",
+"tipo": "fijo",
+"pk_m": 1400,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-AL-3117-1400-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Asturias",
+"carretera": "AS-116",
+"tipo": "fijo",
+"pk_m": 3200,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-AS-116-3200-d",
+"pos": [
+43.321309,
+-5.802083,
+"km 3+200 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Asturias",
+"carretera": "AS-377",
+"tipo": "fijo",
+"pk_m": 1150,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-AS-377-1150-c",
+"pos": [
+43.503736,
+-5.65766,
+"km 1+150 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Asturias",
+"carretera": "GJ-10",
+"tipo": "fijo",
+"pk_m": 250,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-GJ-10-250-c",
+"pos": [
+43.52471,
+-5.701363,
+"km 0+250 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Asturias",
+"carretera": "N-634",
+"tipo": "fijo",
+"pk_m": 377850,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-634-377850-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Badajoz",
+"carretera": "EX-206",
+"tipo": "fijo",
+"pk_m": 92275,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-EX-206-92275-c",
+"pos": [
+38.960589,
+-5.910883,
+"km 92+275 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Badajoz",
+"carretera": "N-432",
+"tipo": "fijo",
+"pk_m": 142454,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-432-142454-d",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Badajoz",
+"carretera": "N-432",
+"tipo": "fijo",
+"pk_m": 33310,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-432-33310-d",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Baleares",
+"carretera": "EI-300",
+"tipo": "fijo",
+"pk_m": 2450,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-EI-300-2450-c",
+"pos": [
+38.931255,
+1.44336,
+"km 2+450 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Baleares",
+"carretera": "EI-700",
+"tipo": "fijo",
+"pk_m": 7010,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-EI-700-7010-d",
+"pos": [
+38.898556,
+1.330443,
+"km 7+10 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Baleares",
+"carretera": "MA-20",
+"tipo": "fijo",
+"pk_m": 1900,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-MA-20-1900-d",
+"pos": [
+39.579124,
+2.674877,
+"km 1+900 en línea recta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Baleares",
+"carretera": "Ma-30",
+"tipo": "fijo",
+"pk_m": 1250,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-MA-30-1250-d",
+"pos": [
+39.562166,
+2.710281,
+"km 1+250 en línea recta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Baleares",
+"carretera": "Ma-5120",
+"tipo": "fijo",
+"pk_m": 6620,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-MA-5120-6620-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Cáceres",
+"carretera": "N-521",
+"tipo": "fijo",
+"pk_m": 91186,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-521-91186-d",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Cáceres",
+"carretera": "N-523",
+"tipo": "fijo",
+"pk_m": 8570,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-523-8570-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Cádiz",
+"carretera": "A-491",
+"tipo": "fijo",
+"pk_m": 4350,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-491-4350-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Cádiz",
+"carretera": "N-340",
+"tipo": "fijo",
+"pk_m": 89250,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-340-89250-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Cádiz",
+"carretera": "N-357",
+"tipo": "fijo",
+"pk_m": 3515,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-357-3515-d",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Cádiz",
+"carretera": "N-357b",
+"tipo": "fijo",
+"pk_m": 1219,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-357B-1219-d",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Cádiz",
+"carretera": "N-357b",
+"tipo": "fijo",
+"pk_m": 1640,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-357B-1640-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Cantabria",
+"carretera": "CA-141",
+"tipo": "fijo",
+"pk_m": 21300,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-CA-141-21300-c",
+"pos": [
+43.472099,
+-3.646195,
+"km 21+300 en línea recta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Cantabria",
+"carretera": "CA-142",
+"tipo": "fijo",
+"pk_m": 23360,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-CA-142-23360-d",
+"pos": [
+43.238204,
+-3.823178,
+"km 23+360 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Cantabria",
+"carretera": "N-611",
+"tipo": "fijo",
+"pk_m": 194330,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-611-194330-d",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Castellón",
+"carretera": "N-340a",
+"tipo": "fijo",
+"pk_m": 1049450,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-340A-1049450-d",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Córdoba",
+"carretera": "N-432",
+"tipo": "fijo",
+"pk_m": 264000,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-432-264000-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Córdoba",
+"carretera": "N-432",
+"tipo": "fijo",
+"pk_m": 302562,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-432-302562-d",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Córdoba",
+"carretera": "N-432",
+"tipo": "fijo",
+"pk_m": 245300,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-432-245300-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Córdoba",
+"carretera": "N-432",
+"tipo": "fijo",
+"pk_m": 260420,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-432-260420-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Coruña, A",
+"carretera": "AC-221",
+"tipo": "fijo",
+"pk_m": 2550,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-AC-221-2550-c",
+"pos": [
+43.308555,
+-8.32999,
+"km 2+550 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Coruña, A",
+"carretera": "AC-841",
+"tipo": "fijo",
+"pk_m": 9800,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-AC-841-9800-d",
+"pos": [
+42.775952,
+-8.551389,
+"km 9+800 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Coruña, A",
+"carretera": "N-550",
+"tipo": "fijo",
+"pk_m": 15730,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-550-15730-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Cuenca",
+"carretera": "CM-3201",
+"tipo": "fijo",
+"pk_m": 5283,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-CM-3201-5283-d",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Cuenca",
+"carretera": "N-420",
+"tipo": "fijo",
+"pk_m": 339218,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-420-339218-d",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Cuenca",
+"carretera": "N-420",
+"tipo": "fijo",
+"pk_m": 465328,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-420-465328-d",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Granada",
+"carretera": "N-432",
+"tipo": "fijo",
+"pk_m": 425950,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-432-425950-d",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Guadalajara",
+"carretera": "CM-101",
+"tipo": "fijo",
+"pk_m": 17460,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-CM-101-17460-d",
+"pos": [
+40.795646,
+-3.174391,
+"km 17+460 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Guadalajara",
+"carretera": "N-320",
+"tipo": "fijo",
+"pk_m": 241945,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-320-241945-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Guadalajara",
+"carretera": "N-320",
+"tipo": "fijo",
+"pk_m": 309935,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-320-309935-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Huelva",
+"carretera": "A-492",
+"tipo": "fijo",
+"pk_m": 8600,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-492-8600-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Huelva",
+"carretera": "H-30",
+"tipo": "fijo",
+"pk_m": 8502,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-H-30-8502-d",
+"pos": [
+37.285788,
+-6.941101,
+"km 8+502 en línea recta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Huelva",
+"carretera": "N-435",
+"tipo": "fijo",
+"pk_m": 178290,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-435-178290-d",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Huesca",
+"carretera": "A-22",
+"tipo": "fijo",
+"pk_m": 101472,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-22-101472-d",
+"pos": [
+42.141977,
+-0.362504,
+"km 101+472 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Huesca",
+"carretera": "A-22",
+"tipo": "fijo",
+"pk_m": 106474,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-22-106474-c",
+"pos": [
+42.161113,
+-0.414961,
+"km 106+474 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Jaén",
+"carretera": "N-322",
+"tipo": "fijo",
+"pk_m": 233100,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-322-233100-d",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Jaén",
+"carretera": "N-432",
+"tipo": "fijo",
+"pk_m": 384528,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-432-384528-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "León",
+"carretera": "CL-623",
+"tipo": "fijo",
+"pk_m": 7110,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-CL-623-7110-d",
+"pos": [
+42.662954,
+-5.625351,
+"km 7+110 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "León",
+"carretera": "LE-311",
+"tipo": "fijo",
+"pk_m": 11250,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-LE-311-11250-c",
+"pos": [
+42.716751,
+-5.528959,
+"km 11+250 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Lugo",
+"carretera": "LU-862",
+"tipo": "fijo",
+"pk_m": 74150,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-LU-862-74150-d",
+"pos": [
+43.730548,
+-7.651308,
+"km 74+150 en línea recta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Madrid",
+"carretera": "A-3",
+"tipo": "fijo",
+"pk_m": 41450,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-3-41450-d",
+"pos": [
+40.220141,
+-3.33003,
+"km 41+450 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Madrid",
+"carretera": "M-100",
+"tipo": "fijo",
+"pk_m": 22940,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-M-100-22940-d",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Madrid",
+"carretera": "M-14",
+"tipo": "fijo",
+"pk_m": 1680,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-M-14-1680-c",
+"pos": [
+40.452359,
+-3.586872,
+"km 1+680 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Madrid",
+"carretera": "M-300",
+"tipo": "fijo",
+"pk_m": 31325,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-M-300-31325-d",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Madrid",
+"carretera": "M-300",
+"tipo": "fijo",
+"pk_m": 23850,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-M-300-23850-d",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Madrid",
+"carretera": "M-45",
+"tipo": "fijo",
+"pk_m": 6175,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-M-45-6175-d",
+"pos": [
+40.330892,
+-3.725107,
+"km 6+175 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Madrid",
+"carretera": "M-601",
+"tipo": "fijo",
+"pk_m": 930,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-M-601-930-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Málaga",
+"carretera": "A-7052",
+"tipo": "fijo",
+"pk_m": 6500,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-7052-6500-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Málaga",
+"carretera": "A-7052",
+"tipo": "fijo",
+"pk_m": 7500,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-7052-7500-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Málaga",
+"carretera": "A-7054",
+"tipo": "fijo",
+"pk_m": 3500,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-7054-3500-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Murcia",
+"carretera": "A-7",
+"tipo": "fijo",
+"pk_m": 568028,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-7-568028-d",
+"pos": [
+38.023491,
+-1.164835,
+"km 568+28 en línea recta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Murcia",
+"carretera": "MU-30",
+"tipo": "fijo",
+"pk_m": 3060,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-MU-30-3060-c",
+"pos": [
+37.944541,
+-1.159548,
+"km 3+60 en línea recta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Murcia",
+"carretera": "MU-32",
+"tipo": "fijo",
+"pk_m": 13100,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-MU-32-13100-d",
+"pos": [
+38.111868,
+-1.239624,
+"km 13+100 en línea recta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Murcia",
+"carretera": "RM-620",
+"tipo": "fijo",
+"pk_m": 4228,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-RM-620-4228-c",
+"pos": [
+37.563376,
+-1.679569,
+"km 4+228 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Ourense",
+"carretera": "N-525",
+"tipo": "fijo",
+"pk_m": 237880,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-525-237880-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Palmas, Las",
+"carretera": "GC-20",
+"tipo": "fijo",
+"pk_m": 2700,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-GC-20-2700-d",
+"pos": [
+28.119974,
+-15.516523,
+"km 2+700 en línea recta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Palmas, Las",
+"carretera": "LZ-30",
+"tipo": "fijo",
+"pk_m": 16625,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-LZ-30-16625-d",
+"pos": [
+28.980216,
+-13.696078,
+"km 16+625 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Palmas, Las",
+"carretera": "LZ-30",
+"tipo": "fijo",
+"pk_m": 21615,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-LZ-30-21615-d",
+"pos": [
+28.955293,
+-13.735327,
+"km 21+615 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Palmas, Las",
+"carretera": "LZ-56",
+"tipo": "fijo",
+"pk_m": 5195,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-LZ-56-5195-c",
+"pos": [
+28.988167,
+-13.684534,
+"km 4-5 de CartoCiudad prolongado"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Palmas, Las",
+"carretera": "LZ-56",
+"tipo": "fijo",
+"pk_m": 880,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-LZ-56-880-c",
+"pos": [
+29.02608,
+-13.68515,
+"km 0+880 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Palmas, Las",
+"carretera": "LZ-56",
+"tipo": "fijo",
+"pk_m": 3760,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-LZ-56-3760-d",
+"pos": [
+29.000968,
+-13.684103,
+"km 3+760 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Pontevedra",
+"carretera": "N-550",
+"tipo": "fijo",
+"pk_m": 84150,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-550-84150-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Pontevedra",
+"carretera": "VG-20",
+"tipo": "fijo",
+"pk_m": 10280,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-VG-20-10280-d",
+"pos": [
+42.184961,
+-8.696803,
+"km 10+280 en línea recta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Santa Cruz de Tenerife",
+"carretera": "TF-1",
+"tipo": "fijo",
+"pk_m": 76940,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-TF-1-76940-d",
+"pos": [
+28.095536,
+-16.730089,
+"km 76+940 en línea recta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Santa Cruz de Tenerife",
+"carretera": "TF-2",
+"tipo": "fijo",
+"pk_m": 1110,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-TF-2-1110-c",
+"pos": [
+28.434684,
+-16.302397,
+"km 1+110 en línea recta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Santa Cruz de Tenerife",
+"carretera": "TF-5",
+"tipo": "fijo",
+"pk_m": 20662,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-TF-5-20662-c",
+"pos": [
+28.472637,
+-16.426782,
+"km 20+662 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Santa Cruz de Tenerife",
+"carretera": "TF-5",
+"tipo": "fijo",
+"pk_m": 49400,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-TF-5-49400-c",
+"pos": [
+28.388448,
+-16.668859,
+"km 49+400 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Santa Cruz de Tenerife",
+"carretera": "TF-65",
+"tipo": "fijo",
+"pk_m": 11240,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-TF-65-11240-c",
+"pos": [
+28.03469,
+-16.598677,
+"km 10-11 de CartoCiudad prolongado"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Santa Cruz de Tenerife",
+"carretera": "TF-652",
+"tipo": "fijo",
+"pk_m": 2900,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-TF-652-2900-d",
+"pos": [
+28.033717,
+-16.644552,
+"km 2+900 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Santa Cruz de Tenerife",
+"carretera": "TF-66",
+"tipo": "fijo",
+"pk_m": 9000,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-TF-66-9000-d",
+"pos": [
+28.023025,
+-16.679627,
+"hito km 9 de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Segovia",
+"carretera": "N-110",
+"tipo": "fijo",
+"pk_m": 113195,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-110-113195-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Segovia",
+"carretera": "SG-205",
+"tipo": "fijo",
+"pk_m": 24300,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-SG-205-24300-d",
+"pos": [
+41.250111,
+-3.863516,
+"km 24+300 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Sevilla",
+"carretera": "A-376",
+"tipo": "fijo",
+"pk_m": 22800,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-376-22800-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Sevilla",
+"carretera": "A-394",
+"tipo": "fijo",
+"pk_m": 6055,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-394-6055-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Sevilla",
+"carretera": "A-49",
+"tipo": "fijo",
+"pk_m": 700,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-49-700-c",
+"pos": [
+37.385006,
+-6.032825,
+"km 0+700 en línea recta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Sevilla",
+"carretera": "A-8005",
+"tipo": "fijo",
+"pk_m": 5818,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-8005-5818-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Sevilla",
+"carretera": "A-8058",
+"tipo": "fijo",
+"pk_m": 10170,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-8058-10170-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Sevilla",
+"carretera": "A-8077",
+"tipo": "fijo",
+"pk_m": 3180,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-8077-3180-d",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Sevilla",
+"carretera": "SE-020",
+"tipo": "fijo",
+"pk_m": 2738,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-SE-020-2738-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Sevilla",
+"carretera": "SE-30",
+"tipo": "fijo",
+"pk_m": 11114,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-SE-30-11114-d",
+"pos": [
+37.350862,
+-5.995456,
+"km 11+114 en línea recta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Soria",
+"carretera": "CL-101",
+"tipo": "fijo",
+"pk_m": 7020,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-CL-101-7020-d",
+"pos": [
+41.802082,
+-1.971076,
+"km 7+20 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Soria",
+"carretera": "N-122",
+"tipo": "fijo",
+"pk_m": 132756,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-122-132756-d",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Soria",
+"carretera": "N-234",
+"tipo": "fijo",
+"pk_m": 406800,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-234-406800-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Teruel",
+"carretera": "N-234",
+"tipo": "fijo",
+"pk_m": 119660,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-234-119660-d",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Teruel",
+"carretera": "N-420",
+"tipo": "fijo",
+"pk_m": 623985,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-420-623985-d",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Toledo",
+"carretera": "CM-4004",
+"tipo": "fijo",
+"pk_m": 14252,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-CM-4004-14252-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Toledo",
+"carretera": "CM-4008",
+"tipo": "fijo",
+"pk_m": 4910,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-CM-4008-4910-d",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Toledo",
+"carretera": "CM-4010",
+"tipo": "fijo",
+"pk_m": 1800,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-CM-4010-1800-d",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Toledo",
+"carretera": "CM-410",
+"tipo": "fijo",
+"pk_m": 107087,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-CM-410-107087-d",
+"pos": [
+39.608837,
+-3.18612,
+"km 107+87 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Toledo",
+"carretera": "CM-5007",
+"tipo": "fijo",
+"pk_m": 9932,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-CM-5007-9932-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Toledo",
+"carretera": "N-301",
+"tipo": "fijo",
+"pk_m": 132537,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-301-132537-d",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Valencia",
+"carretera": "CV-400",
+"tipo": "fijo",
+"pk_m": 735,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-CV-400-735-c",
+"pos": [
+39.436844,
+-0.397048,
+"km 0+735 en línea recta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Valencia",
+"carretera": "N-332",
+"tipo": "fijo",
+"pk_m": 245000,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-332-245000-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Valencia",
+"carretera": "N-332",
+"tipo": "fijo",
+"pk_m": 223500,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-332-223500-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Valladolid",
+"carretera": "VA-30",
+"tipo": "fijo",
+"pk_m": 16160,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-VA-30-16160-d",
+"pos": [
+41.60711,
+-4.73241,
+"km 16+160 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Zaragoza",
+"carretera": "N-232",
+"tipo": "fijo",
+"pk_m": 244945,
+"largo_m": null,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-232-244945-d",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Zaragoza",
+"carretera": "N-232",
+"tipo": "fijo",
+"pk_m": 244220,
+"largo_m": null,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-232-244220-c",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Burgos",
+"carretera": "N-122",
+"tipo": "fijo",
+"pk_m": 262200,
+"largo_m": null,
+"sentido": "ambos",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-122-262200-a",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Madrid",
+"carretera": "N-400",
+"tipo": "fijo",
+"pk_m": 27920,
+"largo_m": null,
+"sentido": "ambos",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-400-27920-a",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Palencia",
+"carretera": "N-610",
+"tipo": "fijo",
+"pk_m": 12690,
+"largo_m": null,
+"sentido": "ambos",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-610-12690-a",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Toledo",
+"carretera": "N-401",
+"tipo": "fijo",
+"pk_m": 82600,
+"largo_m": null,
+"sentido": "ambos",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-401-82600-a",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Valladolid",
+"carretera": "N-122",
+"tipo": "fijo",
+"pk_m": 300135,
+"largo_m": null,
+"sentido": "ambos",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-122-300135-a",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Albacete",
+"carretera": "CM-412",
+"tipo": "tramo",
+"pk_m": 202500,
+"largo_m": 5638,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-CM-412-202500-d-tramo",
+"pos": [
+38.490321,
+-2.320783,
+"km 208+138 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+38.484591,
+-2.375951,
+"km 202+500 por la ruta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Albacete",
+"carretera": "CM-412",
+"tipo": "tramo",
+"pk_m": 208150,
+"largo_m": 5336,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-CM-412-208150-c-tramo",
+"pos": [
+38.484216,
+-2.372424,
+"km 202+814 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+38.490431,
+-2.320752,
+"km 208+150 por la ruta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Albacete",
+"carretera": "N-430",
+"tipo": "tramo",
+"pk_m": 486580,
+"largo_m": 16387,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-430-486580-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Albacete",
+"carretera": "N-430",
+"tipo": "tramo",
+"pk_m": 502945,
+"largo_m": 16387,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-430-502945-c-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Alicante",
+"carretera": "A-31",
+"tipo": "tramo",
+"pk_m": 203995,
+"largo_m": 7709,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-31-203995-d-tramo",
+"pos": [
+38.41327,
+-0.780084,
+"km 211+704 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+38.479258,
+-0.766981,
+"km 203+995 en línea recta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Alicante",
+"carretera": "A-31",
+"tipo": "tramo",
+"pk_m": 218900,
+"largo_m": 2380,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-31-218900-c-tramo",
+"pos": [
+38.387906,
+-0.737578,
+"km 216+520 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+38.37737,
+-0.716969,
+"km 218+900 por la ruta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Alicante",
+"carretera": "A-7",
+"tipo": "tramo",
+"pk_m": 519200,
+"largo_m": 4161,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-7-519200-d-tramo",
+"pos": [
+38.251555,
+-0.766083,
+"km 523+361 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+38.280901,
+-0.738938,
+"km 519+200 en línea recta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Almería",
+"carretera": "A-370",
+"tipo": "tramo",
+"pk_m": 8400,
+"largo_m": 1071,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-370-8400-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Almería",
+"carretera": "A-370",
+"tipo": "tramo",
+"pk_m": 9400,
+"largo_m": 1071,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-370-9400-c-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Asturias",
+"carretera": "AS-112",
+"tipo": "tramo",
+"pk_m": 850,
+"largo_m": 1421,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-AS-112-850-d-tramo",
+"pos": [
+43.189149,
+-5.770644,
+"km 2+271 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+43.19698,
+-5.783182,
+"km 0+850 por la ruta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Asturias",
+"carretera": "AS-117",
+"tipo": "tramo",
+"pk_m": 4550,
+"largo_m": 2148,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-AS-117-4550-d-tramo",
+"pos": [
+43.290529,
+-5.666636,
+"km 6+698 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+43.299981,
+-5.690355,
+"km 4+550 por la ruta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Asturias",
+"carretera": "AS-117",
+"tipo": "tramo",
+"pk_m": 6600,
+"largo_m": 2144,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-AS-117-6600-c-tramo",
+"pos": [
+43.300572,
+-5.691595,
+"km 4+456 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+43.290565,
+-5.667835,
+"km 6+600 por la ruta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Asturias",
+"carretera": "AS-19",
+"tipo": "tramo",
+"pk_m": 3550,
+"largo_m": 1030,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-AS-19-3550-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Ávila",
+"carretera": "AV-562",
+"tipo": "tramo",
+"pk_m": 11435,
+"largo_m": 2213,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-AV-562-11435-c-tramo",
+"pos": [
+40.460754,
+-4.36722,
+"km 9+222 en línea recta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+40.459861,
+-4.349473,
+"km 11+435 en línea recta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Ávila",
+"carretera": "AV-562",
+"tipo": "tramo",
+"pk_m": 9190,
+"largo_m": 2217,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-AV-562-9190-d-tramo",
+"pos": [
+40.459992,
+-4.349674,
+"km 11+407 en línea recta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+40.460824,
+-4.367543,
+"km 9+190 en línea recta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Ávila",
+"carretera": "N-403",
+"tipo": "tramo",
+"pk_m": 113160,
+"largo_m": 4469,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-403-113160-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Ávila",
+"carretera": "N-403",
+"tipo": "tramo",
+"pk_m": 118050,
+"largo_m": 4472,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-403-118050-c-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Ávila",
+"carretera": "N-403",
+"tipo": "tramo",
+"pk_m": 83320,
+"largo_m": 2819,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-403-83320-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Ávila",
+"carretera": "N-403",
+"tipo": "tramo",
+"pk_m": 86250,
+"largo_m": 2811,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-403-86250-c-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Badajoz",
+"carretera": "EX-110",
+"tipo": "tramo",
+"pk_m": 35226,
+"largo_m": 1519,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-EX-110-35226-d-tramo",
+"pos": [
+39.185257,
+-6.993026,
+"km 36+745 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+39.196985,
+-6.997896,
+"km 35+226 por la ruta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Badajoz",
+"carretera": "EX-327",
+"tipo": "tramo",
+"pk_m": 23600,
+"largo_m": 1668,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-EX-327-23600-c-tramo",
+"pos": [
+38.931252,
+-6.624639,
+"km 21+932 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+38.919745,
+-6.612139,
+"km 23+600 por la ruta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Badajoz",
+"carretera": "N-432",
+"tipo": "tramo",
+"pk_m": 80980,
+"largo_m": 14708,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-432-80980-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Badajoz",
+"carretera": "N-432",
+"tipo": "tramo",
+"pk_m": 95490,
+"largo_m": 14708,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-432-95490-c-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Baleares",
+"carretera": "Ma-13A",
+"tipo": "tramo",
+"pk_m": 10950,
+"largo_m": 1306,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-MA-13A-10950-d-tramo",
+"pos": [
+39.645105,
+2.747458,
+"km 12+256 en línea recta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+39.635547,
+2.73997,
+"km 10+950 por la ruta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Baleares",
+"carretera": "Ma-13A",
+"tipo": "tramo",
+"pk_m": 12250,
+"largo_m": 1304,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-MA-13A-12250-c-tramo",
+"pos": [
+39.635514,
+2.73995,
+"km 10+946 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+39.64508,
+2.747398,
+"km 12+250 en línea recta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Baleares",
+"carretera": "Ma-15",
+"tipo": "tramo",
+"pk_m": 5110,
+"largo_m": 1366,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-MA-15-5110-d-tramo",
+"pos": [
+39.568947,
+2.731548,
+"km 6+476 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+39.567744,
+2.715376,
+"km 5+110 en línea recta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Baleares",
+"carretera": "Ma-6014",
+"tipo": "tramo",
+"pk_m": 1275,
+"largo_m": 1012,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-MA-6014-1275-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Burgos",
+"carretera": "N-120",
+"tipo": "tramo",
+"pk_m": 74620,
+"largo_m": 2298,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-120-74620-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Burgos",
+"carretera": "N-120",
+"tipo": "tramo",
+"pk_m": 76850,
+"largo_m": 2290,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-120-76850-c-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Cáceres",
+"carretera": "EX-109",
+"tipo": "tramo",
+"pk_m": 52290,
+"largo_m": 2066,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-EX-109-52290-d-tramo",
+"pos": [
+40.139384,
+-6.678044,
+"km 54+356 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+40.124474,
+-6.67682,
+"km 52+290 por la ruta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Cádiz",
+"carretera": "A-48",
+"tipo": "tramo",
+"pk_m": 4000,
+"largo_m": 1764,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-48-4000-d-tramo",
+"pos": [
+36.433417,
+-6.119863,
+"km 5+764 en línea recta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+36.443364,
+-6.135352,
+"hito km 4 de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Cádiz",
+"carretera": "A-7",
+"tipo": "tramo",
+"pk_m": 1107340,
+"largo_m": 1881,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-7-1107340-d-tramo",
+"pos": [
+36.206636,
+-5.411509,
+"km 1109+221 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+36.207547,
+-5.390774,
+"km 1107+340 por la ruta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Cádiz",
+"carretera": "A-7",
+"tipo": "tramo",
+"pk_m": 1107540,
+"largo_m": 1154,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-7-1107540-c-tramo",
+"pos": [
+36.209722,
+-5.382822,
+"km 1106+386 en línea recta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+36.207245,
+-5.392976,
+"km 1107+540 por la ruta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Cádiz",
+"carretera": "N-340",
+"tipo": "tramo",
+"pk_m": 79400,
+"largo_m": 1189,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-340-79400-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Cádiz",
+"carretera": "N-340",
+"tipo": "tramo",
+"pk_m": 80650,
+"largo_m": 1187,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-340-80650-c-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Cantabria",
+"carretera": "A-8",
+"tipo": "tramo",
+"pk_m": 140425,
+"largo_m": 5839,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-8-140425-d-tramo",
+"pos": [
+43.354852,
+-3.216182,
+"km 146+264 en línea recta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+43.349293,
+-3.164213,
+"km 140+425 en línea recta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Cantabria",
+"carretera": "A-8",
+"tipo": "tramo",
+"pk_m": 146980,
+"largo_m": 6368,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-8-146980-c-tramo",
+"pos": [
+43.350581,
+-3.165784,
+"km 140+612 en línea recta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+43.360869,
+-3.217869,
+"km 146+980 en línea recta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Cantabria",
+"carretera": "N-629",
+"tipo": "tramo",
+"pk_m": 81150,
+"largo_m": 2560,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-629-81150-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Castellón",
+"carretera": "N-340",
+"tipo": "tramo",
+"pk_m": 1033050,
+"largo_m": 2878,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-340-1033050-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Castellón",
+"carretera": "N-340",
+"tipo": "tramo",
+"pk_m": 1035800,
+"largo_m": 2879,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-340-1035800-c-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Castellón",
+"carretera": "N-340",
+"tipo": "tramo",
+"pk_m": 960050,
+"largo_m": 964,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-340-960050-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Castellón",
+"carretera": "N-340",
+"tipo": "tramo",
+"pk_m": 961000,
+"largo_m": 973,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-340-961000-c-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Coruña, A",
+"carretera": "AC-552",
+"tipo": "tramo",
+"pk_m": 26275,
+"largo_m": 1014,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-AC-552-26275-d-tramo",
+"pos": [
+43.232739,
+-8.651412,
+"km 27+289 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+43.238594,
+-8.642085,
+"km 26+275 por la ruta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Coruña, A",
+"carretera": "AC-552",
+"tipo": "tramo",
+"pk_m": 27300,
+"largo_m": 1018,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-AC-552-27300-c-tramo",
+"pos": [
+43.238552,
+-8.642148,
+"km 26+282 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+43.232687,
+-8.651528,
+"km 27+300 por la ruta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Granada",
+"carretera": "GR-30",
+"tipo": "tramo",
+"pk_m": 10020,
+"largo_m": 1877,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-GR-30-10020-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Guadalajara",
+"carretera": "N-320",
+"tipo": "tramo",
+"pk_m": 259160,
+"largo_m": 4773,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-320-259160-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Guadalajara",
+"carretera": "N-320",
+"tipo": "tramo",
+"pk_m": 264110,
+"largo_m": 4778,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-320-264110-c-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Huelva",
+"carretera": "N-433",
+"tipo": "tramo",
+"pk_m": 118332,
+"largo_m": 4620,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-433-118332-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Huelva",
+"carretera": "N-433",
+"tipo": "tramo",
+"pk_m": 122961,
+"largo_m": 4615,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-433-122961-c-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Madrid",
+"carretera": "M-501",
+"tipo": "tramo",
+"pk_m": 42375,
+"largo_m": 3812,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-M-501-42375-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Madrid",
+"carretera": "M-501",
+"tipo": "tramo",
+"pk_m": 46224,
+"largo_m": 3818,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-M-501-46224-c-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Madrid",
+"carretera": "M-521",
+"tipo": "tramo",
+"pk_m": 26915,
+"largo_m": 970,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-M-521-26915-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Madrid",
+"carretera": "M-521",
+"tipo": "tramo",
+"pk_m": 27885,
+"largo_m": 970,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-M-521-27885-c-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Madrid",
+"carretera": "N-320",
+"tipo": "tramo",
+"pk_m": 318005,
+"largo_m": 11823,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-320-318005-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Madrid",
+"carretera": "N-320",
+"tipo": "tramo",
+"pk_m": 329970,
+"largo_m": 11822,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-320-329970-c-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Málaga",
+"carretera": "A-355",
+"tipo": "tramo",
+"pk_m": 990,
+"largo_m": 3411,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-355-990-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Málaga",
+"carretera": "A-355",
+"tipo": "tramo",
+"pk_m": 4450,
+"largo_m": 3401,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-355-4450-c-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Málaga",
+"carretera": "A-377",
+"tipo": "tramo",
+"pk_m": 5600,
+"largo_m": 3370,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-377-5600-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Málaga",
+"carretera": "MA-20",
+"tipo": "tramo",
+"pk_m": 10300,
+"largo_m": 994,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-MA-20-10300-c-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true,
+"motivo": "recta entre cámaras 693783 m frente a 994 m del tramo"
+},
+{
+"fila": {
+"provincia": "Ourense",
+"carretera": "OU-536",
+"tipo": "tramo",
+"pk_m": 28040,
+"largo_m": 2176,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-OU-536-28040-c-tramo",
+"pos": [
+42.300429,
+-7.610112,
+"km 25+864 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+42.294576,
+-7.590841,
+"km 28+40 en línea recta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Palmas, Las",
+"carretera": "GC-23",
+"tipo": "tramo",
+"pk_m": 4030,
+"largo_m": 2591,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-GC-23-4030-c-tramo",
+"pos": [
+28.114117,
+-15.442412,
+"km 1+439 en línea recta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+28.091847,
+-15.447753,
+"km 3-4 de CartoCiudad prolongado"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Palmas, Las",
+"carretera": "LZ-67",
+"tipo": "tramo",
+"pk_m": 16220,
+"largo_m": 5504,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-LZ-67-16220-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Palmas, Las",
+"carretera": "LZ-67",
+"tipo": "tramo",
+"pk_m": 20160,
+"largo_m": 5490,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-LZ-67-20160-c-tramo",
+"pos": [
+29.003926,
+-13.739187,
+"km 14+670 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+28.959286,
+-13.757196,
+"km 19-20 de CartoCiudad prolongado"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Pontevedra",
+"carretera": "AP-9",
+"tipo": "tramo",
+"pk_m": 158980,
+"largo_m": 3662,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-AP-9-158980-c-tramo",
+"pos": [
+42.239256,
+-8.661066,
+"km 155+318 en línea recta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+42.216408,
+-8.654788,
+"km 158+980 por la ruta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Pontevedra",
+"carretera": "N-550",
+"tipo": "tramo",
+"pk_m": 126930,
+"largo_m": 2453,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-550-126930-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Salamanca",
+"carretera": "CL-517",
+"tipo": "tramo",
+"pk_m": 16350,
+"largo_m": 11937,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-CL-517-16350-c-tramo",
+"pos": [
+40.966393,
+-5.766155,
+"km 4+413 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+40.996985,
+-5.899406,
+"km 16+350 en línea recta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Salamanca",
+"carretera": "CL-517",
+"tipo": "tramo",
+"pk_m": 4380,
+"largo_m": 11931,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-CL-517-4380-d-tramo",
+"pos": [
+40.996969,
+-5.898955,
+"km 16+311 en línea recta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+40.966285,
+-5.765792,
+"km 4+380 por la ruta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Salamanca",
+"carretera": "SA-20",
+"tipo": "tramo",
+"pk_m": 92436,
+"largo_m": 475,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-SA-20-92436-c-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Santa Cruz de Tenerife",
+"carretera": "TF-655",
+"tipo": "tramo",
+"pk_m": 2165,
+"largo_m": 958,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-TF-655-2165-d-tramo",
+"pos": [
+28.052129,
+-16.641789,
+"km 3+123 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+28.050021,
+-16.632636,
+"km 2+165 por la ruta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Santa Cruz de Tenerife",
+"carretera": "TF-655",
+"tipo": "tramo",
+"pk_m": 3132,
+"largo_m": 957,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-TF-655-3132-c-tramo",
+"pos": [
+28.050056,
+-16.63273,
+"km 2+175 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+28.052124,
+-16.641878,
+"km 3+132 por la ruta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Segovia",
+"carretera": "N-110",
+"tipo": "tramo",
+"pk_m": 158700,
+"largo_m": 2620,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-110-158700-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Segovia",
+"carretera": "N-110",
+"tipo": "tramo",
+"pk_m": 161300,
+"largo_m": 2621,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-110-161300-c-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Sevilla",
+"carretera": "A-4",
+"tipo": "tramo",
+"pk_m": 531000,
+"largo_m": 1680,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-4-531000-d-tramo",
+"pos": [
+37.42449,
+-5.904556,
+"km 532+680 en línea recta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+37.432232,
+-5.888303,
+"hito km 531 de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Soria",
+"carretera": "N-234",
+"tipo": "tramo",
+"pk_m": 337565,
+"largo_m": 2815,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-234-337565-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Soria",
+"carretera": "N-234",
+"tipo": "tramo",
+"pk_m": 340390,
+"largo_m": 2815,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-234-340390-c-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Toledo",
+"carretera": "A-5",
+"tipo": "tramo",
+"pk_m": 85350,
+"largo_m": 1652,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-5-85350-c-tramo",
+"pos": [
+40.02365,
+-4.469753,
+"km 83+698 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+40.021593,
+-4.488842,
+"km 85+350 en línea recta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Toledo",
+"carretera": "N-301",
+"tipo": "tramo",
+"pk_m": 70765,
+"largo_m": 6387,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-301-70765-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Toledo",
+"carretera": "N-301",
+"tipo": "tramo",
+"pk_m": 77080,
+"largo_m": 6395,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-301-77080-c-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Toledo",
+"carretera": "N-401a",
+"tipo": "tramo",
+"pk_m": 91620,
+"largo_m": 2374,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-401A-91620-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Toledo",
+"carretera": "N-401a",
+"tipo": "tramo",
+"pk_m": 93860,
+"largo_m": 2372,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-401A-93860-c-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Toledo",
+"carretera": "N-403",
+"tipo": "tramo",
+"pk_m": 48990,
+"largo_m": 2498,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-403-48990-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Toledo",
+"carretera": "N-403",
+"tipo": "tramo",
+"pk_m": 51380,
+"largo_m": 2494,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-403-51380-c-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Valencia",
+"carretera": "A-3",
+"tipo": "tramo",
+"pk_m": 349150,
+"largo_m": 2046,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-A-3-349150-c-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Valencia",
+"carretera": "CV-30",
+"tipo": "tramo",
+"pk_m": 1625,
+"largo_m": 2509,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-CV-30-1625-d-tramo",
+"pos": [
+39.5001,
+-0.397967,
+"km 3-4 de CartoCiudad prolongado"
+],
+"pos_fin": [
+39.494146,
+-0.425265,
+"km 1+625 por la ruta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Valencia",
+"carretera": "CV-35",
+"tipo": "tramo",
+"pk_m": 3720,
+"largo_m": 1882,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-CV-35-3720-d-tramo",
+"pos": [
+39.514861,
+-0.431223,
+"km 5+602 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+39.504277,
+-0.41515,
+"km 3+720 en línea recta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Valencia",
+"carretera": "CV-500",
+"tipo": "tramo",
+"pk_m": 14630,
+"largo_m": 5440,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-CV-500-14630-c-tramo",
+"pos": [
+39.352936,
+-0.324571,
+"km 9+190 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+39.309119,
+-0.299507,
+"km 14+630 por la ruta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Valencia",
+"carretera": "CV-500",
+"tipo": "tramo",
+"pk_m": 9088,
+"largo_m": 5440,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-CV-500-9088-d-tramo",
+"pos": [
+39.310024,
+-0.299367,
+"km 14+528 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+39.353828,
+-0.324845,
+"km 9+88 por la ruta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Valencia",
+"carretera": "CV-60",
+"tipo": "tramo",
+"pk_m": 16825,
+"largo_m": 5989,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-CV-60-16825-d-tramo",
+"pos": [
+38.897842,
+-0.328652,
+"km 22+814 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+38.877773,
+-0.390697,
+"km 16+825 en línea recta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Valencia",
+"carretera": "CV-60",
+"tipo": "tramo",
+"pk_m": 22800,
+"largo_m": 5987,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-CV-60-22800-c-tramo",
+"pos": [
+38.877742,
+-0.390824,
+"km 16+813 en línea recta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+38.897834,
+-0.328819,
+"km 22+800 por la ruta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Valencia",
+"carretera": "V-23",
+"tipo": "tramo",
+"pk_m": 1600,
+"largo_m": 1706,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-V-23-1600-d-tramo",
+"pos": [
+39.652736,
+-0.282944,
+"km 3+306 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+39.639022,
+-0.291333,
+"km 1+600 por la ruta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Valencia",
+"carretera": "V-30",
+"tipo": "tramo",
+"pk_m": 8850,
+"largo_m": 4086,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-V-30-8850-c-tramo",
+"pos": [
+39.439447,
+-0.393868,
+"km 4+764 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+39.46892,
+-0.420714,
+"km 8+850 por la ruta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Valencia",
+"carretera": "V-31",
+"tipo": "tramo",
+"pk_m": 6350,
+"largo_m": 3870,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-V-31-6350-c-tramo",
+"pos": [
+39.363556,
+-0.426049,
+"km 2+480 por la ruta entre hitos de CartoCiudad"
+],
+"pos_fin": [
+39.383904,
+-0.397962,
+"km 6+350 por la ruta entre hitos de CartoCiudad"
+],
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Zamora",
+"carretera": "N-122",
+"tipo": "tramo",
+"pk_m": 474725,
+"largo_m": 5263,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-122-474725-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Zamora",
+"carretera": "N-122",
+"tipo": "tramo",
+"pk_m": 479990,
+"largo_m": 5259,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-122-479990-c-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Zaragoza",
+"carretera": "N-125",
+"tipo": "tramo",
+"pk_m": 5700,
+"largo_m": 2071,
+"sentido": "decreciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-125-5700-d-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+},
+{
+"fila": {
+"provincia": "Zaragoza",
+"carretera": "N-125",
+"tipo": "tramo",
+"pk_m": 7800,
+"largo_m": 2071,
+"sentido": "creciente",
+"fecha": "03/08/2026"
+},
+"id": "dgti-N-125-7800-c-tramo",
+"pos": null,
+"pos_fin": null,
+"intentado": true
+}
+],
+"avisos": []
+}
