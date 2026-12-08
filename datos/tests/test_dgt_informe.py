@@ -154,6 +154,13 @@ class Ubicar(unittest.TestCase):
         p = di.ubicar(ServiciosFalsos(otra=True), "MA-20", 1900)
         self.assertTrue(abs(p[0] - 43.3) < 0.01 or abs(p[0] - 39.5) < 0.01)
 
+    def test_decreciente_por_la_otra_calzada(self):
+        # Con sentido decreciente la ruta va de N+1 a N: el punto sale a la misma distancia del hito N.
+        p = di.ubicar(ServiciosFalsos(), "A-8", 140425, "decreciente")
+        a = di.ubicar(ServiciosFalsos(), "A-8", 140000)
+        self.assertAlmostEqual(di._dist(a, p), 425, delta=10)
+        self.assertIn("decreciente", p[2])
+
     def test_sin_hitos(self):
         class Vacio:
             def punto_km(self, c, k):

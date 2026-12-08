@@ -14,7 +14,7 @@ La app **no usa el rumbo de la brújula**: ubica el coche sobre la carretera y d
 
 | Campo | Tipo | Descripción |
 |---|---|---|
-| `id` | texto | Identificador estable. Prefijo de la fuente: `dgt-`, `eus-`, `man-`, `mun-` (municipales, desde el 18/11/2026), `osm-` (cámaras de OpenStreetMap confirmadas por Unai), `cat-` (radares fijos del Servei Català de Trànsit, fuente `sct`, desde el 19/11/2026: Cataluña no está en el fichero de la DGT; `datos/pipeline/sct.py`), `mun-madrid-` (radares fijos y de tramo municipales de Madrid, fuente `municipal`, `datos/pipeline/madrid.py`), `fr-` (cámaras de semáforo en rojo de listas oficiales de ayuntamientos de España, desde el 19/11/2026: `fr-madrid-`, `fr-malaga-`, `fr-santacruz-`; fuente `municipal`, tipo `fotorrojo`, `datos/pipeline/fotorrojo.py`) |
+| `id` | texto | Identificador estable. Prefijo de la fuente: `dgt-`, `dgti-` (radares de la DGT que están en su informe de cinemómetros en PDF y no en el XML del NAP, desde el 08/12/2026: `dgti-<carretera>-<pk en m>-<c\|d\|a>[-tramo]`, fuente `dgt`, posición deducida del punto kilométrico; ver `datos/pipeline/dgt_informe.py` y `datos/fuentes/dgt_informe.json`), `eus-`, `man-`, `mun-` (municipales, desde el 18/11/2026), `osm-` (cámaras de OpenStreetMap confirmadas por Unai), `cat-` (radares fijos del Servei Català de Trànsit, fuente `sct`, desde el 19/11/2026: Cataluña no está en el fichero de la DGT; `datos/pipeline/sct.py`), `mun-madrid-` (radares fijos y de tramo municipales de Madrid, fuente `municipal`, `datos/pipeline/madrid.py`), `fr-` (cámaras de semáforo en rojo de listas oficiales de ayuntamientos de España, desde el 19/11/2026: `fr-madrid-`, `fr-malaga-`, `fr-santacruz-`; fuente `municipal`, tipo `fotorrojo`, `datos/pipeline/fotorrojo.py`) |
 | `tipo` | texto | `fijo`, `tramo` o `fotorrojo` (cámara de semáforo en rojo: no mide la velocidad; la app no enseña límite ni avisa de exceso en ellas, 19/11/2026). (`tramo_extremo` solo si un extremo de tramo de Trafikoa queda sin emparejar; desde la fase 5 los dos de Trabakua salen como dos `tramo`, uno por sentido, con el id del extremo por el que se entra) |
 | `nombre` | texto | Nombre o ubicación |
 | `fuente` | texto | `dgt`, `trafikoa`, `sct` (Servei Català de Trànsit, desde el 19/11/2026; sin sentido oficial: casi todos en "ambos sentidos"), `manual`, `municipal` (publicación de un ayuntamiento, ver abajo) u `osm` (solo en OpenStreetMap, confirmada por Unai: `datos/fuentes/osm_confirmados.json`) |
@@ -92,7 +92,8 @@ Un radar nuevo necesita `enlace_oficial` (URL de la publicación oficial) o, si 
 | `destino` | Destino oficial (DGT en un tercio de los fijos, Trafikoa siempre) |
 | `limite_oficial`, `limite_texto` | Trafikoa: entero si el texto trae un solo número; `60/80` y `-` dan `null` con el texto original en `limite_texto`. DGT: siempre `null` (no publica el límite). `limite_manual` solo en entradas manuales |
 | `municipio`, `provincia`, `provincia_ine`, `tipo_via` | Datos de la fuente, tal cual |
-| `enlace_oficial` | Enlace a la fuente oficial |
+| `enlace_oficial` | Enlace a la fuente oficial (en los `dgti-`, el PDF del informe de cinemómetros) |
+| `posicion` | Solo en los `dgti-` (08/12/2026): de dónde sale la posición (hito de CartoCiudad, fracción de km por la ruta de OSRM entre hitos o en línea recta) |
 | `completa` | Solo manual: id del radar oficial al que rellena un dato |
 
 Comprobaciones al leer (si falla alguna, no se escribe nada): recuentos esperados (DGT 500-900 fijos y 30-70 tramos; Trafikoa 77-130), coordenadas dentro de la zona, identificadores únicos y estructura de cada fuente.

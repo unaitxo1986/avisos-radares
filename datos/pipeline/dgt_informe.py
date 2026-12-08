@@ -350,8 +350,9 @@ def _rumbo(a, b):
 
 
 def _hitos(serv, carretera, km):
-    """Posiciones (lat, lon) del hito 'carretera km N' en CartoCiudad (una por grupo de puntos a menos de 150 m;
-    suele haber uno por calzada, muy juntos). Solo los de esa misma carretera."""
+    """Posiciones (lat, lon) del hito 'carretera km N' en CartoCiudad, solo los de esa misma carretera. Suele
+    haber uno por calzada, a pocos metros: se conservan por separado (antes se promediaban y el punto caía en la
+    mediana, entre las dos calzadas, y la ruta de OSRM no salía; 08/12/2026)."""
     if km < 0:
         return []
     pts = serv.punto_km(carretera, km)
@@ -360,16 +361,24 @@ def _hitos(serv, carretera, km):
     for p in pts:
         m = re.match(r"^\s*(\S+)\s+km\s+(\d+)", p.get("dir") or "", re.I)
         if m and norma_carretera(m.group(1)) == nc and int(m.group(2)) == int(km):
-            buenos.append((p["lat"], p["lon"]))
-    grupos = []
-    for p in buenos:
-        for g in grupos:
-            if _dist(g[0], p) < 150:
-                g.append(p)
-                break
-        else:
-            grupos.append([p])
-    return [(sum(p[0] for p in g) / len(g), sum(p[1] for p in g) / len(g)) for g in grupos]
+            q = (p["lat"], p["lon"])
+            if all(_dist(q, b) > 5 for b in buenos):
+                buenos.append(q)
+    return buenos
+
+
+def _ruta(serv, a, b, d):
+    """Ruta de OSRM de a hacia b que no dé rodeos; prueba varios rumbos de salida (en curva, la recta a b no
+    coincide con la carretera y OSRM, que admite 25° de margen, no encuentra la calzada)."""
+    r0 = _rumbo(a, b)
+    for desvio in (0, 30, -30, 60, -60):
+        try:
+            ruta = serv.ruta_geom(a, (r0 + desvio) % 360, b)
+        except Exception:  # noqa: BLE001 - sin ruta con ese rumbo se prueba otro
+            ruta = None
+        if ruta and ruta.get("puntos") and len(ruta["puntos"]) >= 2 and ruta["dist"] <= max(1.6 * d, d + 400):
+            return ruta
+    return None
 
 
 def _punto_en_linea(pts, metros):
@@ -384,14 +393,17 @@ def _punto_en_linea(pts, metros):
     return tuple(pts[-1])
 
 
-def ubicar(serv, carretera, pk_m):
+def ubicar(serv, carretera, pk_m, sentido=None):
     """Posición (lat, lon, detalle) de un punto kilométrico, o None si no se puede.
 
     Busca en CartoCiudad los hitos del km entero anterior (N) y del siguiente (N+1) de esa carretera; si hay
     varias parejas (carreteras con el mismo nombre en dos sitios), se queda con la de hitos más cercanos entre
     sí, que tienen que estar a menos de 2,5 km. El punto es el de la fracción de km por la ruta de OSRM de N a
     N+1 (por carretera, así que cae en una calzada); sin ruta, en línea recta. Si falta N+1, se usa N-1 y se
-    sigue la ruta de N-1 a N más allá de N en línea recta (raro; queda anotado en el detalle)."""
+    sigue la ruta de N-1 a N más allá de N en línea recta (raro; queda anotado en el detalle).
+
+    Con `sentido` decreciente la ruta va de N+1 a N, así que el punto cae en la calzada por la que se circula en
+    ese sentido (en autovía, la otra calzada puede estar a decenas de metros; 08/12/2026)."""
     km = pk_m // 1000
     resto = pk_m - km * 1000
     a_s, b_s = _hitos(serv, carretera, km), _hitos(serv, carretera, km + 1)
@@ -404,23 +416,29 @@ def ubicar(serv, carretera, pk_m):
         if not a_s or not b_s:
             return None
     pares = sorted(((_dist(a, b), a, b) for a in a_s for b in b_s), key=lambda t: t[0])
-    d, a, b = pares[0]
-    if d > 2500 or d < 200:
+    pares = [t for t in pares if 200 <= t[0] <= 2500]
+    if not pares:
         return None
+    d, a, b = pares[0]
     if resto == 0 and not extrapola:
         return (round(a[0], 6), round(a[1], 6), f"hito km {km} de CartoCiudad")
     ruta = None
-    try:
-        ruta = serv.ruta_geom(a, _rumbo(a, b), b)
-    except Exception:  # noqa: BLE001 - sin ruta se interpola en línea recta
-        ruta = None
-    if ruta and ruta.get("puntos") and len(ruta["puntos"]) >= 2 and ruta["dist"] <= max(2 * d, d + 800):
+    al_reves = sentido == "decreciente" and not extrapola
+    for d_, a_, b_ in pares[:4]:  # una pareja por calzada; la primera con ruta buena
+        ruta = _ruta(serv, b_, a_, d_) if al_reves else _ruta(serv, a_, b_, d_)
+        if ruta:
+            d, a, b = d_, a_, b_
+            break
+    if ruta and al_reves:
+        p = _punto_en_linea(ruta["puntos"], (1000 - resto) * ruta["dist"] / 1000.0)
+        return (round(p[0], 6), round(p[1], 6), f"km {km}+{resto} por la ruta entre hitos de CartoCiudad (decreciente)")
+    if ruta:
         largo = ruta["dist"]
         escala = largo / 1000.0  # la ruta mide algo distinto de 1 km: se reparte en proporción
         if extrapola:
-            p = _punto_en_linea(ruta["puntos"], min(largo, (resto - 1000) * escala + largo)) \
-                if resto <= 1000 else None
-            if p is None:  # más allá de N: prolonga en línea recta en la dirección del último trozo
+            if resto <= 1000:
+                p = _punto_en_linea(ruta["puntos"], resto * escala)
+            else:  # más allá de N: prolonga en línea recta en la dirección del último trozo
                 q1, q2 = ruta["puntos"][-2], ruta["puntos"][-1]
                 dd = _dist(q1, q2) or 1
                 f = (resto - 1000) * escala / dd

@@ -33,6 +33,9 @@ RUTA_XML = RAIZ / "fuentes" / "dgt.xml.gz"
 AGENTE = "avisos-radares/0.1 (+https://github.com/unaitxo1986/avisos-radares)"
 RANGO_FIJOS = (500, 1100)
 RANGO_TRAMOS = (40, 300)
+# Versión del método de ubicación: si cambia, se recalculan las posiciones guardadas que salieron en línea recta
+# o sin posición (2: hitos por calzada, varios rumbos de salida para OSRM y ruta en el sentido del radar, 08/12/2026).
+VERSION = 2
 
 
 def _descargar(url):
@@ -96,21 +99,22 @@ def ubicar_faltan(faltan, previas, serv, max_nuevas):
     for f in faltan:
         i = di.ident(f)
         prev = previas.get(i)
-        if prev and prev.get("fila") == f and prev.get("intentado"):
+        flojo = prev and (not prev.get("pos") or "línea recta" in str(prev.get("pos")) + str(prev.get("pos_fin")))
+        if prev and prev.get("fila") == f and prev.get("intentado") and not (flojo and prev.get("v") != VERSION):
             out.append(prev)
             continue
-        e = {"fila": f, "id": i, "pos": None, "pos_fin": None, "intentado": False}
+        e = {"fila": f, "id": i, "pos": None, "pos_fin": None, "intentado": False, "v": VERSION}
         if nuevas >= max_nuevas or cortado:
             out.append(e)
             continue
         nuevas += 1
         try:
             if f["tipo"] == "fijo":
-                p = di.ubicar(serv, f["carretera"], f["pk_m"])
+                p = di.ubicar(serv, f["carretera"], f["pk_m"], f["sentido"])
                 e["pos"] = list(p) if p and _zona_ok(f["provincia"], p) else None
             else:
-                ini = di.ubicar(serv, f["carretera"], di.inicio_tramo(f))
-                fin = di.ubicar(serv, f["carretera"], f["pk_m"])
+                ini = di.ubicar(serv, f["carretera"], di.inicio_tramo(f), f["sentido"])
+                fin = di.ubicar(serv, f["carretera"], f["pk_m"], f["sentido"])
                 if ini and fin and _zona_ok(f["provincia"], ini) and _zona_ok(f["provincia"], fin):
                     recta = di._dist(ini, fin)
                     # La recta entre las cámaras no puede ser más larga que el tramo ni mucho más corta.
