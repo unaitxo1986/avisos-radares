@@ -19,7 +19,7 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-from datos.pipeline import dgt, fotorrojo, madrid, manual, municipales, osm_confirmados, sct, trafikoa  # noqa: E402
+from datos.pipeline import dgt, dgt_informe, fotorrojo, madrid, manual, municipales, osm_confirmados, sct, trafikoa  # noqa: E402
 from datos.pipeline.dgt import ErrorLectura  # noqa: E402
 
 # Cajas de sanidad (lat_min, lat_max, lon_min, lon_max) para detectar coordenadas rotas.
@@ -32,6 +32,9 @@ RANGO_TRAFIKOA = (80, 130)
 
 RUTA_COPIA_TRAFIKOA = Path(__file__).resolve().parents[1] / "fuentes" / "trafikoa.txt"
 RUTA_COPIA_DGT = Path(__file__).resolve().parents[1] / "fuentes" / "dgt.xml.gz"
+# 08/12/2026: radares del informe de cinemómetros de la DGT (PDF) que faltan en el XML, ya ubicados por
+# ubicar_informe.py (que se ejecuta antes, en el mismo trabajo de Actions).
+RUTA_COPIA_INFORME = Path(__file__).resolve().parents[1] / "fuentes" / "dgt_informe.json"
 
 AGENTE = "avisos-radares/0.1 (+https://github.com/unaitxo1986/avisos-radares)"
 
@@ -127,6 +130,12 @@ def main(argv=None):
                                   {"fijo": RANGO_DGT_FIJOS, "tramo": RANGO_DGT_TRAMOS})
         problemas += problemas_dgt
 
+        # Radares del informe en PDF de la DGT que faltan en el XML (08/12/2026), ya con su posición.
+        inf = json.loads(RUTA_COPIA_INFORME.read_text(encoding="utf-8")) if RUTA_COPIA_INFORME.exists() else {}
+        di = dgt_informe.radares(inf)
+        problemas += comprobar("DGT informe", di, CAJA_ESPANA, {})
+        avisos += [f"informe de la DGT: {x}" for x in inf.get("avisos", [])]
+
         filas, usada_copia = _filas_trafikoa(a.trafikoa, avisos)
         t = trafikoa.leer_filas(filas)
         problemas += comprobar("Trafikoa", t["radares"], CAJA_EUSKADI,
@@ -166,7 +175,7 @@ def main(argv=None):
         RUTA_COPIA_DGT.parent.mkdir(parents=True, exist_ok=True)
         RUTA_COPIA_DGT.write_bytes(gzip.compress(xml_dgt, 9, mtime=0))
 
-    radares = (d["radares"] + t["radares"] + m["radares"] + mu["radares"] + oc["radares"] + fr["radares"]
+    radares = (d["radares"] + di + t["radares"] + m["radares"] + mu["radares"] + oc["radares"] + fr["radares"]
                + ct["radares"] + md["radares"])
     ids = [r["id"] for r in radares]
     if len(set(ids)) != len(ids):
@@ -177,6 +186,8 @@ def main(argv=None):
         "fuentes": {
             "dgt": {"publicado": d["publicado"], "radares": len(d["radares"]), "url": dgt.URL,
                     "usada_copia": dgt_copia},
+            "dgt_informe": {"radares": len(di), "url": inf.get("url"), "fecha": inf.get("fecha_informe"),
+                            "leido": inf.get("leido")},
             "trafikoa": {"radares": len(t["radares"]), "url": trafikoa.URL, "usada_copia": usada_copia},
             "manual": {"radares": len(m["radares"])},
             "municipal": {"radares": len(mu["radares"]), "copia_usada": mu["copia_usada"],
@@ -194,7 +205,7 @@ def main(argv=None):
     Path(a.salida).write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     for av in avisos:
         print(f"AVISO: {av}", file=sys.stderr)
-    print(f"OK: {len(radares)} radares (DGT {len(d['radares'])}, Trafikoa {len(t['radares'])}, manual {len(m['radares'])}, municipales {len(mu['radares'])}, OSM confirmados {len(oc['radares'])}, foto rojo {len(fr['radares'])} {fr['por_fuente']}, Cataluña {len(ct['radares'])}, Madrid {len(md['radares'])})")
+    print(f"OK: {len(radares)} radares (DGT {len(d['radares'])} + {len(di)} del informe, Trafikoa {len(t['radares'])}, manual {len(m['radares'])}, municipales {len(mu['radares'])}, OSM confirmados {len(oc['radares'])}, foto rojo {len(fr['radares'])} {fr['por_fuente']}, Cataluña {len(ct['radares'])}, Madrid {len(md['radares'])})")
     return 0
 
 

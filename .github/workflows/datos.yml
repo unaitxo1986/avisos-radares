@@ -54,6 +54,13 @@ jobs:
         run: |
           r=$(curl -4 -sS -m 20 -o /dev/null -w "http=%{http_code} t=%{time_total}s" "https://apps.trafikoa.euskadi.eus/lfr/web/trafikoa/cabinas-de-radar-fijo" 2>&1 | tr '\n' ' ')
           echo "::notice title=Trafikoa desde Actions::$r"
+      - name: Informe de cinemómetros de la DGT (radares que faltan en el XML)
+        # 08/12/2026: el XML del NAP sigue con fecha 18/12/2025. El informe en PDF de la web de la DGT es más
+        # reciente; los radares que faltan se ubican por su punto kilométrico (CartoCiudad y OSRM) y quedan en
+        # datos/fuentes/dgt_informe.json, que lee el paso siguiente. Si falla, sigue la copia anterior.
+        continue-on-error: true
+        run: |
+          timeout -s INT 50m python3 -I datos/pipeline/ubicar_informe.py || echo "::warning title=Informe DGT::falló o se cortó (código $?)"
       - name: Leer las fuentes reales
         run: |
           # El motivo del fallo se publica como anotación para poder leerlo sin bajar los registros.
