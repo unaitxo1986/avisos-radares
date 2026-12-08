@@ -49,6 +49,7 @@ class ModoProActivity : Activity() {
     private lateinit var textoTomTom: TextView
     private lateinit var botonComprobarTomTom: TextView
     private lateinit var botonLimiteVia: TextView
+    private lateinit var botonViaEnCoche: TextView
     private val manejador = Handler(Looper.getMainLooper())
     private val refrescoPeriodico = object : Runnable {
         override fun run() {
@@ -121,7 +122,7 @@ class ModoProActivity : Activity() {
         titulo("Ventana y sonido")
         botonVentana = boton("") { ajustes.ventana = !ajustes.ventana }
         boton("Oír el aviso de radar (5 pitidos)") { Sonido.radar(this, "PANTALLA") }
-        boton("Oír el pitido de exceso, cada 100 m (3 pitidos)") { Sonido.exceso(this, "PANTALLA") }
+        boton("Oír el pitido de exceso, una vez cerca del radar (3 pitidos)") { Sonido.exceso(this, "PANTALLA") }
 
         // TomTom (7.2)
         titulo("TomTom")
@@ -129,12 +130,13 @@ class ModoProActivity : Activity() {
         raiz.addView(textoTomTom)
         botonComprobarTomTom = boton("") { ajustes.comprobarTomTom = !ajustes.comprobarTomTom }
         botonLimiteVia = boton("") { ajustes.limiteViaTomTom = !ajustes.limiteViaTomTom }
+        botonViaEnCoche = boton("") { ajustes.viaEnCoche = !ajustes.viaEnCoche }
         boton("Probar TomTom aquí (límite de la vía donde estás)") { probarTomTom() }
 
         // Pruebas sin conducir
         titulo("Probar sin conducir")
         raiz.addView(texto("Pasa por el motor de avisos un recorrido inventado sobre el radar con tramo de aproximación más " +
-            "cercano a donde estás, a 10 km/h por encima de su límite: suena el aviso, la ventana se pone roja y pita cada 100 m. Suena y se ve igual que en el coche.", 13f))
+            "cercano a donde estás, a 10 km/h por encima de su límite: suena el aviso, la ventana se pone roja y pita una vez más cerca del radar. Suena y se ve igual que en el coche.", 13f))
         boton("Simular paso por un radar (debe avisar)") { simular(alReves = false) }
         boton("Simular paso en sentido contrario (no debe avisar)") { simular(alReves = true) }
         boton("Simular paso por un radar de tramo (velocidad media)") { simularTramo() }
@@ -272,6 +274,7 @@ class ModoProActivity : Activity() {
             "${ajustes.consultasHoy("via")} de ${ClienteTomTom.MAX_VIA_DIA} límites de la vía. Pasado el tope, la app avisa como antes."
         botonComprobarTomTom.text = "Comprobar la carretera con TomTom antes de avisar: " + (if (ajustes.comprobarTomTom) "SÍ" else "NO")
         botonLimiteVia.text = "Límite de la vía en la ventana (TomTom): " + (if (ajustes.limiteViaTomTom) "SÍ" else "NO")
+        botonViaEnCoche.text = "Límite de la vía como aviso fijo en Android Auto: " + (if (ajustes.viaEnCoche) "SÍ" else "NO")
 
         val energia = getSystemService(Context.POWER_SERVICE) as PowerManager
         val p = StringBuilder()

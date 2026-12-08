@@ -76,6 +76,11 @@ class Ajustes(contexto: Context) {
         get() = p.getBoolean("tomtomLimiteVia", true)
         set(valor) { p.edit().putBoolean("tomtomLimiteVia", valor).apply() }
 
+    /** 08/12/2026: el límite de la vía también como aviso emergente fijo en Android Auto, encima de Google Maps. */
+    var viaEnCoche: Boolean
+        get() = p.getBoolean("viaEnCoche", true)
+        set(valor) { p.edit().putBoolean("viaEnCoche", valor).apply() }
+
     /** Consultas a TomTom hechas hoy desde este móvil ([tipo]: "snap" o "via"), para no gastar la cuota común. */
     fun consultasHoy(tipo: String): Int =
         if (p.getString("tomtomDia", "") == hoy()) p.getInt("tomtom_$tipo", 0) else 0

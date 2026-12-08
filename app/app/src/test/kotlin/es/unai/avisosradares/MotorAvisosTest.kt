@@ -103,26 +103,24 @@ class MotorAvisosTest {
     }
 
     @Test
-    fun excesoPitaCada100mSoloSiSuperaElLimite() {
+    fun excesoPitaUnaSolaVezCercaDelRadar() {
+        // Unai, 08/12/2026: el aviso y un solo pitido de exceso, ya cerca del radar (a 300 m o menos).
         val motor = MotorAvisos(listOf(radar(limite = 80)))
         val ev = pasa(motor, recorridoSimulado(linea, 100.0))
         val excesos = ev.filter { it.tipo == TipoEvento.EXCESO }
-        // Aviso a unos 470 m; después un pitido de exceso a los 370, 270, 170 y 70 m.
         assertEquals(TipoEvento.AVISO, ev.first().tipo)
-        assertEquals(4, excesos.size)
+        assertEquals(1, excesos.size)
         val aviso = ev.first().distanciaM
-        for ((i, e) in excesos.withIndex()) {
-            val esperado = aviso - 100.0 * (i + 1)
-            assertTrue("pitido ${i + 1} a ${e.distanciaM} m, esperado hacia $esperado", e.distanciaM in (esperado - 30.0)..esperado)
-        }
+        val esperado = minOf(300.0, aviso / 2)
+        assertTrue("pitido a ${excesos[0].distanciaM} m, esperado hacia $esperado", excesos[0].distanciaM in (esperado - 30.0)..esperado)
         // Por debajo del límite: solo el aviso.
         val motor2 = MotorAvisos(listOf(radar(limite = 80)))
         assertEquals(listOf(TipoEvento.AVISO, TipoEvento.PASADO), tipos(pasa(motor2, recorridoSimulado(linea, 79.0))))
     }
 
     @Test
-    fun excesoSoloEnLosTramosDe100mEnQueSeSupera() {
-        // Llega a 70 (límite 80) y acelera a 100 a mitad de la línea: pita solo a partir de ahí.
+    fun excesoQueEmpiezaCercaDelRadarPitaUnaVez() {
+        // Llega a 70 (límite 80) y acelera a 100 a 250 m del radar: un solo pitido, ya acelerado.
         val motor = MotorAvisos(listOf(radar(limite = 80)))
         val lento = recorridoSimulado(linea, 70.0)
         val ev = mutableListOf<Evento>()
@@ -131,7 +129,7 @@ class MotorAvisosTest {
             ev += motor.procesa(Posicion(p.tMs, p.lat, p.lon, p.precisionM, if (rapido) 100.0 else 70.0)).eventos
         }
         val excesos = ev.filter { it.tipo == TipoEvento.EXCESO }
-        assertTrue("excesos ${excesos.map { it.distanciaM.toInt() }}", excesos.size in 2..3 && excesos.all { it.distanciaM < 250.0 })
+        assertTrue("excesos ${excesos.map { it.distanciaM.toInt() }}", excesos.size == 1 && excesos[0].distanciaM < 250.0)
     }
 
     @Test
@@ -260,7 +258,7 @@ class MotorAvisosTest {
         // La DGT lista a veces dos cabinas con las mismas coordenadas (A-2 km 15,04 tiene tres).
         val motor = MotorAvisos(listOf(radar(id = "r1"), radar(id = "r2")))
         val ev = pasa(motor, recorridoSimulado(linea, 110.0))
-        assertEquals(listOf(TipoEvento.AVISO, TipoEvento.EXCESO, TipoEvento.EXCESO, TipoEvento.EXCESO, TipoEvento.EXCESO, TipoEvento.PASADO), tipos(ev))
+        assertEquals(listOf(TipoEvento.AVISO, TipoEvento.EXCESO, TipoEvento.PASADO), tipos(ev))
         assertTrue(ev.all { it.radar.id == ev[0].radar.id })
     }
 }

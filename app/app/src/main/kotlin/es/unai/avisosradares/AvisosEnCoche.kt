@@ -61,28 +61,40 @@ class AvisosEnCoche(contexto: Context) {
         quitar()
     }
 
-    /** Con cada posición: decide si mostrar, actualizar o quitar el aviso del coche. */
-    fun actualizar(aviso: AvisoActivo?, velocidadKmh: Double?) {
+    /**
+     * Con cada posición: decide si mostrar, actualizar o quitar el aviso del coche. Sin radar cerca y con el
+     * límite de la vía conocido, el aviso es el de la vía (08/12/2026), salvo que se apague en el modo pro.
+     */
+    fun actualizar(aviso: AvisoActivo?, velocidadKmh: Double?, limiteVia: Int? = null) {
         if (!enCoche) return
-        val (titulo, texto) = aviso?.let { textosAvisoCoche(it, velocidadKmh) } ?: ("" to "")
-        val (accion, nuevo) = decidirAvisoCoche(estado, aviso, "$titulo|$texto", System.currentTimeMillis())
+        val via = if (aviso == null && limiteVia != null && Ajustes(ctx).viaEnCoche) limiteVia else null
+        val (titulo, texto) = when {
+            aviso != null -> textosAvisoCoche(aviso, velocidadKmh)
+            via != null -> textosViaCoche(via, velocidadKmh)
+            else -> "" to ""
+        }
+        val clave = aviso?.radar?.id ?: via?.let { "via-$it" }
+        val exceso = aviso?.exceso ?: (via != null && velocidadKmh != null && velocidadKmh.toInt() > via)
+        val (accion, nuevo) = decidirAvisoCocheClave(estado, clave, exceso, "$titulo|$texto", System.currentTimeMillis())
         estado = nuevo
+        val limite = aviso?.radar?.limite ?: via
+        val semaforo = aviso?.radar?.semaforo ?: false
         when (accion) {
-            AccionAvisoCoche.MOSTRAR -> publicar(aviso!!, titulo, texto, saltar = true, nuevo = true)
-            AccionAvisoCoche.RENOVAR -> publicar(aviso!!, titulo, texto, saltar = true, nuevo = false)
-            AccionAvisoCoche.ACTUALIZAR -> publicar(aviso!!, titulo, texto, saltar = false, nuevo = false)
+            AccionAvisoCoche.MOSTRAR -> publicar(limite, semaforo, titulo, texto, saltar = true, nuevo = true)
+            AccionAvisoCoche.RENOVAR -> publicar(limite, semaforo, titulo, texto, saltar = true, nuevo = false)
+            AccionAvisoCoche.ACTUALIZAR -> publicar(limite, semaforo, titulo, texto, saltar = false, nuevo = false)
             AccionAvisoCoche.QUITAR -> quitar()
             AccionAvisoCoche.NADA -> {}
         }
     }
 
-    /** [saltar]: con aviso emergente. [nuevo]: se quita antes el anterior (radar nuevo o exceso). */
-    private fun publicar(aviso: AvisoActivo, titulo: String, texto: String, saltar: Boolean, nuevo: Boolean) {
+    /** [saltar]: con aviso emergente. [nuevo]: se quita antes el anterior (radar nuevo, otro límite o exceso). */
+    private fun publicar(limite: Int?, semaforo: Boolean, titulo: String, texto: String, saltar: Boolean, nuevo: Boolean) {
         try {
             val abrirApp = CarPendingIntent.getCarApp(
                 ctx, 0, Intent(Intent.ACTION_VIEW).setComponent(ComponentName(ctx, CocheServicio::class.java)), 0,
             )
-            val senal = imagenSenal(aviso.radar.limite, aviso.radar.semaforo)
+            val senal = imagenSenal(limite, semaforo)
             val notificacion = NotificationCompat.Builder(ctx, CANAL)
                 .setSmallIcon(R.drawable.ic_lanzador_monocromo)
                 .setContentTitle(titulo)

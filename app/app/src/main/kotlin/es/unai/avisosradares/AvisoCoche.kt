@@ -61,16 +61,39 @@ fun decidirAvisoCoche(
     textos: String,
     ahoraMs: Long,
     p: ParametrosAvisoCoche = ParametrosAvisoCoche(),
+): Pair<AccionAvisoCoche, EstadoAvisoCoche?> =
+    decidirAvisoCocheClave(anterior, aviso?.radar?.id, aviso?.exceso ?: false, textos, ahoraMs, p)
+
+/**
+ * Lo mismo con una clave cualquiera: el id del radar o, sin aviso, "via-90" para el límite de la vía (08/12/2026,
+ * Unai: "una notificación cada vez que cambie la velocidad y que no se oculte"). Cambia la clave (otro radar u otro
+ * límite de la vía): MOSTRAR; se pasa al exceso: MOSTRAR; si no, RENOVAR cada 3 s y ACTUALIZAR en silencio.
+ */
+fun decidirAvisoCocheClave(
+    anterior: EstadoAvisoCoche?,
+    clave: String?,
+    exceso: Boolean,
+    textos: String,
+    ahoraMs: Long,
+    p: ParametrosAvisoCoche = ParametrosAvisoCoche(),
 ): Pair<AccionAvisoCoche, EstadoAvisoCoche?> {
-    if (aviso == null) return (if (anterior != null) AccionAvisoCoche.QUITAR else AccionAvisoCoche.NADA) to null
-    val salta = EstadoAvisoCoche(aviso.radar.id, aviso.exceso, textos, ahoraMs, ahoraMs)
+    if (clave == null) return (if (anterior != null) AccionAvisoCoche.QUITAR else AccionAvisoCoche.NADA) to null
+    val salta = EstadoAvisoCoche(clave, exceso, textos, ahoraMs, ahoraMs)
     return when {
-        anterior == null || anterior.radarId != aviso.radar.id -> AccionAvisoCoche.MOSTRAR to salta
-        aviso.exceso && !anterior.exceso -> AccionAvisoCoche.MOSTRAR to salta
+        anterior == null || anterior.radarId != clave -> AccionAvisoCoche.MOSTRAR to salta
+        exceso && !anterior.exceso -> AccionAvisoCoche.MOSTRAR to salta
         ahoraMs - anterior.saltadoMs >= p.repetirMs -> AccionAvisoCoche.RENOVAR to salta
         textos != anterior.textos && ahoraMs - anterior.cambiadoMs >= p.actualizarMs ->
-            AccionAvisoCoche.ACTUALIZAR to anterior.copy(exceso = aviso.exceso, textos = textos, cambiadoMs = ahoraMs)
+            AccionAvisoCoche.ACTUALIZAR to anterior.copy(exceso = exceso, textos = textos, cambiadoMs = ahoraMs)
         // Nada que enseñar: se conserva el estado (también si vuelve a ir por debajo del límite).
-        else -> AccionAvisoCoche.NADA to anterior.copy(exceso = anterior.exceso && aviso.exceso)
+        else -> AccionAvisoCoche.NADA to anterior.copy(exceso = anterior.exceso && exceso)
     }
+}
+
+/** Aviso fijo del límite de la vía en Android Auto, sin radar cerca: "VÍA · límite 90" y "vas a 87 km/h". */
+fun textosViaCoche(limite: Int, velocidadKmh: Double?): Pair<String, String> {
+    val vel = velocidadKmh?.toInt()
+    val vas = vel?.let { "vas a $it km/h" } ?: "sin velocidad"
+    val exceso = if (vel != null && vel > limite) "¡POR ENCIMA! · " else ""
+    return "VÍA · límite $limite" to "$exceso$vas"
 }

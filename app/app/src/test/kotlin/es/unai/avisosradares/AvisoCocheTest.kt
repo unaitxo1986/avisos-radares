@@ -63,4 +63,22 @@ class AvisoCocheTest {
         assertEquals(AccionAvisoCoche.ACTUALIZAR, decidirAvisoCoche(e4, tramo(2840.0, 102.0, exceso = true), "e", 5_000).first)
         assertEquals(AccionAvisoCoche.RENOVAR, decidirAvisoCoche(e4, tramo(2780.0, 102.0, exceso = true), "f", 7_000).first)
     }
+
+    @Test
+    fun limiteDeLaViaComoAvisoFijo() {
+        // 08/12/2026: sin radar, el límite de la vía salta al cambiar y se renueva para que no se esconda.
+        val (t, x) = textosViaCoche(90, 87.4)
+        assertEquals("VÍA · límite 90", t)
+        assertEquals("vas a 87 km/h", x)
+        assertEquals("¡POR ENCIMA! · vas a 97 km/h", textosViaCoche(90, 97.0).second)
+        val (a1, e1) = decidirAvisoCocheClave(null, "via-90", false, "a", 0)
+        assertEquals(AccionAvisoCoche.MOSTRAR, a1)
+        val (a2, e2) = decidirAvisoCocheClave(e1, "via-90", false, "b", 1500)
+        assertEquals(AccionAvisoCoche.ACTUALIZAR, a2)
+        val (a3, e3) = decidirAvisoCocheClave(e2, "via-90", false, "b", 3100)
+        assertEquals(AccionAvisoCoche.RENOVAR, a3)
+        val (a4, _) = decidirAvisoCocheClave(e3, "via-120", false, "c", 3500)
+        assertEquals(AccionAvisoCoche.MOSTRAR, a4)  // cambia el límite: salta otra vez
+        assertEquals(AccionAvisoCoche.QUITAR, decidirAvisoCocheClave(e3, null, false, "", 4000).first)
+    }
 }

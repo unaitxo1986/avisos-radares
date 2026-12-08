@@ -379,7 +379,7 @@ class ServicioRadares : Service() {
                     // Si se comprueba con TomTom (7.2), suena al confirmar o si TomTom tarda; se calla si dice otra carretera.
                     if (!comprobarConTomTom(e, p)) Sonido.radar(this, "AVISO", subirVolumen = recorrido == null)
                 }
-                // Decisión de Unai (18/11): el aviso de radar suena siempre la primera vez; después, cada 100 m,
+                // Decisión de Unai (18/11): el aviso de radar suena siempre la primera vez; después (08/12), una vez más cerca del radar,
                 // 3 pitidos agudos si la velocidad supera el límite.
                 TipoEvento.EXCESO -> Sonido.exceso(this, "AVISO", subirVolumen = recorrido == null)
                 // Inicio y fin de la medida de un tramo (fase 5): sin sonido; la ventana enseña la media.
@@ -579,7 +579,7 @@ class ServicioRadares : Service() {
         Companion.velocidadKmh = velocidadKmh
         avisoActual = aviso
         simulando = recorrido != null
-        avisosCoche?.actualizar(aviso, velocidadKmh)
+        avisosCoche?.actualizar(aviso, velocidadKmh, limiteVia)
         WidgetVia.pintar(this, contenidoWidget(true, velocidadKmh, aviso, limiteVia))
         estadoTexto = "$textoVel km/h" +
             (aviso?.let {
