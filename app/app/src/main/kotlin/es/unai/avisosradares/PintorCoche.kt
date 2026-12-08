@@ -21,15 +21,21 @@ import kotlin.math.sin
 object PintorCoche {
     private val COLOR_AVISO = Color.parseColor("#E65100")
     private val COLOR_EXCESO = Color.parseColor("#C62828")
+    private val COLOR_VIA = Color.parseColor("#2A2F3A")
 
     private val relleno = Paint(Paint.ANTI_ALIAS_FLAG)
     private val trazo = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.STROKE }
     private val letra = Paint(Paint.ANTI_ALIAS_FLAG).apply { textAlign = Paint.Align.CENTER }
 
-    fun dibujar(c: Canvas, ancho: Int, alto: Int, area: Rect?, enMarcha: Boolean, simulando: Boolean, velocidadKmh: Double?, aviso: AvisoActivo?) {
+    fun dibujar(
+        c: Canvas, ancho: Int, alto: Int, area: Rect?, enMarcha: Boolean, simulando: Boolean, velocidadKmh: Double?,
+        aviso: AvisoActivo?, limiteVia: Int? = null,
+    ) {
         c.drawColor(Estilo.FONDO)
         val visible = area?.let { Caja(it.left.toFloat(), it.top.toFloat(), it.right.toFloat(), it.bottom.toFloat()) }
-        val d = disponerCoche(ancho.toFloat(), alto.toFloat(), enMarcha && aviso != null, visible)
+        // 08/12/2026: sin aviso, la tarjeta enseña el límite de la vía de TomTom (Unai: "lo quiero siempre").
+        val via = if (aviso == null) limiteVia else null
+        val d = disponerCoche(ancho.toFloat(), alto.toFloat(), enMarcha && (aviso != null || via != null), visible)
         marca(c, d.marca, d.letraMarca)
         val v = d.velocidad
 
@@ -40,19 +46,26 @@ object PintorCoche {
         }
 
         // Velocidad en su aro.
+        val pasaVia = via != null && velocidadKmh != null && velocidadKmh.toInt() > via
         val colorAro = when {
+            aviso == null && pasaVia -> Estilo.ROJO
             aviso == null -> Estilo.VERDE
             aviso.exceso -> Estilo.ROJO
             else -> Estilo.NARANJA
         }
-        val r = min(v.ancho, v.alto) * (if (aviso == null) 0.36f else 0.42f)
-        val cy = if (aviso == null) v.cy - r * 0.12f else v.cy
+        val conTarjeta = aviso != null || via != null
+        val r = min(v.ancho, v.alto) * (if (!conTarjeta) 0.36f else 0.42f)
+        val cy = if (!conTarjeta) v.cy - r * 0.12f else v.cy
         trazo.color = colorAro
         trazo.strokeWidth = r * 0.07f
         c.drawCircle(v.cx, cy, r, trazo)
         texto(c, velocidadKmh?.toInt()?.toString() ?: "--", v.cx, cy + r * 0.22f, r * 0.75f, r * 1.6f, Estilo.TEXTO, Estilo.RACING)
         texto(c, "KM/H", v.cx, cy + r * 0.55f, r * 0.17f, r * 1.2f, Estilo.GRIS, Estilo.ESTRECHA, 0.2f)
         if (simulando) texto(c, "SIMULACIÓN", v.cx, cy - r - r * 0.12f, r * 0.15f, v.ancho * 0.9f, Estilo.AMARILLO, Estilo.ESTRECHA, 0.2f)
+        if (aviso == null && via != null) {
+            tarjetaVia(c, d.tarjeta!!, d.tarjetaEnFila, via, pasaVia)
+            return
+        }
         if (aviso == null) {
             texto(c, "SIN RADARES CERCA", v.cx, min(cy + r + r * 0.34f, v.aba - 4f), r * 0.15f, v.ancho * 0.95f, Estilo.GRIS, Estilo.ESTRECHA, 0.2f)
             return
@@ -85,6 +98,26 @@ object PintorCoche {
             textos = Caja(t.izq + pad, cySenal + d / 2 + pad * 0.5f, t.der - pad, t.aba - pad)
         }
         bloque(c, textos, arriba.uppercase(), abajo.uppercase())
+    }
+
+    /** Tarjeta sin aviso (08/12/2026): la señal con el límite de la vía y "VÍA"; gris, o roja si se pasa. */
+    private fun tarjetaVia(c: Canvas, t: Caja, enFila: Boolean, limite: Int, pasa: Boolean) {
+        relleno.color = if (pasa) COLOR_EXCESO else COLOR_VIA
+        val radio = min(t.ancho, t.alto) * 0.08f
+        c.drawRoundRect(RectF(t.izq, t.arr, t.der, t.aba), radio, radio, relleno)
+        val pad = min(t.ancho, t.alto) * 0.08f
+        val textos: Caja
+        if (enFila) {
+            val d = min(t.alto * 0.62f, t.ancho * 0.32f)
+            dibujarSenal(c, t.izq + pad + d / 2, t.cy, d, limite)
+            textos = Caja(t.izq + pad * 2 + d, t.arr + pad, t.der - pad, t.aba - pad)
+        } else {
+            val d = min(t.alto * 0.40f, t.ancho * 0.55f)
+            val cySenal = t.arr + pad + d / 2
+            dibujarSenal(c, t.cx, cySenal, d, limite)
+            textos = Caja(t.izq + pad, cySenal + d / 2 + pad * 0.5f, t.der - pad, t.aba - pad)
+        }
+        bloque(c, textos, "VÍA", if (pasa) "POR ENCIMA" else "SIN RADARES CERCA")
     }
 
     /** Distancia (grande) y qué es (pequeño, en una o dos líneas), centrados en [caja]. */

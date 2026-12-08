@@ -18,7 +18,9 @@ import java.net.URL
  */
 object GestorLista {
     private const val BASE = "https://raw.githubusercontent.com/unaitxo1986/avisos-radares/main/datos/salida/"
-    private const val CADA_MS = 6L * 3600 * 1000
+    // 08/12/2026: de 6 horas a 30 minutos (Unai no tuvo la lista nueva con el radar de Castro). Solo baja
+    // estado.json (unos cientos de bytes) y radares.json si ha cambiado, así que apenas gasta datos.
+    private const val CADA_MS = 30L * 60 * 1000
     private const val RADARES = "radares.json"
     private const val ESTADO = "estado.json"
 

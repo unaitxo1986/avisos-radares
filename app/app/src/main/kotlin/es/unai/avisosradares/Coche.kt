@@ -126,6 +126,7 @@ class PantallaCoche(contexto: CarContext) : Screen(contexto), SurfaceCallback {
             PintorCoche.dibujar(
                 canvas, s.width, s.height, zonaVisible,
                 ServicioRadares.enMarcha, ServicioRadares.simulando, ServicioRadares.velocidadKmh, ServicioRadares.avisoActual,
+                ServicioRadares.limiteViaActual,
             )
         } finally {
             surface.unlockCanvasAndPost(canvas)

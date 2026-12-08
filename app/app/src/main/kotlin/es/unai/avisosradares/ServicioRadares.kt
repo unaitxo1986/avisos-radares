@@ -66,6 +66,10 @@ class ServicioRadares : Service() {
         @Volatile
         var simulando = false
             private set
+        /** Límite de la vía según TomTom (7.2), para la pantalla de Android Auto y el widget; nulo si no se sabe. */
+        @Volatile
+        var limiteViaActual: Int? = null
+            private set
 
         /** Recorrido que se reproducirá en lugar del GPS en el próximo arranque, con su factor de velocidad. */
         private var recorridoPendiente: List<Posicion>? = null
@@ -100,6 +104,7 @@ class ServicioRadares : Service() {
     private var gestorUbicacion: LocationManager? = null
     private var oyente: LocationListener? = null
     private var motor: MotorAvisos? = null
+    private var versionMotor: String? = null
     private var grabador: Viajes.Grabador? = null
     private var inicioMs = 0L
     private var posiciones = 0
@@ -165,6 +170,7 @@ class ServicioRadares : Service() {
         }
         if (lista != null) {
             motor = MotorAvisos(lista.radares)
+            versionMotor = lista.version
             Registro.anota(this, "SERVICIO", "lista de ${lista.radares.size} radares, versión ${lista.version}")
         }
         arrancarVentana()
@@ -189,8 +195,32 @@ class ServicioRadares : Service() {
             grabador = Viajes.nuevo(this, cabecera)
             arrancarUbicacion()
             GestorLista.comprobar(this, forzar = false)
+            // 08/12/2026: también durante el viaje, por si se publica una lista nueva (GestorLista no baja nada
+            // si no toca o no ha cambiado).
+            manejador.removeCallbacks(comprobarLista)
+            manejador.postDelayed(comprobarLista, COMPROBAR_LISTA_MS)
         }
         return START_NOT_STICKY
+    }
+
+    private val comprobarLista = object : Runnable {
+        override fun run() {
+            if (!enMarcha) return
+            GestorLista.comprobar(this@ServicioRadares, forzar = false)
+            // Si ya se bajó una lista nueva, se usa sin esperar al siguiente arranque, pero solo cuando no hay un
+            // aviso ni un tramo en curso (cambiar el motor los olvidaría) y no es una simulación.
+            try {
+                val l = GestorLista.lista(this@ServicioRadares)
+                if (l.version != versionMotor && avisoActual == null && recorrido == null && motor != null) {
+                    motor = MotorAvisos(l.radares)
+                    Registro.anota(this@ServicioRadares, "SERVICIO", "lista nueva en marcha: ${l.radares.size} radares, versión ${l.version} (antes $versionMotor)")
+                    versionMotor = l.version
+                }
+            } catch (e: Throwable) {
+                Registro.anota(this@ServicioRadares, "SERVICIO", "no se pudo cambiar a la lista nueva: ${e.message}")
+            }
+            manejador.postDelayed(this, COMPROBAR_LISTA_MS)
+        }
     }
 
     override fun onDestroy() {
@@ -213,6 +243,7 @@ class ServicioRadares : Service() {
         pendientes.clear()
         historial.clear()
         enMarcha = false
+        limiteViaActual = null
         WidgetVia.pintar(this, contenidoWidget(false, null, null, null), forzar = true)
         estadoTexto = ""
         velocidadKmh = null
@@ -422,6 +453,7 @@ class ServicioRadares : Service() {
             }
         }
         limiteVia = planVia.vigente(p)
+        limiteViaActual = limiteVia
     }
 
     private fun anotaTomTom(tMs: Long, texto: String) {
@@ -604,6 +636,8 @@ class ServicioRadares : Service() {
         textoEtiqueta = null
     }
 }
+
+private const val COMPROBAR_LISTA_MS = 10L * 60 * 1000
 
 private val COLOR_NORMAL = Color.parseColor("#DD1B5E20")
 private val COLOR_AVISO = Color.parseColor("#EEE65100")
