@@ -7536,7 +7536,8 @@
 "id": "dgti-N-332-54000-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -7551,7 +7552,8 @@
 "id": "dgti-N-332-91047-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -7566,7 +7568,8 @@
 "id": "dgti-N-332-130900-d",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -7581,7 +7584,8 @@
 "id": "dgti-A-1050-1200-d",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -7596,7 +7600,8 @@
 "id": "dgti-AL-3117-1400-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -7668,7 +7673,8 @@
 "id": "dgti-N-634-377850-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -7702,7 +7708,8 @@
 "id": "dgti-N-432-142454-d",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -7717,7 +7724,8 @@
 "id": "dgti-N-432-33310-d",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -7768,13 +7776,10 @@
 "fecha": "03/08/2026"
 },
 "id": "dgti-MA-20-1900-d",
-"pos": [
-39.579124,
-2.674877,
-"km 1+900 en línea recta entre hitos de CartoCiudad"
-],
+"pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -7788,12 +7793,13 @@
 },
 "id": "dgti-MA-30-1250-d",
 "pos": [
-39.562166,
-2.710281,
-"km 1+250 en línea recta entre hitos de CartoCiudad"
+39.562126,
+2.711002,
+"km 1+250 por la ruta entre hitos de CartoCiudad (decreciente)"
 ],
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -7808,7 +7814,8 @@
 "id": "dgti-MA-5120-6620-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -7823,7 +7830,8 @@
 "id": "dgti-N-521-91186-d",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -7838,7 +7846,8 @@
 "id": "dgti-N-523-8570-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -7853,7 +7862,8 @@
 "id": "dgti-A-491-4350-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -7868,7 +7878,8 @@
 "id": "dgti-N-340-89250-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -7883,7 +7894,8 @@
 "id": "dgti-N-357-3515-d",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -7898,7 +7910,8 @@
 "id": "dgti-N-357B-1219-d",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -7913,7 +7926,8 @@
 "id": "dgti-N-357B-1640-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -7927,12 +7941,13 @@
 },
 "id": "dgti-CA-141-21300-c",
 "pos": [
-43.472099,
--3.646195,
-"km 21+300 en línea recta entre hitos de CartoCiudad"
+43.47182,
+-3.646597,
+"km 21+300 por la ruta entre hitos de CartoCiudad"
 ],
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -7966,7 +7981,8 @@
 "id": "dgti-N-611-194330-d",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -7981,7 +7997,8 @@
 "id": "dgti-N-340A-1049450-d",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -7996,7 +8013,8 @@
 "id": "dgti-N-432-264000-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8011,7 +8029,8 @@
 "id": "dgti-N-432-302562-d",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8026,7 +8045,8 @@
 "id": "dgti-N-432-245300-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8041,7 +8061,8 @@
 "id": "dgti-N-432-260420-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8094,7 +8115,8 @@
 "id": "dgti-N-550-15730-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8109,7 +8131,8 @@
 "id": "dgti-CM-3201-5283-d",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8124,7 +8147,8 @@
 "id": "dgti-N-420-339218-d",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8139,7 +8163,8 @@
 "id": "dgti-N-420-465328-d",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8154,7 +8179,8 @@
 "id": "dgti-N-432-425950-d",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8188,7 +8214,8 @@
 "id": "dgti-N-320-241945-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8203,7 +8230,8 @@
 "id": "dgti-N-320-309935-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8218,7 +8246,8 @@
 "id": "dgti-A-492-8600-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8232,12 +8261,13 @@
 },
 "id": "dgti-H-30-8502-d",
 "pos": [
-37.285788,
--6.941101,
-"km 8+502 en línea recta entre hitos de CartoCiudad"
+37.284137,
+-6.943965,
+"km 8+502 por la ruta entre hitos de CartoCiudad (decreciente)"
 ],
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8252,7 +8282,8 @@
 "id": "dgti-N-435-178290-d",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8305,7 +8336,8 @@
 "id": "dgti-N-322-233100-d",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8320,7 +8352,8 @@
 "id": "dgti-N-432-384528-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8372,12 +8405,13 @@
 },
 "id": "dgti-LU-862-74150-d",
 "pos": [
-43.730548,
--7.651308,
-"km 74+150 en línea recta entre hitos de CartoCiudad"
+43.729525,
+-7.651157,
+"km 74+150 por la ruta entre hitos de CartoCiudad (decreciente)"
 ],
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8411,7 +8445,8 @@
 "id": "dgti-M-100-22940-d",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8445,7 +8480,8 @@
 "id": "dgti-M-300-31325-d",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8460,7 +8496,8 @@
 "id": "dgti-M-300-23850-d",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8494,7 +8531,8 @@
 "id": "dgti-M-601-930-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8509,7 +8547,8 @@
 "id": "dgti-A-7052-6500-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8524,7 +8563,8 @@
 "id": "dgti-A-7052-7500-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8539,7 +8579,8 @@
 "id": "dgti-A-7054-3500-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8553,12 +8594,13 @@
 },
 "id": "dgti-A-7-568028-d",
 "pos": [
-38.023491,
--1.164835,
-"km 568+28 en línea recta entre hitos de CartoCiudad"
+38.02351,
+-1.164736,
+"km 568+28 por la ruta entre hitos de CartoCiudad (decreciente)"
 ],
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8572,12 +8614,13 @@
 },
 "id": "dgti-MU-30-3060-c",
 "pos": [
-37.944541,
--1.159548,
-"km 3+60 en línea recta entre hitos de CartoCiudad"
+37.944476,
+-1.159526,
+"km 3+60 por la ruta entre hitos de CartoCiudad"
 ],
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8591,12 +8634,13 @@
 },
 "id": "dgti-MU-32-13100-d",
 "pos": [
-38.111868,
--1.239624,
-"km 13+100 en línea recta entre hitos de CartoCiudad"
+38.111967,
+-1.239441,
+"km 13+100 por la ruta entre hitos de CartoCiudad (decreciente)"
 ],
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8630,7 +8674,8 @@
 "id": "dgti-N-525-237880-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8644,12 +8689,13 @@
 },
 "id": "dgti-GC-20-2700-d",
 "pos": [
-28.119974,
--15.516523,
-"km 2+700 en línea recta entre hitos de CartoCiudad"
+28.119675,
+-15.515212,
+"km 2+700 por la ruta entre hitos de CartoCiudad (decreciente)"
 ],
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8759,7 +8805,8 @@
 "id": "dgti-N-550-84150-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8773,12 +8820,13 @@
 },
 "id": "dgti-VG-20-10280-d",
 "pos": [
-42.184961,
--8.696803,
-"km 10+280 en línea recta entre hitos de CartoCiudad"
+42.184461,
+-8.696859,
+"km 10+280 por la ruta entre hitos de CartoCiudad (decreciente)"
 ],
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8792,12 +8840,13 @@
 },
 "id": "dgti-TF-1-76940-d",
 "pos": [
-28.095536,
--16.730089,
-"km 76+940 en línea recta entre hitos de CartoCiudad"
+28.095523,
+-16.730138,
+"km 76+940 por la ruta entre hitos de CartoCiudad (decreciente)"
 ],
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8811,12 +8860,13 @@
 },
 "id": "dgti-TF-2-1110-c",
 "pos": [
-28.434684,
--16.302397,
-"km 1+110 en línea recta entre hitos de CartoCiudad"
+28.434948,
+-16.301604,
+"km 1+110 por la ruta entre hitos de CartoCiudad"
 ],
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8926,7 +8976,8 @@
 "id": "dgti-N-110-113195-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8960,7 +9011,8 @@
 "id": "dgti-A-376-22800-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8975,7 +9027,8 @@
 "id": "dgti-A-394-6055-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -8989,12 +9042,13 @@
 },
 "id": "dgti-A-49-700-c",
 "pos": [
-37.385006,
--6.032825,
-"km 0+700 en línea recta entre hitos de CartoCiudad"
+37.387464,
+-6.034084,
+"km 0+700 por la ruta entre hitos de CartoCiudad"
 ],
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9009,7 +9063,8 @@
 "id": "dgti-A-8005-5818-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9024,7 +9079,8 @@
 "id": "dgti-A-8058-10170-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9039,7 +9095,8 @@
 "id": "dgti-A-8077-3180-d",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9054,7 +9111,8 @@
 "id": "dgti-SE-020-2738-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9068,12 +9126,13 @@
 },
 "id": "dgti-SE-30-11114-d",
 "pos": [
-37.350862,
--5.995456,
+37.350873,
+-5.995441,
 "km 11+114 en línea recta entre hitos de CartoCiudad"
 ],
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9107,7 +9166,8 @@
 "id": "dgti-N-122-132756-d",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9122,7 +9182,8 @@
 "id": "dgti-N-234-406800-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9137,7 +9198,8 @@
 "id": "dgti-N-234-119660-d",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9152,7 +9214,8 @@
 "id": "dgti-N-420-623985-d",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9167,7 +9230,8 @@
 "id": "dgti-CM-4004-14252-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9182,7 +9246,8 @@
 "id": "dgti-CM-4008-4910-d",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9197,7 +9262,8 @@
 "id": "dgti-CM-4010-1800-d",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9231,7 +9297,8 @@
 "id": "dgti-CM-5007-9932-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9246,7 +9313,8 @@
 "id": "dgti-N-301-132537-d",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9260,12 +9328,13 @@
 },
 "id": "dgti-CV-400-735-c",
 "pos": [
-39.436844,
--0.397048,
-"km 0+735 en línea recta entre hitos de CartoCiudad"
+39.437187,
+-0.397413,
+"km 0+735 por la ruta entre hitos de CartoCiudad"
 ],
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9280,7 +9349,8 @@
 "id": "dgti-N-332-245000-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9295,7 +9365,8 @@
 "id": "dgti-N-332-223500-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9329,7 +9400,8 @@
 "id": "dgti-N-232-244945-d",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9344,7 +9416,8 @@
 "id": "dgti-N-232-244220-c",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9359,7 +9432,8 @@
 "id": "dgti-N-122-262200-a",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9374,7 +9448,8 @@
 "id": "dgti-N-400-27920-a",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9389,7 +9464,8 @@
 "id": "dgti-N-610-12690-a",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9404,7 +9480,8 @@
 "id": "dgti-N-401-82600-a",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9419,7 +9496,8 @@
 "id": "dgti-N-122-300135-a",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9480,7 +9558,8 @@
 "id": "dgti-N-430-486580-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9495,7 +9574,8 @@
 "id": "dgti-N-430-502945-c-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9509,16 +9589,17 @@
 },
 "id": "dgti-A-31-203995-d-tramo",
 "pos": [
-38.41327,
--0.780084,
-"km 211+704 por la ruta entre hitos de CartoCiudad"
+38.413397,
+-0.779473,
+"km 211+704 en línea recta entre hitos de CartoCiudad"
 ],
 "pos_fin": [
 38.479258,
 -0.766981,
 "km 203+995 en línea recta entre hitos de CartoCiudad"
 ],
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9555,16 +9636,17 @@
 },
 "id": "dgti-A-7-519200-d-tramo",
 "pos": [
-38.251555,
--0.766083,
-"km 523+361 por la ruta entre hitos de CartoCiudad"
+38.251515,
+-0.766031,
+"km 523+361 en línea recta entre hitos de CartoCiudad"
 ],
 "pos_fin": [
 38.280901,
 -0.738938,
 "km 519+200 en línea recta entre hitos de CartoCiudad"
 ],
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9579,7 +9661,8 @@
 "id": "dgti-A-370-8400-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9594,7 +9677,8 @@
 "id": "dgti-A-370-9400-c-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9678,7 +9762,8 @@
 "id": "dgti-AS-19-3550-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9692,16 +9777,17 @@
 },
 "id": "dgti-AV-562-11435-c-tramo",
 "pos": [
-40.460754,
--4.36722,
-"km 9+222 en línea recta entre hitos de CartoCiudad"
+40.460212,
+-4.367395,
+"km 9+222 por la ruta entre hitos de CartoCiudad"
 ],
 "pos_fin": [
-40.459861,
--4.349473,
-"km 11+435 en línea recta entre hitos de CartoCiudad"
+40.461234,
+-4.348877,
+"km 11+435 por la ruta entre hitos de CartoCiudad"
 ],
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9715,16 +9801,17 @@
 },
 "id": "dgti-AV-562-9190-d-tramo",
 "pos": [
-40.459992,
--4.349674,
-"km 11+407 en línea recta entre hitos de CartoCiudad"
+40.46149,
+-4.348967,
+"km 11+407 por la ruta entre hitos de CartoCiudad (decreciente)"
 ],
 "pos_fin": [
-40.460824,
--4.367543,
-"km 9+190 en línea recta entre hitos de CartoCiudad"
+40.46028,
+-4.367795,
+"km 9+190 por la ruta entre hitos de CartoCiudad (decreciente)"
 ],
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9739,7 +9826,8 @@
 "id": "dgti-N-403-113160-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9754,7 +9842,8 @@
 "id": "dgti-N-403-118050-c-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9769,7 +9858,8 @@
 "id": "dgti-N-403-83320-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9784,7 +9874,8 @@
 "id": "dgti-N-403-86250-c-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9845,7 +9936,8 @@
 "id": "dgti-N-432-80980-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9860,7 +9952,8 @@
 "id": "dgti-N-432-95490-c-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9874,16 +9967,17 @@
 },
 "id": "dgti-MA-13A-10950-d-tramo",
 "pos": [
-39.645105,
-2.747458,
-"km 12+256 en línea recta entre hitos de CartoCiudad"
+39.645497,
+2.747092,
+"km 12+256 por la ruta entre hitos de CartoCiudad (decreciente)"
 ],
 "pos_fin": [
-39.635547,
+39.635548,
 2.73997,
-"km 10+950 por la ruta entre hitos de CartoCiudad"
+"km 10+950 por la ruta entre hitos de CartoCiudad (decreciente)"
 ],
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9902,11 +9996,12 @@
 "km 10+946 por la ruta entre hitos de CartoCiudad"
 ],
 "pos_fin": [
-39.64508,
-2.747398,
-"km 12+250 en línea recta entre hitos de CartoCiudad"
+39.645481,
+2.747054,
+"km 12+250 por la ruta entre hitos de CartoCiudad"
 ],
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9920,16 +10015,17 @@
 },
 "id": "dgti-MA-15-5110-d-tramo",
 "pos": [
-39.568947,
-2.731548,
-"km 6+476 por la ruta entre hitos de CartoCiudad"
+39.569034,
+2.731483,
+"km 6+476 por la ruta entre hitos de CartoCiudad (decreciente)"
 ],
 "pos_fin": [
-39.567744,
-2.715376,
-"km 5+110 en línea recta entre hitos de CartoCiudad"
+39.56761,
+2.715339,
+"km 5+110 por la ruta entre hitos de CartoCiudad (decreciente)"
 ],
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9944,7 +10040,8 @@
 "id": "dgti-MA-6014-1275-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9959,7 +10056,8 @@
 "id": "dgti-N-120-74620-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -9974,7 +10072,8 @@
 "id": "dgti-N-120-76850-c-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10011,16 +10110,17 @@
 },
 "id": "dgti-A-48-4000-d-tramo",
 "pos": [
-36.433417,
--6.119863,
-"km 5+764 en línea recta entre hitos de CartoCiudad"
+36.433542,
+-6.119704,
+"km 5+764 por la ruta entre hitos de CartoCiudad (decreciente)"
 ],
 "pos_fin": [
-36.443364,
--6.135352,
+36.443404,
+-6.135273,
 "hito km 4 de CartoCiudad"
 ],
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10057,16 +10157,17 @@
 },
 "id": "dgti-A-7-1107540-c-tramo",
 "pos": [
-36.209722,
--5.382822,
-"km 1106+386 en línea recta entre hitos de CartoCiudad"
+36.208247,
+-5.381578,
+"km 1106+386 por la ruta entre hitos de CartoCiudad"
 ],
 "pos_fin": [
 36.207245,
 -5.392976,
 "km 1107+540 por la ruta entre hitos de CartoCiudad"
 ],
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10081,7 +10182,8 @@
 "id": "dgti-N-340-79400-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10096,7 +10198,8 @@
 "id": "dgti-N-340-80650-c-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10110,16 +10213,17 @@
 },
 "id": "dgti-A-8-140425-d-tramo",
 "pos": [
-43.354852,
--3.216182,
-"km 146+264 en línea recta entre hitos de CartoCiudad"
+43.354951,
+-3.216186,
+"km 146+264 por la ruta entre hitos de CartoCiudad (decreciente)"
 ],
 "pos_fin": [
-43.349293,
--3.164213,
-"km 140+425 en línea recta entre hitos de CartoCiudad"
+43.348882,
+-3.164788,
+"km 140+425 por la ruta entre hitos de CartoCiudad (decreciente)"
 ],
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10133,16 +10237,17 @@
 },
 "id": "dgti-A-8-146980-c-tramo",
 "pos": [
-43.350581,
--3.165784,
-"km 140+612 en línea recta entre hitos de CartoCiudad"
+43.350346,
+-3.166232,
+"km 140+612 por la ruta entre hitos de CartoCiudad"
 ],
 "pos_fin": [
-43.360869,
--3.217869,
-"km 146+980 en línea recta entre hitos de CartoCiudad"
+43.360836,
+-3.217923,
+"km 146+980 por la ruta entre hitos de CartoCiudad"
 ],
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10157,7 +10262,8 @@
 "id": "dgti-N-629-81150-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10172,7 +10278,8 @@
 "id": "dgti-N-340-1033050-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10187,7 +10294,8 @@
 "id": "dgti-N-340-1035800-c-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10202,7 +10310,8 @@
 "id": "dgti-N-340-960050-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10217,7 +10326,8 @@
 "id": "dgti-N-340-961000-c-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10278,7 +10388,8 @@
 "id": "dgti-GR-30-10020-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10293,7 +10404,8 @@
 "id": "dgti-N-320-259160-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10308,7 +10420,8 @@
 "id": "dgti-N-320-264110-c-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10323,7 +10436,8 @@
 "id": "dgti-N-433-118332-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10338,7 +10452,8 @@
 "id": "dgti-N-433-122961-c-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10353,7 +10468,8 @@
 "id": "dgti-M-501-42375-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10368,7 +10484,8 @@
 "id": "dgti-M-501-46224-c-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10383,7 +10500,8 @@
 "id": "dgti-M-521-26915-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10398,7 +10516,8 @@
 "id": "dgti-M-521-27885-c-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10413,7 +10532,8 @@
 "id": "dgti-N-320-318005-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10428,7 +10548,8 @@
 "id": "dgti-N-320-329970-c-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10443,7 +10564,8 @@
 "id": "dgti-A-355-990-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10458,7 +10580,8 @@
 "id": "dgti-A-355-4450-c-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10473,7 +10596,8 @@
 "id": "dgti-A-377-5600-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10489,7 +10613,8 @@
 "pos": null,
 "pos_fin": null,
 "intentado": true,
-"motivo": "recta entre cámaras 693783 m frente a 994 m del tramo"
+"v": 2,
+"motivo": "recta entre cámaras 693748 m frente a 994 m del tramo"
 },
 {
 "fila": {
@@ -10512,7 +10637,8 @@
 -7.590841,
 "km 28+40 en línea recta entre hitos de CartoCiudad"
 ],
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10526,16 +10652,17 @@
 },
 "id": "dgti-GC-23-4030-c-tramo",
 "pos": [
-28.114117,
--15.442412,
+28.11411,
+-15.442426,
 "km 1+439 en línea recta entre hitos de CartoCiudad"
 ],
 "pos_fin": [
-28.091847,
--15.447753,
+28.091864,
+-15.447742,
 "km 3-4 de CartoCiudad prolongado"
 ],
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10550,7 +10677,8 @@
 "id": "dgti-LZ-67-16220-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10587,16 +10715,17 @@
 },
 "id": "dgti-AP-9-158980-c-tramo",
 "pos": [
-42.239256,
--8.661066,
-"km 155+318 en línea recta entre hitos de CartoCiudad"
+42.240269,
+-8.66039,
+"km 155+318 por la ruta entre hitos de CartoCiudad"
 ],
 "pos_fin": [
-42.216408,
--8.654788,
+42.216412,
+-8.654784,
 "km 158+980 por la ruta entre hitos de CartoCiudad"
 ],
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10611,7 +10740,8 @@
 "id": "dgti-N-550-126930-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10630,11 +10760,12 @@
 "km 4+413 por la ruta entre hitos de CartoCiudad"
 ],
 "pos_fin": [
-40.996985,
--5.899406,
-"km 16+350 en línea recta entre hitos de CartoCiudad"
+40.99781,
+-5.899241,
+"km 16+350 por la ruta entre hitos de CartoCiudad"
 ],
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10648,16 +10779,17 @@
 },
 "id": "dgti-CL-517-4380-d-tramo",
 "pos": [
-40.996969,
--5.898955,
-"km 16+311 en línea recta entre hitos de CartoCiudad"
+40.997819,
+-5.898739,
+"km 16+311 por la ruta entre hitos de CartoCiudad (decreciente)"
 ],
 "pos_fin": [
-40.966285,
--5.765792,
-"km 4+380 por la ruta entre hitos de CartoCiudad"
+40.966278,
+-5.765771,
+"km 4+380 por la ruta entre hitos de CartoCiudad (decreciente)"
 ],
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10672,7 +10804,8 @@
 "id": "dgti-SA-20-92436-c-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10733,7 +10866,8 @@
 "id": "dgti-N-110-158700-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10748,7 +10882,8 @@
 "id": "dgti-N-110-161300-c-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10762,16 +10897,17 @@
 },
 "id": "dgti-A-4-531000-d-tramo",
 "pos": [
-37.42449,
--5.904556,
-"km 532+680 en línea recta entre hitos de CartoCiudad"
+37.424475,
+-5.904537,
+"km 532+680 por la ruta entre hitos de CartoCiudad (decreciente)"
 ],
 "pos_fin": [
-37.432232,
--5.888303,
+37.432169,
+-5.888262,
 "hito km 531 de CartoCiudad"
 ],
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10786,7 +10922,8 @@
 "id": "dgti-N-234-337565-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10801,7 +10938,8 @@
 "id": "dgti-N-234-340390-c-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10815,16 +10953,17 @@
 },
 "id": "dgti-A-5-85350-c-tramo",
 "pos": [
-40.02365,
--4.469753,
+40.023651,
+-4.469743,
 "km 83+698 por la ruta entre hitos de CartoCiudad"
 ],
 "pos_fin": [
-40.021593,
--4.488842,
-"km 85+350 en línea recta entre hitos de CartoCiudad"
+40.021617,
+-4.488853,
+"km 85+350 por la ruta entre hitos de CartoCiudad"
 ],
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10839,7 +10978,8 @@
 "id": "dgti-N-301-70765-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10854,7 +10994,8 @@
 "id": "dgti-N-301-77080-c-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10869,7 +11010,8 @@
 "id": "dgti-N-401A-91620-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10884,7 +11026,8 @@
 "id": "dgti-N-401A-93860-c-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10899,7 +11042,8 @@
 "id": "dgti-N-403-48990-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10914,7 +11058,8 @@
 "id": "dgti-N-403-51380-c-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10929,7 +11074,8 @@
 "id": "dgti-A-3-349150-c-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -10966,16 +11112,17 @@
 },
 "id": "dgti-CV-35-3720-d-tramo",
 "pos": [
-39.514861,
--0.431223,
-"km 5+602 por la ruta entre hitos de CartoCiudad"
+39.514742,
+-0.43139,
+"km 5+602 por la ruta entre hitos de CartoCiudad (decreciente)"
 ],
 "pos_fin": [
-39.504277,
--0.41515,
-"km 3+720 en línea recta entre hitos de CartoCiudad"
+39.504527,
+-0.414945,
+"km 3+720 por la ruta entre hitos de CartoCiudad (decreciente)"
 ],
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -11035,16 +11182,17 @@
 },
 "id": "dgti-CV-60-16825-d-tramo",
 "pos": [
-38.897842,
--0.328652,
-"km 22+814 por la ruta entre hitos de CartoCiudad"
+38.897852,
+-0.328683,
+"km 22+814 por la ruta entre hitos de CartoCiudad (decreciente)"
 ],
 "pos_fin": [
-38.877773,
--0.390697,
-"km 16+825 en línea recta entre hitos de CartoCiudad"
+38.877382,
+-0.39057,
+"km 16+825 por la ruta entre hitos de CartoCiudad (decreciente)"
 ],
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -11058,16 +11206,17 @@
 },
 "id": "dgti-CV-60-22800-c-tramo",
 "pos": [
-38.877742,
--0.390824,
-"km 16+813 en línea recta entre hitos de CartoCiudad"
+38.877334,
+-0.390667,
+"km 16+813 por la ruta entre hitos de CartoCiudad"
 ],
 "pos_fin": [
 38.897834,
 -0.328819,
 "km 22+800 por la ruta entre hitos de CartoCiudad"
 ],
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -11151,7 +11300,8 @@
 "id": "dgti-N-122-474725-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -11166,7 +11316,8 @@
 "id": "dgti-N-122-479990-c-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -11181,7 +11332,8 @@
 "id": "dgti-N-125-5700-d-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 },
 {
 "fila": {
@@ -11196,7 +11348,8 @@
 "id": "dgti-N-125-7800-c-tramo",
 "pos": null,
 "pos_fin": null,
-"intentado": true
+"intentado": true,
+"v": 2
 }
 ],
 "avisos": []

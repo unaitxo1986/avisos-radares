@@ -10518,15 +10518,15 @@
 },
 "dgti-CA-141-21300-c": {
 "candidatas": 2,
-"margen_m": 489,
+"margen_m": 552,
 "origen": "oficial",
 "punto": [
-43.472102,
--3.646564
+43.47182,
+-3.646602
 ],
 "regla": "a",
 "resultado": "resuelto",
-"rumbo": 181,
+"rumbo": 186,
 "sentido_km": "creciente",
 "via": 440470079
 },
@@ -10702,9 +10702,17 @@
 },
 "dgti-GC-20-2700-d": {
 "candidatas": 2,
-"motivo": "sin destino ni sentido creciente/decreciente utilizable",
-"regla": null,
-"resultado": "ambos"
+"margen_m": 1320,
+"origen": "oficial",
+"punto": [
+28.119674,
+-15.515211
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 36,
+"sentido_km": "decreciente",
+"via": 1525131781
 },
 "dgti-GC-23-4030-c-tramo": {
 "motivo": "tipo tramo",
@@ -10725,8 +10733,8 @@
 "via": 307287554
 },
 "dgti-H-30-8502-d": {
-"candidatas": 0,
-"motivo": "ninguna calzada de OpenStreetMap a menos de 50 m",
+"candidatas": 2,
+"motivo": "sin destino ni sentido creciente/decreciente utilizable",
 "regla": null,
 "resultado": "ambos"
 },
@@ -10745,10 +10753,18 @@
 "via": 1366074209
 },
 "dgti-LU-862-74150-d": {
-"candidatas": 0,
-"motivo": "ninguna calzada de OpenStreetMap a menos de 50 m",
-"regla": null,
-"resultado": "ambos"
+"candidatas": 2,
+"margen_m": 1707,
+"origen": "oficial",
+"punto": [
+43.72952,
+-7.651162
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 301,
+"sentido_km": "decreciente",
+"via": 91235459
 },
 "dgti-LZ-30-16625-d": {
 "candidatas": 2,
@@ -10824,25 +10840,19 @@
 "motivo": "tipo tramo",
 "resultado": "no_aplica"
 },
-"dgti-MA-20-1900-d": {
+"dgti-MA-30-1250-d": {
 "candidatas": 2,
 "motivo": "sin destino ni sentido creciente/decreciente utilizable",
 "regla": null,
 "resultado": "ambos"
 },
-"dgti-MA-30-1250-d": {
-"candidatas": 0,
-"motivo": "ninguna calzada de OpenStreetMap a menos de 50 m",
-"regla": null,
-"resultado": "ambos"
-},
 "dgti-MU-30-3060-c": {
 "candidatas": 2,
-"margen_m": 3001,
+"margen_m": 3002,
 "origen": "oficial",
 "punto": [
-37.944466,
--1.159526
+37.944467,
+-1.159523
 ],
 "regla": "a",
 "resultado": "resuelto",
@@ -10852,11 +10862,11 @@
 },
 "dgti-MU-32-13100-d": {
 "candidatas": 2,
-"margen_m": 2746,
+"margen_m": 2755,
 "origen": "oficial",
 "punto": [
-38.111925,
--1.239422
+38.111967,
+-1.239441
 ],
 "regla": "a",
 "resultado": "resuelto",
@@ -10910,9 +10920,17 @@
 },
 "dgti-TF-2-1110-c": {
 "candidatas": 2,
-"motivo": "sin destino ni sentido creciente/decreciente utilizable",
-"regla": null,
-"resultado": "ambos"
+"margen_m": 3560,
+"origen": "oficial",
+"punto": [
+28.434947,
+-16.301601
+],
+"regla": "a",
+"resultado": "resuelto",
+"rumbo": 20,
+"sentido_km": "creciente",
+"via": 200305693
 },
 "dgti-TF-5-20662-c": {
 "candidatas": 1,
@@ -10994,17 +11012,10 @@
 "resultado": "ambos"
 },
 "dgti-VG-20-10280-d": {
-"candidatas": 1,
-"origen": "unica",
-"punto": [
-42.184658,
--8.696839
-],
-"regla": "d",
-"resultado": "resuelto",
-"rumbo": 275,
-"sentido_km": null,
-"via": 1167405697
+"candidatas": 2,
+"motivo": "sin destino ni sentido creciente/decreciente utilizable",
+"regla": null,
+"resultado": "ambos"
 },
 "eus-a-1-390700-egino-irun": {
 "candidatas": 2,
