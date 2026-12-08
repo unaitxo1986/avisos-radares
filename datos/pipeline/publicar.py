@@ -53,6 +53,11 @@ MIN_CON_APROXIMACION = 0.60  # de los radares con sentido resuelto, o el cálcul
 SENTIDOS_KM = ("creciente", "decreciente")
 
 
+def _retorcida(linea, minimo=0.4):
+    largo = sum(haversine(a[0], a[1], b[0], b[1]) for a, b in zip(linea, linea[1:]))
+    return largo > 0 and haversine(linea[0][0], linea[0][1], linea[-1][0], linea[-1][1]) < minimo * largo
+
+
 def _km(pk_m):
     return None if pk_m is None else round(pk_m / 1000, 3)
 
@@ -79,6 +84,12 @@ def construir(crudos, sentido, aprox, limites, tramos=None):
             fiab = a["fiab"]
         else:
             fiab = "dudosa"
+        # 08/12/2026: en los radares del informe en PDF de la DGT (posición deducida del punto kilométrico), una
+        # línea de aproximación que vuelve sobre sí misma o muy retorcida (de extremo a extremo menos del 40 % de
+        # su largo) no se usa: la simulación con la lista real encontró una en la V-31 (35 %, un lazo de enlace)
+        # que hacía avisar en sentido contrario y no avisar en el bueno. Esos avisan por cercanía.
+        if i.startswith("dgti-") and fiab == "alta" and linea and (vuelve(linea) or _retorcida(linea)):
+            fiab, linea = "dudosa", None
         sk = s.get("sentido_km")
         if t:  # radar de tramo (fase 5): el sentido del kilometraje sale del orden inicio -> fin
             r = dict(r, tipo="tramo", lat_fin=t["lat_fin"], lon_fin=t["lon_fin"], pk_fin_m=t.get("pk_fin_m"))
