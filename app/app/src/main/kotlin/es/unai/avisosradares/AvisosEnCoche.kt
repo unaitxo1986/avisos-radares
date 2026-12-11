@@ -28,6 +28,7 @@ class AvisosEnCoche(contexto: Context) {
     private val conexion = CarConnection(ctx)
     private var enCoche = false
     private var estado: EstadoAvisoCoche? = null
+    private var viaExceso = false
 
     private val oyente = Observer<Int> { tipo ->
         val antes = enCoche
@@ -63,7 +64,8 @@ class AvisosEnCoche(contexto: Context) {
 
     /**
      * Con cada posición: decide si mostrar, actualizar o quitar el aviso del coche. Sin radar cerca y con el
-     * límite de la vía conocido, el aviso es el de la vía (08/12/2026), salvo que se apague en el modo pro.
+     * límite de la vía conocido, el aviso es el de la vía (08/12/2026), salvo que se apague en el modo pro; desde el
+     * 11/12 no es fijo: salta al cambiar el límite o al pasarse y se esconde solo.
      */
     fun actualizar(aviso: AvisoActivo?, velocidadKmh: Double?, limiteVia: Int? = null) {
         if (!enCoche) return
@@ -74,8 +76,13 @@ class AvisosEnCoche(contexto: Context) {
             else -> "" to ""
         }
         val clave = aviso?.radar?.id ?: via?.let { "via-$it" }
-        val exceso = aviso?.exceso ?: (via != null && velocidadKmh != null && velocidadKmh.toInt() > via)
-        val (accion, nuevo) = decidirAvisoCocheClave(estado, clave, exceso, "$titulo|$texto", System.currentTimeMillis())
+        // En el límite de la vía, el exceso con margen para no saltar una y otra vez alrededor del límite: empieza
+        // al pasarlo y acaba al bajar 3 km/h por debajo (11/12/2026).
+        val vel = velocidadKmh?.toInt()
+        viaExceso = via != null && vel != null && (vel > via || (viaExceso && vel >= via - 3))
+        val exceso = aviso?.exceso ?: viaExceso
+        val (accion, nuevo) = decidirAvisoCocheClave(estado, clave, exceso, "$titulo|$texto", System.currentTimeMillis(),
+            fijo = aviso != null)
         estado = nuevo
         val limite = aviso?.radar?.limite ?: via
         val semaforo = aviso?.radar?.semaforo ?: false

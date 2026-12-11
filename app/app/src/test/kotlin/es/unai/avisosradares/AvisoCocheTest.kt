@@ -81,4 +81,23 @@ class AvisoCocheTest {
         assertEquals(AccionAvisoCoche.MOSTRAR, a4)  // cambia el límite: salta otra vez
         assertEquals(AccionAvisoCoche.QUITAR, decidirAvisoCocheClave(e3, null, false, "", 4000).first)
     }
+
+    @Test
+    fun limiteDeLaViaNoFijoSaltaSoloAlCambiarOAlPasarse() {
+        // 11/12/2026: el aviso del límite de la vía molestaba fijo; salta al cambiar el límite o al pasarse y se
+        // esconde solo (ni RENOVAR ni ACTUALIZAR).
+        val (a1, e1) = decidirAvisoCocheClave(null, "via-90", false, "a", 0, fijo = false)
+        assertEquals(AccionAvisoCoche.MOSTRAR, a1)
+        val (a2, e2) = decidirAvisoCocheClave(e1, "via-90", false, "b", 1500, fijo = false)
+        assertEquals(AccionAvisoCoche.NADA, a2)
+        val (a3, e3) = decidirAvisoCocheClave(e2, "via-90", false, "c", 60_000, fijo = false)
+        assertEquals(AccionAvisoCoche.NADA, a3)
+        val (a4, e4) = decidirAvisoCocheClave(e3, "via-90", true, "d", 61_000, fijo = false)
+        assertEquals(AccionAvisoCoche.MOSTRAR, a4)  // al pasarse
+        val (a5, e5) = decidirAvisoCocheClave(e4, "via-90", true, "e", 70_000, fijo = false)
+        assertEquals(AccionAvisoCoche.NADA, a5)
+        val (_, e6) = decidirAvisoCocheClave(e5, "via-90", false, "f", 80_000, fijo = false)
+        assertEquals(AccionAvisoCoche.MOSTRAR, decidirAvisoCocheClave(e6, "via-90", true, "g", 90_000, fijo = false).first)
+        assertEquals(AccionAvisoCoche.MOSTRAR, decidirAvisoCocheClave(e6, "via-120", false, "h", 90_000, fijo = false).first)
+    }
 }

@@ -76,7 +76,7 @@ class Ajustes(contexto: Context) {
         get() = p.getBoolean("tomtomLimiteVia", true)
         set(valor) { p.edit().putBoolean("tomtomLimiteVia", valor).apply() }
 
-    /** 08/12/2026: el límite de la vía también como aviso emergente fijo en Android Auto, encima de Google Maps. */
+    /** 08/12/2026: el límite de la vía también como aviso emergente en Android Auto, encima de Google Maps (desde el 11/12, solo al cambiar o al pasarse). */
     var viaEnCoche: Boolean
         get() = p.getBoolean("viaEnCoche", true)
         set(valor) { p.edit().putBoolean("viaEnCoche", valor).apply() }

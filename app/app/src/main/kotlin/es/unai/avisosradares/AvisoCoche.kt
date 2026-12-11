@@ -66,8 +66,10 @@ fun decidirAvisoCoche(
 
 /**
  * Lo mismo con una clave cualquiera: el id del radar o, sin aviso, "via-90" para el límite de la vía (08/12/2026,
- * Unai: "una notificación cada vez que cambie la velocidad y que no se oculte"). Cambia la clave (otro radar u otro
- * límite de la vía): MOSTRAR; se pasa al exceso: MOSTRAR; si no, RENOVAR cada 3 s y ACTUALIZAR en silencio.
+ * Unai: "una notificación cada vez que cambie la velocidad"). Cambia la clave (otro radar u otro límite de la vía):
+ * MOSTRAR; se pasa al exceso: MOSTRAR; si no, con [fijo] (radares), RENOVAR cada 3 s y ACTUALIZAR en silencio.
+ * El límite de la vía va sin [fijo] desde el 11/12/2026 (Unai: "la notificación permanente de límite en Android Auto
+ * molesta la visualización"): salta al cambiar el límite o al pasarse y Android Auto lo esconde a los pocos segundos.
  */
 fun decidirAvisoCocheClave(
     anterior: EstadoAvisoCoche?,
@@ -76,12 +78,15 @@ fun decidirAvisoCocheClave(
     textos: String,
     ahoraMs: Long,
     p: ParametrosAvisoCoche = ParametrosAvisoCoche(),
+    fijo: Boolean = true,
 ): Pair<AccionAvisoCoche, EstadoAvisoCoche?> {
     if (clave == null) return (if (anterior != null) AccionAvisoCoche.QUITAR else AccionAvisoCoche.NADA) to null
     val salta = EstadoAvisoCoche(clave, exceso, textos, ahoraMs, ahoraMs)
     return when {
         anterior == null || anterior.radarId != clave -> AccionAvisoCoche.MOSTRAR to salta
         exceso && !anterior.exceso -> AccionAvisoCoche.MOSTRAR to salta
+        // Sin [fijo] (el límite de la vía desde el 11/12): ni se renueva ni se actualiza; Android Auto lo esconde solo.
+        !fijo -> AccionAvisoCoche.NADA to anterior.copy(exceso = anterior.exceso && exceso)
         ahoraMs - anterior.saltadoMs >= p.repetirMs -> AccionAvisoCoche.RENOVAR to salta
         textos != anterior.textos && ahoraMs - anterior.cambiadoMs >= p.actualizarMs ->
             AccionAvisoCoche.ACTUALIZAR to anterior.copy(exceso = exceso, textos = textos, cambiadoMs = ahoraMs)
@@ -90,7 +95,7 @@ fun decidirAvisoCocheClave(
     }
 }
 
-/** Aviso fijo del límite de la vía en Android Auto, sin radar cerca: "VÍA · límite 90" y "vas a 87 km/h". */
+/** Aviso del límite de la vía en Android Auto, sin radar cerca: "VÍA · límite 90" y "vas a 87 km/h". */
 fun textosViaCoche(limite: Int, velocidadKmh: Double?): Pair<String, String> {
     val vel = velocidadKmh?.toInt()
     val vas = vel?.let { "vas a $it km/h" } ?: "sin velocidad"
