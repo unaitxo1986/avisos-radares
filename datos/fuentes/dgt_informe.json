@@ -1,6 +1,6 @@
 {
 "nota": "Informe de cinemómetros de la DGT (PDF de su web), leído por datos/pipeline/ubicar_informe.py: filas = todos los radares fijos y de tramo del informe; faltan = los que no están en el XML del NAP, con su posición deducida del punto kilométrico (CartoCiudad y OSRM).",
-"leido": "2026-12-08",
+"leido": "2026-12-14",
 "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/conoce-el-estado-del-trafico/informacion-e-incidencias-de-trafico/INFORME_CINEMOMETROS_WEB_OK_20260803_extra.pdf",
 "fecha_informe": "03/08/2026",
 "xml_publicado": "2025-12-18T09:56:52.406+01:00",
