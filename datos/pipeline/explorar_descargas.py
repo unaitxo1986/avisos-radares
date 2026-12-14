@@ -11,6 +11,10 @@ from pathlib import Path
 SALIDA = Path(sys.argv[1] if len(sys.argv) > 1 else "datos/exploracion/descargas")
 UA = {"User-Agent": "avisos-radares/1.0 (https://github.com/unaitxo1986/avisos-radares)"}
 DESCARGAS = {
+    # 14/12/2026: radar de Miraflores (A-8 hacia Donostia, pk 114,88). Unai, por la A-8 saliendo de Bilbao: "no sé
+    # si saltó o saltó muy tarde". Su línea de aproximación es dudosa (500 m, un cruce sin continuación clara):
+    # carreteras de OpenStreetMap alrededor para ver si la línea va por la calzada principal o por un ramal.
+    "miraflores_osm.json": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-2.9420,43.2385,-2.9255,43.2440",
     # 08/12/2026 (2.ª pasada): página de la DGT que enlaza el informe de cinemómetros (para encontrar el PDF
     # más reciente sin saber su nombre) y código del mapa nuevo de la DGT (etraffic), para ver de dónde saca
     # los radares con coordenadas.
