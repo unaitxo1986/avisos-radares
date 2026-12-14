@@ -175,8 +175,22 @@ def main(argv=None):
         RUTA_COPIA_DGT.parent.mkdir(parents=True, exist_ok=True)
         RUTA_COPIA_DGT.write_bytes(gzip.compress(xml_dgt, 9, mtime=0))
 
-    radares = (d["radares"] + di + t["radares"] + m["radares"] + mu["radares"] + oc["radares"] + fr["radares"]
+    nuevos_manual = [r for r in m["radares"] if not r.get("completa")]
+    radares = (d["radares"] + di + t["radares"] + nuevos_manual + mu["radares"] + oc["radares"] + fr["radares"]
                + ct["radares"] + md["radares"])
+    # Revisiones a mano (`completa`, 14/12/2026): no son radares nuevos; rellenan en el radar oficial lo que la
+    # fuente no da (la línea de aproximación revisada a mano, un límite que falte). Nunca cambian un dato oficial.
+    por_id = {r["id"]: r for r in radares}
+    for rv in (r for r in m["radares"] if r.get("completa")):
+        obj = por_id.get(rv["completa"])
+        if obj is None:
+            avisos.append(f"manual: la revisión {rv['id']} es de un radar que no existe ({rv['completa']})")
+            continue
+        if rv.get("aproximacion_manual"):
+            obj["aproximacion_manual"] = rv["aproximacion_manual"]
+            obj["revision_manual"] = rv["id"]
+        if rv.get("limite_manual") is not None and obj.get("limite_oficial") is None:
+            obj["limite_manual"] = rv["limite_manual"]
     ids = [r["id"] for r in radares]
     if len(set(ids)) != len(ids):
         print("ERROR: identificadores repetidos entre fuentes", file=sys.stderr)
