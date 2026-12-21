@@ -228,7 +228,7 @@
   ]
  },
  "malaga": {
-  "leido": "2026-11-19",
+  "leido": "2026-12-21",
   "registros": [
    {
     "id": "79132",
@@ -265,6 +265,24 @@
     "nombre": "Av. Valle-Inclán, nº 3, sentido este",
     "lat": 36.73744,
     "lon": -4.42696
+   },
+   {
+    "id": "81456",
+    "nombre": "Mendívil, sentido oeste",
+    "lat": 36.713073,
+    "lon": -4.431149
+   },
+   {
+    "id": "81457",
+    "nombre": "Plz Manuel Azaña, sentido este",
+    "lat": 36.714981,
+    "lon": -4.448343
+   },
+   {
+    "id": "81458",
+    "nombre": "Av Carlos de Haya, sentido este",
+    "lat": 36.724103,
+    "lon": -4.455333
    }
   ]
  },

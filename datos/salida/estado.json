@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T20:54:51Z",
+ "generado": "2026-12-21T11:51:12Z",
  "ok": true,
  "avisos": [
   "Trafikoa no se pudo leer (no se pudo descargar https://apps.trafikoa.euskadi.eus/lfr/web/trafikoa/cabinas-de-radar-fijo: <urlopen error timed out>); se usa la copia guardada: Copia de la página oficial de Trafikoa leída con Chrome el 2026-11-15 (98 radares).",
@@ -47,10 +47,10 @@
   },
   "fotorrojo": {
    "ok": true,
-   "radares": 43,
+   "radares": 46,
    "por_fuente": {
     "madrid": 37,
-    "malaga": 6,
+    "malaga": 9,
     "santacruz": 0
    },
    "copia_usada": [
@@ -58,7 +58,7 @@
    ]
   }
  },
- "radares_publicados": 1300,
+ "radares_publicados": 1303,
  "contraste": {
   "trafikoa": 98,
   "detector_radar": 98
