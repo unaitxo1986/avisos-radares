@@ -124,6 +124,9 @@ class ServicioRadares : Service() {
     private var consultandoVia = false
     private var limiteVia: Int? = null
     private var limiteViaAnotado: Int? = null
+    /** Pitido por pasarse mucho del límite de la vía (21/12/2026): +20 hasta 50, +30 desde 60. */
+    private val vigiaExcesoVia = VigiaExcesoVia()
+    private var pitidoExcesoVia = true
 
     // Ventana flotante
     private var ventana: LinearLayout? = null
@@ -175,6 +178,10 @@ class ServicioRadares : Service() {
         }
         arrancarVentana()
         avisosCoche = AvisosEnCoche(this).also { it.empezar() }
+        pitidoExcesoVia = Ajustes(this).pitidoExcesoVia
+        vigiaExcesoVia.reinicia()
+        Registro.anota(this, "SERVICIO", "pitido por exceso sobre el límite de la vía (+20 hasta 50, +30 desde 60): " +
+            if (pitidoExcesoVia) "sí" else "no")
         tomtom = ClienteTomTom(this).also {
             val a = Ajustes(this)
             Registro.anota(
@@ -387,7 +394,19 @@ class ServicioRadares : Service() {
             }
         }
         actualizarLimiteVia(p, resultado.velocidadKmh)
+        comprobarExcesoVia(p, resultado.velocidadKmh, resultado.aviso != null)
         pintar(resultado.velocidadKmh, resultado.aviso)
+    }
+
+    /** Unai, 21/12/2026: pitar si se pasa 20 km/h del límite de la vía hasta 50 y 30 km/h desde 60 (una vez por episodio). */
+    private fun comprobarExcesoVia(p: Posicion, velocidad: Double?, radarEnCurso: Boolean) {
+        if (!pitidoExcesoVia) return
+        val limite = limiteVia
+        if (!vigiaExcesoVia.procesa(p.tMs, velocidad, limite, radarEnCurso) || limite == null || velocidad == null) return
+        val texto = "EXCESO_VIA ${velocidad.toInt()} km/h con límite de la vía $limite (pita desde ${VigiaExcesoVia.umbral(limite) + 1})"
+        Registro.anota(this, "AVISO", texto)
+        grabador?.linea("# $texto")
+        Sonido.exceso(this, "AVISO", subirVolumen = recorrido == null)
     }
 
     // ---------- TomTom (7.2) ----------

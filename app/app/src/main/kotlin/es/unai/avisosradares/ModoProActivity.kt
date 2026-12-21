@@ -50,6 +50,7 @@ class ModoProActivity : Activity() {
     private lateinit var botonComprobarTomTom: TextView
     private lateinit var botonLimiteVia: TextView
     private lateinit var botonViaEnCoche: TextView
+    private lateinit var botonExcesoVia: TextView
     private val manejador = Handler(Looper.getMainLooper())
     private val refrescoPeriodico = object : Runnable {
         override fun run() {
@@ -131,6 +132,7 @@ class ModoProActivity : Activity() {
         botonComprobarTomTom = boton("") { ajustes.comprobarTomTom = !ajustes.comprobarTomTom }
         botonLimiteVia = boton("") { ajustes.limiteViaTomTom = !ajustes.limiteViaTomTom }
         botonViaEnCoche = boton("") { ajustes.viaEnCoche = !ajustes.viaEnCoche }
+        botonExcesoVia = boton("") { ajustes.pitidoExcesoVia = !ajustes.pitidoExcesoVia }
         boton("Probar TomTom aquí (límite de la vía donde estás)") { probarTomTom() }
 
         // Pruebas sin conducir
@@ -275,6 +277,7 @@ class ModoProActivity : Activity() {
         botonComprobarTomTom.text = "Comprobar la carretera con TomTom antes de avisar: " + (if (ajustes.comprobarTomTom) "SÍ" else "NO")
         botonLimiteVia.text = "Límite de la vía en la ventana (TomTom): " + (if (ajustes.limiteViaTomTom) "SÍ" else "NO")
         botonViaEnCoche.text = "Límite de la vía como aviso en Android Auto (al cambiar o al pasarse): " + (if (ajustes.viaEnCoche) "SÍ" else "NO")
+        botonExcesoVia.text = "Pitar al pasarse del límite de la vía +20 km/h (hasta 50) o +30 km/h (desde 60), una vez: " + (if (ajustes.pitidoExcesoVia) "SÍ" else "NO")
 
         val energia = getSystemService(Context.POWER_SERVICE) as PowerManager
         val p = StringBuilder()

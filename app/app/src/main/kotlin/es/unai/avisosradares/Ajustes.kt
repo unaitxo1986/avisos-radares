@@ -81,6 +81,11 @@ class Ajustes(contexto: Context) {
         get() = p.getBoolean("viaEnCoche", true)
         set(valor) { p.edit().putBoolean("viaEnCoche", valor).apply() }
 
+    /** 21/12/2026: pitido de exceso si se pasa del límite de la vía en más de 20 km/h (hasta 50) o 30 km/h (desde 60). */
+    var pitidoExcesoVia: Boolean
+        get() = p.getBoolean("pitidoExcesoVia", true)
+        set(valor) { p.edit().putBoolean("pitidoExcesoVia", valor).apply() }
+
     /** Consultas a TomTom hechas hoy desde este móvil ([tipo]: "snap" o "via"), para no gastar la cuota común. */
     fun consultasHoy(tipo: String): Int =
         if (p.getString("tomtomDia", "") == hoy()) p.getInt("tomtom_$tipo", 0) else 0
