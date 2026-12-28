@@ -11352,5 +11352,8 @@
 "v": 2
 }
 ],
-"avisos": []
+"avisos": [
+"la página de la DGT no enlaza el informe de cinemómetros; se usa el último conocido",
+"el informe de la DGT no se pudo leer (no es un PDF); se usa la copia del 2026-12-21"
+]
 }
