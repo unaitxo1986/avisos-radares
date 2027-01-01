@@ -70,7 +70,9 @@ class AvisoCocheTest {
         val (t, x) = textosViaCoche(90, 87.4)
         assertEquals("VÍA · límite 90", t)
         assertEquals("vas a 87 km/h", x)
-        assertEquals("¡POR ENCIMA! · vas a 97 km/h", textosViaCoche(90, 97.0).second)
+        // 01/01/2027: pasarse un poco no se marca; solo con el margen del pitido.
+        assertEquals("vas a 97 km/h", textosViaCoche(90, 97.0).second)
+        assertEquals("¡POR ENCIMA! · vas a 125 km/h", textosViaCoche(90, 125.0, exceso = true).second)
         val (a1, e1) = decidirAvisoCocheClave(null, "via-90", false, "a", 0)
         assertEquals(AccionAvisoCoche.MOSTRAR, a1)
         val (a2, e2) = decidirAvisoCocheClave(e1, "via-90", false, "b", 1500)

@@ -28,7 +28,7 @@ class AvisosEnCoche(contexto: Context) {
     private val conexion = CarConnection(ctx)
     private var enCoche = false
     private var estado: EstadoAvisoCoche? = null
-    private var viaExceso = false
+    private val excesoVia = ExcesoViaSostenido()
 
     private val oyente = Observer<Int> { tipo ->
         val antes = enCoche
@@ -65,23 +65,24 @@ class AvisosEnCoche(contexto: Context) {
     /**
      * Con cada posición: decide si mostrar, actualizar o quitar el aviso del coche. Sin radar cerca y con el
      * límite de la vía conocido, el aviso es el de la vía (08/12/2026), salvo que se apague en el modo pro; desde el
-     * 11/12 no es fijo: salta al cambiar el límite o al pasarse y se esconde solo.
+     * 11/12 no es fijo: salta al cambiar el límite o al pasarse y se esconde solo. Desde el 01/01/2027 (Unai: "no
+     * quiero notificaciones de velocidad excedida si no pasa de 20 o 30 como tengo las alertas por sonido") "pasarse"
+     * usa el margen del pitido ([ExcesoViaSostenido]). El aviso de un radar o de un tramo no cambia.
      */
     fun actualizar(aviso: AvisoActivo?, velocidadKmh: Double?, limiteVia: Int? = null) {
         if (!enCoche) return
         val via = if (aviso == null && limiteVia != null && Ajustes(ctx).viaEnCoche) limiteVia else null
+        val ahoraMs = System.currentTimeMillis()
+        // También con un radar en curso, para que al acabar se sepa ya si sigue el exceso (como el pitido).
+        val viaExceso = excesoVia.procesa(ahoraMs, velocidadKmh, limiteVia)
         val (titulo, texto) = when {
             aviso != null -> textosAvisoCoche(aviso, velocidadKmh)
-            via != null -> textosViaCoche(via, velocidadKmh)
+            via != null -> textosViaCoche(via, velocidadKmh, viaExceso)
             else -> "" to ""
         }
         val clave = aviso?.radar?.id ?: via?.let { "via-$it" }
-        // En el límite de la vía, el exceso con margen para no saltar una y otra vez alrededor del límite: empieza
-        // al pasarlo y acaba al bajar 3 km/h por debajo (11/12/2026).
-        val vel = velocidadKmh?.toInt()
-        viaExceso = via != null && vel != null && (vel > via || (viaExceso && vel >= via - 3))
         val exceso = aviso?.exceso ?: viaExceso
-        val (accion, nuevo) = decidirAvisoCocheClave(estado, clave, exceso, "$titulo|$texto", System.currentTimeMillis(),
+        val (accion, nuevo) = decidirAvisoCocheClave(estado, clave, exceso, "$titulo|$texto", ahoraMs,
             fijo = aviso != null)
         estado = nuevo
         val limite = aviso?.radar?.limite ?: via

@@ -63,3 +63,38 @@ class VigiaExcesoVia {
         desdeMs = null
     }
 }
+
+/**
+ * Exceso sobre el límite de la vía para la notificación de Android Auto (Unai, 01/01/2027: "no quiero notificaciones
+ * de velocidad excedida si no pasa de 20 o 30 como tengo las alertas por sonido"). Mismas reglas que el pitido
+ * ([VigiaExcesoVia]): empieza al pasar de límite + margen durante [VigiaExcesoVia.DURACION_MINIMA_MS] y acaba al bajar
+ * [VigiaExcesoVia.REARME_KMH] por debajo de ese umbral o al cambiar el límite. Va aparte para que funcione también con
+ * el pitido apagado en el modo pro. Código puro, con prueba (`ExcesoViaTest`).
+ */
+class ExcesoViaSostenido {
+    private var limiteAnterior: Int? = null
+    private var enExceso = false
+    private var desdeMs: Long? = null
+
+    /** Devuelve true mientras dura el exceso. [limite]: límite de la vía (nulo si no se sabe). */
+    fun procesa(tMs: Long, velocidad: Double?, limite: Int?): Boolean {
+        if (limite != limiteAnterior) {
+            limiteAnterior = limite
+            enExceso = false
+            desdeMs = null
+        }
+        if (limite == null || velocidad == null) {
+            desdeMs = null
+            return enExceso
+        }
+        val u = VigiaExcesoVia.umbral(limite)
+        if (velocidad <= u - VigiaExcesoVia.REARME_KMH) enExceso = false
+        if (velocidad <= u) {
+            desdeMs = null
+            return enExceso
+        }
+        val desde = desdeMs ?: tMs.also { desdeMs = it }
+        if (tMs - desde >= VigiaExcesoVia.DURACION_MINIMA_MS) enExceso = true
+        return enExceso
+    }
+}
