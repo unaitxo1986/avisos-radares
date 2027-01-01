@@ -276,7 +276,7 @@ class ModoProActivity : Activity() {
             "${ajustes.consultasHoy("via")} de ${ClienteTomTom.MAX_VIA_DIA} límites de la vía. Pasado el tope, la app avisa como antes."
         botonComprobarTomTom.text = "Comprobar la carretera con TomTom antes de avisar: " + (if (ajustes.comprobarTomTom) "SÍ" else "NO")
         botonLimiteVia.text = "Límite de la vía en la ventana (TomTom): " + (if (ajustes.limiteViaTomTom) "SÍ" else "NO")
-        botonViaEnCoche.text = "Límite de la vía como aviso en Android Auto (al cambiar o al pasarse): " + (if (ajustes.viaEnCoche) "SÍ" else "NO")
+        botonViaEnCoche.text = "Límite de la vía como aviso en Android Auto (al cambiar, o al pasarse como el pitido: +20 o +30): " + (if (ajustes.viaEnCoche) "SÍ" else "NO")
         botonExcesoVia.text = "Pitar al pasarse del límite de la vía +20 km/h (hasta 50) o +30 km/h (desde 60), una vez: " + (if (ajustes.pitidoExcesoVia) "SÍ" else "NO")
 
         val energia = getSystemService(Context.POWER_SERVICE) as PowerManager

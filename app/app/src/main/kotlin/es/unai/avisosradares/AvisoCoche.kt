@@ -70,6 +70,7 @@ fun decidirAvisoCoche(
  * MOSTRAR; se pasa al exceso: MOSTRAR; si no, con [fijo] (radares), RENOVAR cada 3 s y ACTUALIZAR en silencio.
  * El límite de la vía va sin [fijo] desde el 11/12/2026 (Unai: "la notificación permanente de límite en Android Auto
  * molesta la visualización"): salta al cambiar el límite o al pasarse y Android Auto lo esconde a los pocos segundos.
+ * "Pasarse" es, desde el 01/01/2027, lo mismo que para el pitido: más de 20 km/h hasta 50 y más de 30 desde 60.
  */
 fun decidirAvisoCocheClave(
     anterior: EstadoAvisoCoche?,
@@ -95,10 +96,12 @@ fun decidirAvisoCocheClave(
     }
 }
 
-/** Aviso del límite de la vía en Android Auto, sin radar cerca: "VÍA · límite 90" y "vas a 87 km/h". */
-fun textosViaCoche(limite: Int, velocidadKmh: Double?): Pair<String, String> {
+/**
+ * Aviso del límite de la vía en Android Auto, sin radar cerca: "VÍA · límite 90" y "vas a 87 km/h". [exceso]: se pasa
+ * del límite más del margen del pitido (ver [ExcesoViaSostenido]); por debajo de ese margen no se dice nada.
+ */
+fun textosViaCoche(limite: Int, velocidadKmh: Double?, exceso: Boolean = false): Pair<String, String> {
     val vel = velocidadKmh?.toInt()
     val vas = vel?.let { "vas a $it km/h" } ?: "sin velocidad"
-    val exceso = if (vel != null && vel > limite) "¡POR ENCIMA! · " else ""
-    return "VÍA · límite $limite" to "$exceso$vas"
+    return "VÍA · límite $limite" to (if (exceso) "¡POR ENCIMA! · $vas" else vas)
 }

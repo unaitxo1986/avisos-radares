@@ -67,4 +67,36 @@ class ExcesoViaTest {
         assertTrue(pitidos(v, List(10) { 200.0 }, null).isEmpty())
         assertFalse(v.procesa(20_000L, null, 50, false))
     }
+
+    // ---------- Notificación de Android Auto (01/01/2027) ----------
+
+    /** Una posición por segundo; devuelve en qué segundos hay exceso. */
+    private fun excesos(v: ExcesoViaSostenido, velocidades: List<Double>, limite: Int?, desde: Int = 0): List<Int> =
+        velocidades.indices.filter { v.procesa((desde + it) * 1000L, velocidades[it], limite) }.map { desde + it }
+
+    @Test
+    fun laNotificacionUsaElMismoMargenQueElPitido() {
+        for (limite in listOf(30, 50, 60, 80, 120)) {
+            val umbral = VigiaExcesoVia.umbral(limite).toDouble()
+            assertTrue(excesos(ExcesoViaSostenido(), List(10) { umbral }, limite).isEmpty())
+            val pasado = List(10) { umbral + 1 }
+            assertEquals(pitidos(VigiaExcesoVia(), pasado, limite).first(), excesos(ExcesoViaSostenido(), pasado, limite).first())
+        }
+    }
+
+    @Test
+    fun laNotificacionNoSaltaPorUnPicoNiParpadeaJuntoAlUmbral() {
+        assertTrue(excesos(ExcesoViaSostenido(), listOf(60.0, 95.0, 96.0, 60.0, 60.0), 60).isEmpty())
+        val v = ExcesoViaSostenido()
+        assertEquals(listOf(3, 4, 5), excesos(v, listOf(95.0, 95.0, 95.0, 95.0, 88.0, 91.0), 60))  // 88: sigue el mismo exceso
+        assertTrue(excesos(v, listOf(85.0, 88.0), 60, desde = 6).isEmpty())  // 85: acaba
+    }
+
+    @Test
+    fun laNotificacionEmpiezaDeCeroAlCambiarElLimite() {
+        val v = ExcesoViaSostenido()
+        assertEquals(listOf(3, 4), excesos(v, List(5) { 95.0 }, 60))
+        assertTrue(excesos(v, List(5) { 95.0 }, 80, desde = 5).isEmpty())
+        assertTrue(excesos(v, List(5) { 95.0 }, null, desde = 10).isEmpty())
+    }
 }
